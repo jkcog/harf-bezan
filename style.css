@@ -145,6 +145,17 @@ button:focus-visible {
   margin: 0;
 }
 
+.hub-link {
+  display: inline-block;
+  font: 13px/1 var(--sans);
+  color: var(--dim);
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+.hub-link:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
 .brand {
   display: flex;
   align-items: baseline;

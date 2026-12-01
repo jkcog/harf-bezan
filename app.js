@@ -229,6 +229,7 @@ function homeView() {
   queueMicrotask(() => goTo(initialIndex, false));
 
   return h('div', {},
+    h('a', { class: 'hub-link', href: 'https://jkcog.github.io/persian-resources/' }, '← Persian Learning Center'),
     h('div', { class: 'brand' }, h('h1', {}, 'Harf Bezan'), h('span', { class: 'fa', lang: 'fa' }, 'حرف بزن')),
     h('p', { class: 'tag' }, 'Speak colloquial Persian from the first minute. Say it out loud first, then check.'),
     track,
