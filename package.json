@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "test": "node --test",
     "lexicon-audit": "node scripts/lexicon-audit.mjs"
   },
   "devDependencies": {
