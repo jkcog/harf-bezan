@@ -98,8 +98,8 @@
      ]
     },
     {
-     "fa": "بیای؟",
-     "fin": "biyāy?",
+     "fa": "بیای",
+     "fin": "biyāy",
      "parts": [
       {
        "fin": "bi",
@@ -119,7 +119,7 @@
      ]
     }
    ],
-   "note": "A question is the same sentence with rising intonation."
+   "note": "A yes/no question is the same sentence with rising intonation."
   },
   {
    "type": "prompt",
@@ -150,8 +150,8 @@
      ]
     },
     {
-     "fa": "بیای؟",
-     "fin": "biyāy?",
+     "fa": "بیای",
+     "fin": "biyāy",
      "parts": [
       {
        "fin": "bi",
@@ -210,7 +210,7 @@
      ]
     }
    ],
-   "note": "āre = yes. Statements fall, questions rise.",
+   "note": "āre = yes. Statements fall, yes/no questions rise.",
    "voice": "farid"
   },
   {
@@ -291,8 +291,8 @@
      "parts": []
     },
     {
-     "fa": "بخوری؟",
-     "fin": "bokhori?",
+     "fa": "بخوری",
+     "fin": "bokhori",
      "parts": [
       {
        "fin": "bo",
@@ -349,8 +349,8 @@
      "parts": []
     },
     {
-     "fa": "بری؟",
-     "fin": "beri?",
+     "fa": "بری",
+     "fin": "beri",
      "parts": [
       {
        "fin": "be",
@@ -370,7 +370,8 @@
      ]
     }
    ],
-   "audio": "l05-08"
+   "audio": "l05-08",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "prompt",
@@ -433,7 +434,8 @@
     }
    ],
    "audio": "l05-09",
-   "voice": "farid"
+   "voice": "farid",
+   "orders": [[0, 1, 3, 2]]
   },
   {
    "type": "teach",
@@ -487,8 +489,8 @@
      ]
     },
     {
-     "fa": "بری؟",
-     "fin": "beri?",
+     "fa": "بری",
+     "fin": "beri",
      "parts": [
       {
        "fin": "be",
@@ -544,8 +546,8 @@
      ]
     },
     {
-     "fa": "بری؟",
-     "fin": "beri?",
+     "fa": "بری",
+     "fin": "beri",
      "parts": [
       {
        "fin": "be",
@@ -601,8 +603,8 @@
      ]
     },
     {
-     "fa": "بخوری؟",
-     "fin": "bokhori?",
+     "fa": "بخوری",
+     "fin": "bokhori",
      "parts": [
       {
        "fin": "bo",
@@ -681,7 +683,8 @@
    ],
    "audio": "l05-14",
    "hint": "This time it is the answer, spoken by the other voice.",
-   "voice": "farid"
+   "voice": "farid",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
@@ -714,8 +717,8 @@
      "parts": []
     },
     {
-     "fa": "می‌خوای؟",
-     "fin": "mikhāy?",
+     "fa": "می‌خوای",
+     "fin": "mikhāy",
      "parts": [
       {
        "fin": "mi",
@@ -749,8 +752,8 @@
      "parts": []
     },
     {
-     "fa": "می‌خوای؟",
-     "fin": "mikhāy?",
+     "fa": "می‌خوای",
+     "fin": "mikhāy",
      "parts": [
       {
        "fin": "mi",
@@ -808,8 +811,8 @@
      ]
     },
     {
-     "fa": "بخوری؟",
-     "fin": "bokhori?",
+     "fa": "بخوری",
+     "fin": "bokhori",
      "parts": [
       {
        "fin": "bo",
@@ -864,8 +867,8 @@
      ]
     },
     {
-     "fa": "بخوری؟",
-     "fin": "bokhori?",
+     "fa": "بخوری",
+     "fin": "bokhori",
      "parts": [
       {
        "fin": "bo",
@@ -944,8 +947,8 @@
      ]
     },
     {
-     "fa": "بیای؟",
-     "fin": "biyāy?",
+     "fa": "بیای",
+     "fin": "biyāy",
      "parts": [
       {
        "fin": "bi",
@@ -1006,8 +1009,8 @@
      ]
     },
     {
-     "fa": "بیای؟",
-     "fin": "biyāy?",
+     "fa": "بیای",
+     "fin": "biyāy",
      "parts": [
       {
        "fin": "bi",
@@ -1073,8 +1076,8 @@
      "parts": []
     },
     {
-     "fa": "بری؟",
-     "fin": "beri?",
+     "fa": "بری",
+     "fin": "beri",
      "parts": [
       {
        "fin": "be",
@@ -1094,7 +1097,8 @@
      ]
     }
    ],
-   "audio": "l05-23"
+   "audio": "l05-23",
+   "orders": [[0, 1, 3, 2]]
   },
   {
    "type": "teach",
@@ -1127,8 +1131,8 @@
      "parts": []
     },
     {
-     "fa": "میای؟",
-     "fin": "miyāy?",
+     "fa": "میای",
+     "fin": "miyāy",
      "parts": [
       {
        "fin": "mi",
@@ -1163,8 +1167,8 @@
      "parts": []
     },
     {
-     "fa": "میای؟",
-     "fin": "miyāy?",
+     "fa": "میای",
+     "fin": "miyāy",
      "parts": [
       {
        "fin": "mi",
@@ -1220,12 +1224,13 @@
      ]
     },
     {
-     "fa": "اونجا؟",
-     "fin": "unjā?",
+     "fa": "اونجا",
+     "fin": "unjā",
      "parts": []
     }
    ],
-   "audio": "l05-27"
+   "audio": "l05-27",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
@@ -1258,8 +1263,8 @@
      ]
     },
     {
-     "fa": "بیام؟",
-     "fin": "biyām?",
+     "fa": "بیام",
+     "fin": "biyām",
      "parts": [
       {
        "fin": "bi",
@@ -1310,8 +1315,8 @@
      ]
     },
     {
-     "fa": "بیام؟",
-     "fin": "biyām?",
+     "fa": "بیام",
+     "fin": "biyām",
      "parts": [
       {
        "fin": "bi",
@@ -1369,8 +1374,8 @@
      "parts": []
     },
     {
-     "fa": "بخورم؟",
-     "fin": "bokhoram?",
+     "fa": "بخورم",
+     "fin": "bokhoram",
      "parts": [
       {
        "fin": "bo",
@@ -1425,8 +1430,8 @@
      "parts": []
     },
     {
-     "fa": "بخورم؟",
-     "fin": "bokhoram?",
+     "fa": "بخورم",
+     "fin": "bokhoram",
      "parts": [
       {
        "fin": "bo",
@@ -1489,8 +1494,8 @@
      "parts": []
     },
     {
-     "fa": "بخورم؟",
-     "fin": "bokhoram?",
+     "fa": "بخورم",
+     "fin": "bokhoram",
      "parts": [
       {
        "fin": "bo",
@@ -1546,8 +1551,8 @@
      "parts": []
     },
     {
-     "fa": "برم؟",
-     "fin": "beram?",
+     "fa": "برم",
+     "fin": "beram",
      "parts": [
       {
        "fin": "be",
@@ -1567,7 +1572,8 @@
      ]
     }
    ],
-   "audio": "l05-33"
+   "audio": "l05-33",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
@@ -1584,8 +1590,8 @@
      "parts": []
     },
     {
-     "fa": "میاد؟",
-     "fin": "miyād?",
+     "fa": "میاد",
+     "fin": "miyād",
      "parts": [
       {
        "fin": "mi",
@@ -1619,8 +1625,8 @@
      "parts": []
     },
     {
-     "fa": "می‌ره؟",
-     "fin": "mire?",
+     "fa": "می‌ره",
+     "fin": "mire",
      "parts": [
       {
        "fin": "mi",
@@ -1678,8 +1684,8 @@
      "parts": []
     },
     {
-     "fa": "بخوره؟",
-     "fin": "bokhore?",
+     "fa": "بخوره",
+     "fin": "bokhore",
      "parts": [
       {
        "fin": "bo",
@@ -1739,8 +1745,8 @@
      ]
     },
     {
-     "fa": "بیاد؟",
-     "fin": "biyād?",
+     "fa": "بیاد",
+     "fin": "biyād",
      "parts": [
       {
        "fin": "bi",
@@ -1798,8 +1804,8 @@
      ]
     },
     {
-     "fa": "بریم؟",
-     "fin": "berim?",
+     "fa": "بریم",
+     "fin": "berim",
      "parts": [
       {
        "fin": "be",
@@ -1854,8 +1860,8 @@
      "parts": []
     },
     {
-     "fa": "بخوریم؟",
-     "fin": "bokhorim?",
+     "fa": "بخوریم",
+     "fin": "bokhorim",
      "parts": [
       {
        "fin": "bo",
@@ -1916,8 +1922,8 @@
        ]
       },
       {
-       "fa": "بری؟",
-       "fin": "beri?",
+       "fa": "بری",
+       "fin": "beri",
        "parts": [
         {
          "fin": "be",
@@ -1978,8 +1984,8 @@
        ]
       },
       {
-       "fa": "بیای؟",
-       "fin": "biyāy?",
+       "fa": "بیای",
+       "fin": "biyāy",
        "parts": [
         {
          "fin": "bi",
@@ -2035,8 +2041,8 @@
        "parts": []
       },
       {
-       "fa": "بخورم؟",
-       "fin": "bokhoram?",
+       "fa": "بخورم",
+       "fin": "bokhoram",
        "parts": [
         {
          "fin": "bo",
@@ -2092,8 +2098,8 @@
        "parts": []
       },
       {
-       "fa": "بخوری؟",
-       "fin": "bokhori?",
+       "fa": "بخوری",
+       "fin": "bokhori",
        "parts": [
         {
          "fin": "bo",
@@ -2128,8 +2134,8 @@
        "parts": []
       },
       {
-       "fa": "میای؟",
-       "fin": "miyāy?",
+       "fa": "میای",
+       "fin": "miyāy",
        "parts": [
         {
          "fin": "mi",
@@ -2164,8 +2170,8 @@
        "parts": []
       },
       {
-       "fa": "می‌خوای؟",
-       "fin": "mikhāy?",
+       "fa": "می‌خوای",
+       "fin": "mikhāy",
        "parts": [
         {
          "fin": "mi",
@@ -2253,7 +2259,8 @@
       }
      ],
      "audio": "l05-46",
-     "voice": "farid"
+     "voice": "farid",
+     "orders": [[0, 1, 3, 2]]
     }
    ]
   }

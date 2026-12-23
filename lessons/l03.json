@@ -480,7 +480,7 @@
    "type": "teach",
    "id": "l03-14",
    "audio": "l03-14",
-   "say": "Place goes before the verb, just like in lesson 1. Say: unjā miram.",
+   "say": "Now add the place: unjā miram. You'll hear miram unjā too, and both are right. Say them both.",
    "en": "I go there",
    "fa": "اونجا می‌رم",
    "fin": "unjā miram",
@@ -547,7 +547,8 @@
      ]
     }
    ],
-   "audio": "l03-15"
+   "audio": "l03-15",
+   "orders": [[1, 0]]
   },
   {
    "type": "teach",
@@ -956,7 +957,7 @@
    "type": "teach",
    "id": "l03-28",
    "audio": "l03-28",
-   "say": "Time first, place before the verb. Fardā unjā miram. Say it out loud.",
+   "say": "Time first, then the place and the verb. Fardā unjā miram. Say it out loud.",
    "en": "Tomorrow I'm going there",
    "fa": "فردا اونجا می‌رم",
    "fin": "fardā unjā miram",
@@ -1033,7 +1034,8 @@
      ]
     }
    ],
-   "audio": "l03-29"
+   "audio": "l03-29",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
@@ -1095,7 +1097,8 @@
      ]
     }
    ],
-   "audio": "l03-31"
+   "audio": "l03-31",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
@@ -1226,7 +1229,8 @@
     }
    ],
    "audio": "l03-35",
-   "hint": "'we' ends in -im, and come is miyāym"
+   "hint": "'we' ends in -im, and come is miyāym",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
@@ -1583,7 +1587,8 @@
        ]
       }
      ],
-     "audio": "l03-42"
+     "audio": "l03-42",
+     "orders": [[0, 2, 1]]
     },
     {
      "type": "prompt",
@@ -1665,7 +1670,8 @@
        ]
       }
      ],
-     "audio": "l03-44"
+     "audio": "l03-44",
+     "orders": [[0, 2, 1]]
     },
     {
      "type": "prompt",
@@ -1763,7 +1769,8 @@
        ]
       }
      ],
-     "audio": "l03-45"
+     "audio": "l03-45",
+     "orders": [[0, 2, 1, 3, 4, 5, 6]]
     },
     {
      "type": "prompt",
@@ -1877,7 +1884,8 @@
        ]
       }
      ],
-     "audio": "l03-47"
+     "audio": "l03-47",
+     "orders": [[0, 1, 3, 2]]
     },
     {
      "type": "prompt",
@@ -1939,7 +1947,8 @@
        ]
       }
      ],
-     "audio": "l03-48"
+     "audio": "l03-48",
+     "orders": [[0, 1, 3, 2]]
     },
     {
      "type": "prompt",

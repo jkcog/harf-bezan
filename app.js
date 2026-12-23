@@ -1,6 +1,9 @@
 // Harf Bezan: say it first, then reveal. No build step; serve this folder statically.
 
+import { isQuestion, isRightOrder, risesAtEnd, spell, wordOrders } from './sentence.js';
+
 const app = document.getElementById('app');
+const status = document.getElementById('status');
 
 const h = (tag, attrs = {}, ...kids) => {
   const e = document.createElement(tag);
@@ -167,19 +170,29 @@ function settingsBar() {
 
 function wordsView(step, { fullFin = true } = {}) {
   const blur = settings.blurFin;
-  const words = step.words.map(w => {
+  const words = step.words.map((w, n) => {
+    const mark = isQuestion(step) && n === step.words.length - 1 ? '؟' : '';
     const parts = w.parts.length ? w.parts : [{ fin: w.fin, role: 'plain', gloss: '' }];
     return h('div', { class: 'word' },
-      h('div', { class: 'fa', lang: 'fa', dir: 'rtl' }, w.fa),
+      h('div', { class: 'fa', lang: 'fa', dir: 'rtl' }, w.fa + mark),
       h('div', { class: 'parts' + (blur ? ' blur' : '') }, parts.map(p =>
         h('div', { class: `part role-${p.role}` },
           h('span', { class: 'fin', onclick: e => e.currentTarget.classList.add('show') }, p.fin),
           p.gloss ? h('span', { class: 'gloss' }, p.gloss) : null))));
   });
-  return h('div', {},
+  return h('div', { role: 'group', 'aria-label': 'Answer', 'data-focus': true, tabindex: '-1' },
     h('div', { class: 'words', dir: 'rtl' }, words),
-    step.fa.trim().endsWith('؟') ? h('p', { class: 'note' }, '↗ question: let your voice rise at the end') : null,
+    risesAtEnd(step) ? h('p', { class: 'note' }, '↗ question: let your voice rise at the end') : null,
     fullFin ? h('div', { class: 'fullfin' + (blur ? ' blur-text' : ''), onclick: e => e.currentTarget.classList.add('show') }, step.fin) : null);
+}
+
+function otherOrder(step) {
+  const other = wordOrders(step)[1];
+  if (!other) return null;
+  const blur = settings.blurFin ? ' blur-text' : '';
+  return h('p', { class: 'also' }, 'Also right: ',
+    h('span', { class: 'fa', lang: 'fa', dir: 'rtl' }, other.map(w => w.fa).join(' ') + (isQuestion(step) ? '؟' : '')), ' ',
+    h('span', { class: 'fin' + blur, onclick: e => e.currentTarget.classList.add('show') }, spell(other)));
 }
 
 function topbar() {
@@ -230,7 +243,7 @@ function homeView() {
 
   return h('div', {},
     h('a', { class: 'hub-link', href: 'https://jkcog.github.io/persian-resources/' }, '← Persian Learning Center'),
-    h('div', { class: 'brand' }, h('h1', {}, 'Harf Bezan'), h('span', { class: 'fa', lang: 'fa' }, 'حرف بزن')),
+    h('div', { class: 'brand' }, h('h1', { 'data-focus': true, tabindex: '-1' }, 'Harf Bezan'), h('span', { class: 'fa', lang: 'fa' }, 'حرف بزن')),
     h('p', { class: 'tag' }, 'Speak colloquial Persian from the first minute. Say it out loud first, then check.'),
     track,
     h('div', { class: 'carousel-nav' }, prevBtn, h('div', { class: 'dots' }, dots), nextBtn),
@@ -241,7 +254,7 @@ function teachView(step) {
   return h('div', { class: 'card' },
     step.say ? h('div', { class: 'say' }, step.say) : null,
     h('div', { class: 'label' }, 'In Persian'),
-    h('div', { class: 'en' }, step.en),
+    h('h2', { class: 'en', 'data-focus': true, tabindex: '-1' }, step.en),
     wordsView(step),
     step.note ? h('p', { class: 'note' }, step.note) : null,
     h('div', { class: 'actions' }, listenBtn(step),
@@ -251,7 +264,7 @@ function teachView(step) {
 function interludeView(step) {
   return h('div', { class: 'card' },
     h('div', { class: 'label' }, 'Your turn'),
-    h('div', { class: 'say' }, step.say),
+    h('div', { class: 'say', 'data-focus': true, tabindex: '-1' }, step.say),
     h('div', { class: 'actions' }, h('span', { class: 'grow' }), h('button', { class: 'primary', onclick: next }, 'Start →')));
 }
 
@@ -262,16 +275,14 @@ function reveal(step, byBuild) {
 }
 
 function checkBuild(step, slotsInner) {
-  const answer = step.words.map(w => w.fin);
-  const got = S.built.map(k => S.bank.find(b => b.k === k).fin);
-  if (got.join() === answer.join()) { reveal(step, true); return; }
+  if (isRightOrder(step, S.built.map(k => S.bank.find(b => b.k === k)))) { reveal(step, true); return; }
+  status.textContent = 'Not that order. Try again.';
   slotsInner.classList.add('wrong');
   slotsInner.addEventListener('animationend', () => { S.built = []; render(); }, { once: true });
 }
 
 function builder(step) {
-  const answer = step.words.map(w => w.fin);
-  const full = S.built.length === answer.length;
+  const full = S.built.length === step.words.length;
   const slotsInner = h('div', { class: 'slots-inner' },
     S.built.length ? S.built.map(k => {
       const w = S.bank.find(b => b.k === k);
@@ -294,7 +305,7 @@ function promptView(step) {
   const card = h('div', { class: 'card' });
   card.append(
     h('div', { class: 'label' }, step.retry ? 'Once more' : 'Say it in Persian'),
-    h('div', { class: 'big' }, step.en.replace(/^How do you say:\s*/i, '').replace(/^Say:\s*/i, '').replace(/\?$/, '')));
+    h('h2', { class: 'big', 'data-focus': S.phase === 'think', tabindex: '-1' }, step.en.replace(/^How do you say:\s*/i, '').replace(/^Say:\s*/i, '').replace(/\?$/, '')));
   if (S.phase === 'think') {
     if (settings.assemble) card.append(builder(step));
     else card.append(h('p', { class: 'hint' }, 'Say it out loud, then reveal.'));
@@ -305,9 +316,10 @@ function promptView(step) {
     if (S.solvedByBuild) card.append(h('p', { class: 'ok center' }, '✓ Built it'));
     card.append(
       wordsView(step),
+      otherOrder(step) ?? '',
       h('div', { class: 'actions' }, listenBtn(step), h('span', { class: 'grow' }),
-        h('button', { onclick: () => rate(step, false) }, 'Not yet'),
-        h('button', { class: 'good', onclick: () => rate(step, true) }, 'Got it ✓')));
+        h('button', { class: 'again', title: 'Press N', onclick: () => rate(step, false) }, 'Not yet'),
+        h('button', { class: 'good', title: 'Press Enter', onclick: () => rate(step, true) }, 'Got it ✓')));
   }
   return card;
 }
@@ -317,7 +329,7 @@ function doneView() {
   return h('div', {},
     h('div', { class: 'card center' },
       h('div', { class: 'label' }, 'Lesson complete'),
-      h('h2', {}, S.lesson.title),
+      h('h2', { 'data-focus': true, tabindex: '-1' }, S.lesson.title),
       h('div', { class: 'stat' }, `${first}/${S.total}`),
       h('p', { class: 'hint' }, 'right first time'),
       h('p', { class: 'goal' }, S.lesson.goal),
@@ -326,7 +338,29 @@ function doneView() {
         h('button', { class: 'primary', onclick: () => { S.view = 'home'; render(); } }, 'Home'))));
 }
 
+// A redraw throws the old buttons away. When the step moves on, focus goes to
+// the new text so screen readers read it. While building a sentence from the
+// keyboard, focus goes to the next useful button instead.
+let lastPlace = null;
+
+function placeFocus(byKeyboard) {
+  const place = [S.view, S.i, S.phase].join();
+  const moved = place !== lastPlace;
+  const first = lastPlace === null;
+  lastPlace = place;
+  if (first) return;
+  if (moved) {
+    status.textContent = '';
+    app.querySelector('[data-focus]')?.focus({ preventScroll: true });
+  } else if (byKeyboard) {
+    const full = S.phase === 'think' && S.built.length > 0 && !app.querySelector('.bank .chip:enabled');
+    app.querySelector(full ? 'button.primary' : '.bank .chip:enabled')?.focus({ preventScroll: true });
+  }
+}
+
 function render() {
+  const old = document.activeElement;
+  const byKeyboard = old instanceof HTMLButtonElement && old.matches(':focus-visible');
   app.replaceChildren();
   app.className = `view-${S.view}`;
   if (S.view === 'home') app.append(homeView());
@@ -335,9 +369,10 @@ function render() {
     const step = S.queue[S.i];
     app.append(topbar(),
       step.type === 'teach' ? teachView(step) : step.type === 'interlude' ? interludeView(step) : promptView(step),
-      audioMissing && settings.sound ? h('p', { class: 'warn' }, 'No audio file found. Run scripts/generate_audio.py to create it.') : '',
+      audioMissing && settings.sound ? h('p', { class: 'warn' }, 'This clip would not play. You can carry on without it.') : '',
       legend());
   }
+  placeFocus(byKeyboard);
 }
 
 document.addEventListener('keydown', e => {
@@ -345,8 +380,10 @@ document.addEventListener('keydown', e => {
     document.querySelector(`.carousel-nav button:${e.key === 'ArrowLeft' ? 'first-child' : 'last-child'}`)?.click();
     return;
   }
-  if (e.key !== 'Enter' || document.activeElement instanceof HTMLButtonElement) return;
-  document.querySelector('button.primary')?.click();
+  if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return;
+  if (e.key.toLowerCase() === 'n') { document.querySelector('button.again')?.click(); return; }
+  if (e.key !== 'Enter' || document.activeElement?.matches('button, a, input')) return;
+  document.querySelector(S.view === 'home' ? '.lesson.is-active button.primary' : 'button.primary, button.good')?.click();
 });
 
 load().catch(err => {

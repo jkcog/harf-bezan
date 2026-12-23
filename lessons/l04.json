@@ -575,7 +575,7 @@
    "type": "teach",
    "id": "l04-14",
    "audio": "l04-14",
-   "say": "To say I didn't go, put na- in front: naraftam. Na- replaces both ne- and mi-, because the past has no mi-. Say it out loud.",
+   "say": "To say I didn't go, put na- in front: naraftam. Ne- only goes in front of mi-. Raftam has no mi-, so it takes na-. Say it out loud.",
    "en": "I didn't go",
    "fa": "نرفتم",
    "fin": "naraftam",
@@ -602,7 +602,7 @@
      ]
     }
    ],
-   "note": "na- + raft + -am. Past negative is na-, not ne-."
+   "note": "na- + raft + -am. ne- before mi- (nemikhāstam), na- before anything else."
   },
   {
    "type": "prompt",
@@ -705,23 +705,24 @@
      ]
     }
    ],
-   "audio": "l04-17"
+   "audio": "l04-17",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
    "id": "l04-18",
    "audio": "l04-18",
-   "say": "Now 'come'. Its past stem is omad, and with -am it's omadam. Say it. Don't mix it up with miyām, which is the present.",
+   "say": "Now 'come'. Its past stem is oomad, and with -am it's oomadam. Say it. Don't mix it up with miyām, which is the present.",
    "en": "I came",
    "fa": "اومدم",
-   "fin": "omadam",
+   "fin": "oomadam",
    "words": [
     {
      "fa": "اومدم",
-     "fin": "omadam",
+     "fin": "oomadam",
      "parts": [
       {
-       "fin": "omad",
+       "fin": "oomad",
        "role": "stem",
        "gloss": "came (past stem)"
       },
@@ -733,21 +734,21 @@
      ]
     }
    ],
-   "note": "omad + -am. Compare miyām / biyām, which use the stem yā."
+   "note": "oomad + -am. Compare miyām / biyām, which use the stem yā."
   },
   {
    "type": "prompt",
    "id": "l04-19",
    "en": "How do you say: I came?",
    "fa": "اومدم",
-   "fin": "omadam",
+   "fin": "oomadam",
    "words": [
     {
      "fa": "اومدم",
-     "fin": "omadam",
+     "fin": "oomadam",
      "parts": [
       {
-       "fin": "omad",
+       "fin": "oomad",
        "role": "stem",
        "gloss": "came (past stem)"
       },
@@ -765,10 +766,10 @@
    "type": "teach",
    "id": "l04-20",
    "audio": "l04-20",
-   "say": "Another time word: dishab. It means last night. Say dishab omadam, last night I came.",
+   "say": "Another time word: dishab. It means last night. Say dishab oomadam, last night I came.",
    "en": "Last night I came",
    "fa": "دیشب اومدم",
-   "fin": "dishab omadam",
+   "fin": "dishab oomadam",
    "words": [
     {
      "fa": "دیشب",
@@ -777,10 +778,10 @@
     },
     {
      "fa": "اومدم",
-     "fin": "omadam",
+     "fin": "oomadam",
      "parts": [
       {
-       "fin": "omad",
+       "fin": "oomad",
        "role": "stem",
        "gloss": "came (past stem)"
       },
@@ -798,7 +799,7 @@
    "id": "l04-21",
    "en": "How do you say: Last night I came here?",
    "fa": "دیشب اینجا اومدم",
-   "fin": "dishab injā omadam",
+   "fin": "dishab injā oomadam",
    "words": [
     {
      "fa": "دیشب",
@@ -812,10 +813,10 @@
     },
     {
      "fa": "اومدم",
-     "fin": "omadam",
+     "fin": "oomadam",
      "parts": [
       {
-       "fin": "omad",
+       "fin": "oomad",
        "role": "stem",
        "gloss": "came (past stem)"
       },
@@ -827,7 +828,8 @@
      ]
     }
    ],
-   "audio": "l04-21"
+   "audio": "l04-21",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
@@ -992,16 +994,17 @@
      ]
     }
    ],
-   "audio": "l04-26"
+   "audio": "l04-26",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
    "id": "l04-27",
    "audio": "l04-27",
-   "say": "For we it is -im: omadim. Last night we came here. Say it.",
+   "say": "For we it is -im: oomadim. Last night we came here. Say it.",
    "en": "Last night we came here",
    "fa": "دیشب اینجا اومدیم",
-   "fin": "dishab injā omadim",
+   "fin": "dishab injā oomadim",
    "words": [
     {
      "fa": "دیشب",
@@ -1015,10 +1018,10 @@
     },
     {
      "fa": "اومدیم",
-     "fin": "omadim",
+     "fin": "oomadim",
      "parts": [
       {
-       "fin": "omad",
+       "fin": "oomad",
        "role": "stem",
        "gloss": "came (past stem)"
       },
@@ -1037,7 +1040,7 @@
    "id": "l04-28",
    "en": "How do you say: Last night we came here?",
    "fa": "دیشب اینجا اومدیم",
-   "fin": "dishab injā omadim",
+   "fin": "dishab injā oomadim",
    "words": [
     {
      "fa": "دیشب",
@@ -1051,10 +1054,10 @@
     },
     {
      "fa": "اومدیم",
-     "fin": "omadim",
+     "fin": "oomadim",
      "parts": [
       {
-       "fin": "omad",
+       "fin": "oomad",
        "role": "stem",
        "gloss": "came (past stem)"
       },
@@ -1066,7 +1069,8 @@
      ]
     }
    ],
-   "audio": "l04-28"
+   "audio": "l04-28",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
@@ -1518,7 +1522,7 @@
      "id": "l04-37",
      "en": "Last night we came here",
      "fa": "دیشب اینجا اومدیم",
-     "fin": "dishab injā omadim",
+     "fin": "dishab injā oomadim",
      "words": [
       {
        "fa": "دیشب",
@@ -1532,10 +1536,10 @@
       },
       {
        "fa": "اومدیم",
-       "fin": "omadim",
+       "fin": "oomadim",
        "parts": [
         {
-         "fin": "omad",
+         "fin": "oomad",
          "role": "stem",
          "gloss": "came (past stem)"
         },
@@ -1547,7 +1551,8 @@
        ]
       }
      ],
-     "audio": "l04-37"
+     "audio": "l04-37",
+     "orders": [[0, 2, 1]]
     },
     {
      "type": "prompt",
@@ -1661,7 +1666,8 @@
        ]
       }
      ],
-     "audio": "l04-39"
+     "audio": "l04-39",
+     "orders": [[0, 2, 1]]
     },
     {
      "type": "prompt",
@@ -1761,7 +1767,7 @@
      "id": "l04-42",
      "en": "I came here yesterday",
      "fa": "دیروز اینجا اومدم",
-     "fin": "dirūz injā omadam",
+     "fin": "dirūz injā oomadam",
      "words": [
       {
        "fa": "دیروز",
@@ -1775,10 +1781,10 @@
       },
       {
        "fa": "اومدم",
-       "fin": "omadam",
+       "fin": "oomadam",
        "parts": [
         {
-         "fin": "omad",
+         "fin": "oomad",
          "role": "stem",
          "gloss": "came (past stem)"
         },
@@ -1790,7 +1796,8 @@
        ]
       }
      ],
-     "audio": "l04-42"
+     "audio": "l04-42",
+     "orders": [[0, 2, 1]]
     }
    ]
   }
