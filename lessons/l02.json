@@ -226,7 +226,7 @@
       "id": "l02-07",
       "en": "How do you say: you don't want to go there?",
       "fa": "نمی‌خوای اونجا بری",
-      "fin": "nemikhāy unjā beri",
+      "fin": "nemikhāy oonjā beri",
       "words": [
         {
           "fa": "نمی‌خوای",
@@ -256,7 +256,7 @@
         },
         {
           "fa": "اونجا",
-          "fin": "unjā",
+          "fin": "oonjā",
           "parts": []
         },
         {
@@ -341,14 +341,14 @@
       "type": "teach",
       "id": "l02-09",
       "audio": "l02-09",
-      "say": "'Can' for you: mitūni. Same stem tūn, ending -i. Say it.",
+      "say": "'Can' for you: mitooni. Same stem toon, ending -i. Say it.",
       "en": "you can",
       "fa": "می‌تونی",
-      "fin": "mitūni",
+      "fin": "mitooni",
       "words": [
         {
           "fa": "می‌تونی",
-          "fin": "mitūni",
+          "fin": "mitooni",
           "parts": [
             {
               "fin": "mi",
@@ -356,7 +356,7 @@
               "gloss": "ongoing / present"
             },
             {
-              "fin": "tūn",
+              "fin": "toon",
               "role": "stem",
               "gloss": "can"
             },
@@ -368,7 +368,7 @@
           ]
         }
       ],
-      "note": "mi + tūn + -i."
+      "note": "mi + toon + -i."
     },
     {
       "type": "teach",
@@ -408,11 +408,11 @@
       "id": "l02-11",
       "en": "How do you say: can you eat here??",
       "fa": "می‌تونی اینجا بخوری؟",
-      "fin": "mitūni injā bokhori?",
+      "fin": "mitooni injā bokhori?",
       "words": [
         {
           "fa": "می‌تونی",
-          "fin": "mitūni",
+          "fin": "mitooni",
           "parts": [
             {
               "fin": "mi",
@@ -420,7 +420,7 @@
               "gloss": "ongoing / present"
             },
             {
-              "fin": "tūn",
+              "fin": "toon",
               "role": "stem",
               "gloss": "can"
             },
@@ -466,11 +466,11 @@
       "id": "l02-12",
       "en": "How do you say: you can't go there?",
       "fa": "نمی‌تونی اونجا بری",
-      "fin": "nemitūni unjā beri",
+      "fin": "nemitooni oonjā beri",
       "words": [
         {
           "fa": "نمی‌تونی",
-          "fin": "nemitūni",
+          "fin": "nemitooni",
           "parts": [
             {
               "fin": "ne",
@@ -483,7 +483,7 @@
               "gloss": "ongoing / present"
             },
             {
-              "fin": "tūn",
+              "fin": "toon",
               "role": "stem",
               "gloss": "can"
             },
@@ -496,7 +496,7 @@
         },
         {
           "fa": "اونجا",
-          "fin": "unjā",
+          "fin": "oonjā",
           "parts": []
         },
         {
@@ -529,11 +529,11 @@
       "id": "l02-13",
       "en": "How do you say: I can't eat here?",
       "fa": "نمی‌تونم اینجا بخورم",
-      "fin": "nemitūnam injā bokhoram",
+      "fin": "nemitoonam injā bokhoram",
       "words": [
         {
           "fa": "نمی‌تونم",
-          "fin": "nemitūnam",
+          "fin": "nemitoonam",
           "parts": [
             {
               "fin": "ne",
@@ -546,7 +546,7 @@
               "gloss": "ongoing / present"
             },
             {
-              "fin": "tūn",
+              "fin": "toon",
               "role": "stem",
               "gloss": "can"
             },
@@ -777,7 +777,7 @@
       "id": "l02-19",
       "en": "How do you say: she doesn't want to go there?",
       "fa": "نمی‌خواد اونجا بره",
-      "fin": "nemikhād unjā bere",
+      "fin": "nemikhād oonjā bere",
       "words": [
         {
           "fa": "نمی‌خواد",
@@ -807,7 +807,7 @@
         },
         {
           "fa": "اونجا",
-          "fin": "unjā",
+          "fin": "oonjā",
           "parts": []
         },
         {
@@ -988,14 +988,14 @@
       "type": "teach",
       "id": "l02-23",
       "audio": "l02-23",
-      "say": "'Can' for he or she is mitūne, and 'eat' is bokhore. Both end in -e. Say both.",
+      "say": "'Can' for he or she is mitoone, and 'eat' is bokhore. Both end in -e. Say both.",
       "en": "he/she can; (that) he/she eats",
       "fa": "می‌تونه بخوره",
-      "fin": "mitūne bokhore",
+      "fin": "mitoone bokhore",
       "words": [
         {
           "fa": "می‌تونه",
-          "fin": "mitūne",
+          "fin": "mitoone",
           "parts": [
             {
               "fin": "mi",
@@ -1003,7 +1003,7 @@
               "gloss": "ongoing / present"
             },
             {
-              "fin": "tūn",
+              "fin": "toon",
               "role": "stem",
               "gloss": "can"
             },
@@ -1036,18 +1036,18 @@
           ]
         }
       ],
-      "note": "mitūn + -e; bokhor + -e."
+      "note": "mitoon + -e; bokhor + -e."
     },
     {
       "type": "prompt",
       "id": "l02-24",
       "en": "How do you say: he can't eat here?",
       "fa": "نمی‌تونه اینجا بخوره",
-      "fin": "nemitūne injā bokhore",
+      "fin": "nemitoone injā bokhore",
       "words": [
         {
           "fa": "نمی‌تونه",
-          "fin": "nemitūne",
+          "fin": "nemitoone",
           "parts": [
             {
               "fin": "ne",
@@ -1060,7 +1060,7 @@
               "gloss": "ongoing / present"
             },
             {
-              "fin": "tūn",
+              "fin": "toon",
               "role": "stem",
               "gloss": "can"
             },
@@ -1105,11 +1105,11 @@
       "id": "l02-25",
       "en": "How do you say: can she come there??",
       "fa": "می‌تونه اونجا بیاد؟",
-      "fin": "mitūne unjā biyād?",
+      "fin": "mitoone oonjā biyād?",
       "words": [
         {
           "fa": "می‌تونه",
-          "fin": "mitūne",
+          "fin": "mitoone",
           "parts": [
             {
               "fin": "mi",
@@ -1117,7 +1117,7 @@
               "gloss": "ongoing / present"
             },
             {
-              "fin": "tūn",
+              "fin": "toon",
               "role": "stem",
               "gloss": "can"
             },
@@ -1130,7 +1130,7 @@
         },
         {
           "fa": "اونجا",
-          "fin": "unjā",
+          "fin": "oonjā",
           "parts": []
         },
         {
@@ -1206,10 +1206,10 @@
       "type": "teach",
       "id": "l02-27",
       "audio": "l02-27",
-      "say": "Same for you: 'to', and for he or she: 'un'. 'To mikhāy, un nemikhād': you want, she doesn't. Say it.",
+      "say": "Same for you: 'to', and for he or she: 'oon'. 'To mikhāy, oon nemikhād': you want, she doesn't. Say it.",
       "en": "you want, she doesn't",
       "fa": "تو می‌خوای اون نمی‌خواد",
-      "fin": "to mikhāy un nemikhād",
+      "fin": "to mikhāy oon nemikhād",
       "words": [
         {
           "fa": "تو",
@@ -1245,10 +1245,10 @@
         },
         {
           "fa": "اون",
-          "fin": "un",
+          "fin": "oon",
           "parts": [
             {
-              "fin": "un",
+              "fin": "oon",
               "role": "plain",
               "gloss": "he/she"
             }
@@ -1393,14 +1393,14 @@
       "type": "teach",
       "id": "l02-30",
       "audio": "l02-30",
-      "say": "'Can' for we is mitūnim. Say it.",
+      "say": "'Can' for we is mitoonim. Say it.",
       "en": "we can",
       "fa": "می‌تونیم",
-      "fin": "mitūnim",
+      "fin": "mitoonim",
       "words": [
         {
           "fa": "می‌تونیم",
-          "fin": "mitūnim",
+          "fin": "mitoonim",
           "parts": [
             {
               "fin": "mi",
@@ -1408,7 +1408,7 @@
               "gloss": "ongoing / present"
             },
             {
-              "fin": "tūn",
+              "fin": "toon",
               "role": "stem",
               "gloss": "can"
             },
@@ -1420,18 +1420,18 @@
           ]
         }
       ],
-      "note": "mitūn + -im."
+      "note": "mitoon + -im."
     },
     {
       "type": "prompt",
       "id": "l02-31",
       "en": "How do you say: we can't go there?",
       "fa": "نمی‌تونیم اونجا بریم",
-      "fin": "nemitūnim unjā berim",
+      "fin": "nemitoonim oonjā berim",
       "words": [
         {
           "fa": "نمی‌تونیم",
-          "fin": "nemitūnim",
+          "fin": "nemitoonim",
           "parts": [
             {
               "fin": "ne",
@@ -1444,7 +1444,7 @@
               "gloss": "ongoing / present"
             },
             {
-              "fin": "tūn",
+              "fin": "toon",
               "role": "stem",
               "gloss": "can"
             },
@@ -1457,7 +1457,7 @@
         },
         {
           "fa": "اونجا",
-          "fin": "unjā",
+          "fin": "oonjā",
           "parts": []
         },
         {
@@ -1613,11 +1613,11 @@
       "id": "l02-34",
       "en": "How do you say: you all can't come here?",
       "fa": "نمی‌تونین اینجا بیاین",
-      "fin": "nemitūnin injā biyāyn",
+      "fin": "nemitoonin injā biyāyn",
       "words": [
         {
           "fa": "نمی‌تونین",
-          "fin": "nemitūnin",
+          "fin": "nemitoonin",
           "parts": [
             {
               "fin": "ne",
@@ -1630,7 +1630,7 @@
               "gloss": "ongoing / present"
             },
             {
-              "fin": "tūn",
+              "fin": "toon",
               "role": "stem",
               "gloss": "can"
             },
@@ -1676,7 +1676,7 @@
       "type": "teach",
       "id": "l02-35",
       "audio": "l02-35",
-      "say": "Last person: 'they'. The ending is -n: mikhān, beran, mitūnan, bokhoran. Say them, and the word for they is unā.",
+      "say": "Last person: 'they'. The ending is -n: mikhān, beran, mitoonan, bokhoran. Say them, and the word for they is oonā.",
       "en": "they want to eat",
       "fa": "می‌خوان بخورن",
       "fin": "mikhān bokhoran",
@@ -1724,18 +1724,18 @@
           ]
         }
       ],
-      "note": "-n / -an: 'they'. Unā is the stress word."
+      "note": "-n / -an: 'they'. Oonā is the stress word."
     },
     {
       "type": "prompt",
       "id": "l02-36",
       "en": "How do you say: they can't go there?",
       "fa": "نمی‌تونن اونجا برن",
-      "fin": "nemitūnan unjā beran",
+      "fin": "nemitoonan oonjā beran",
       "words": [
         {
           "fa": "نمی‌تونن",
-          "fin": "nemitūnan",
+          "fin": "nemitoonan",
           "parts": [
             {
               "fin": "ne",
@@ -1748,7 +1748,7 @@
               "gloss": "ongoing / present"
             },
             {
-              "fin": "tūn",
+              "fin": "toon",
               "role": "stem",
               "gloss": "can"
             },
@@ -1761,7 +1761,7 @@
         },
         {
           "fa": "اونجا",
-          "fin": "unjā",
+          "fin": "oonjā",
           "parts": []
         },
         {
@@ -1914,11 +1914,11 @@
           "id": "l02-39",
           "en": "can you eat here?",
           "fa": "می‌تونی اینجا بخوری؟",
-          "fin": "mitūni injā bokhori?",
+          "fin": "mitooni injā bokhori?",
           "words": [
             {
               "fa": "می‌تونی",
-              "fin": "mitūni",
+              "fin": "mitooni",
               "parts": [
                 {
                   "fin": "mi",
@@ -1926,7 +1926,7 @@
                   "gloss": "ongoing / present"
                 },
                 {
-                  "fin": "tūn",
+                  "fin": "toon",
                   "role": "stem",
                   "gloss": "can"
                 },
@@ -1971,11 +1971,11 @@
           "id": "l02-40",
           "en": "we can't go there",
           "fa": "نمی‌تونیم اونجا بریم",
-          "fin": "nemitūnim unjā berim",
+          "fin": "nemitoonim oonjā berim",
           "words": [
             {
               "fa": "نمی‌تونیم",
-              "fin": "nemitūnim",
+              "fin": "nemitoonim",
               "parts": [
                 {
                   "fin": "ne",
@@ -1988,7 +1988,7 @@
                   "gloss": "ongoing / present"
                 },
                 {
-                  "fin": "tūn",
+                  "fin": "toon",
                   "role": "stem",
                   "gloss": "can"
                 },
@@ -2001,7 +2001,7 @@
             },
             {
               "fa": "اونجا",
-              "fin": "unjā",
+              "fin": "oonjā",
               "parts": []
             },
             {
@@ -2086,11 +2086,11 @@
           "id": "l02-42",
           "en": "he can come here",
           "fa": "می‌تونه اینجا بیاد",
-          "fin": "mitūne injā biyād",
+          "fin": "mitoone injā biyād",
           "words": [
             {
               "fa": "می‌تونه",
-              "fin": "mitūne",
+              "fin": "mitoone",
               "parts": [
                 {
                   "fin": "mi",
@@ -2098,7 +2098,7 @@
                   "gloss": "ongoing / present"
                 },
                 {
-                  "fin": "tūn",
+                  "fin": "toon",
                   "role": "stem",
                   "gloss": "can"
                 },
@@ -2144,7 +2144,7 @@
           "id": "l02-43",
           "en": "you all want to go there",
           "fa": "شما می‌خواین اونجا برین",
-          "fin": "shomā mikhāyn unjā berin",
+          "fin": "shomā mikhāyn oonjā berin",
           "words": [
             {
               "fa": "شما",
@@ -2180,7 +2180,7 @@
             },
             {
               "fa": "اونجا",
-              "fin": "unjā",
+              "fin": "oonjā",
               "parts": []
             },
             {
@@ -2213,7 +2213,7 @@
           "id": "l02-44",
           "en": "I don't want to eat here, but she does",
           "fa": "نمی‌خوام اینجا بخورم اون می‌خواد",
-          "fin": "nemikhām injā bokhoram un mikhād",
+          "fin": "nemikhām injā bokhoram oon mikhād",
           "words": [
             {
               "fa": "نمی‌خوام",
@@ -2269,10 +2269,10 @@
             },
             {
               "fa": "اون",
-              "fin": "un",
+              "fin": "oon",
               "parts": [
                 {
-                  "fin": "un",
+                  "fin": "oon",
                   "role": "plain",
                   "gloss": "he/she"
                 }

@@ -320,7 +320,7 @@
    "id": "l05-08",
    "en": "How do you say: Do you want to go there??",
    "fa": "می‌خوای اونجا بری؟",
-   "fin": "mikhāy unjā beri?",
+   "fin": "mikhāy oonjā beri?",
    "words": [
     {
      "fa": "می‌خوای",
@@ -345,7 +345,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -378,7 +378,7 @@
    "id": "l05-09",
    "en": "How do you say: Yes, I want to go there.?",
    "fa": "آره می‌خوام اونجا برم",
-   "fin": "āre mikhām unjā beram",
+   "fin": "āre mikhām oonjā beram",
    "words": [
     {
      "fa": "آره",
@@ -408,7 +408,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -631,7 +631,7 @@
    "id": "l05-14",
    "en": "How do you say: I want to go there.?",
    "fa": "می‌خوام اونجا برم",
-   "fin": "mikhām unjā beram",
+   "fin": "mikhām oonjā beram",
    "words": [
     {
      "fa": "می‌خوام",
@@ -656,7 +656,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -1037,7 +1037,7 @@
    "id": "l05-23",
    "en": "How do you say: Why don't you want to go there??",
    "fa": "چرا نمی‌خوای اونجا بری؟",
-   "fin": "cherā nemikhāy unjā beri?",
+   "fin": "cherā nemikhāy oonjā beri?",
    "words": [
     {
      "fa": "چرا",
@@ -1072,7 +1072,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -1195,7 +1195,7 @@
    "id": "l05-27",
    "en": "How do you say: When are you going there??",
    "fa": "کی می‌ری اونجا؟",
-   "fin": "key miri unjā?",
+   "fin": "key miri oonjā?",
    "words": [
     {
      "fa": "کی",
@@ -1225,7 +1225,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     }
    ],
@@ -1522,7 +1522,7 @@
    "id": "l05-33",
    "en": "How do you say: Can I go there??",
    "fa": "میشه اونجا برم؟",
-   "fin": "mishe unjā beram?",
+   "fin": "mishe oonjā beram?",
    "words": [
     {
      "fa": "میشه",
@@ -1547,7 +1547,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -2069,7 +2069,7 @@
      "id": "l05-43",
      "en": "Do you want to eat there?",
      "fa": "می‌خوای اونجا بخوری؟",
-     "fin": "mikhāy unjā bokhori?",
+     "fin": "mikhāy oonjā bokhori?",
      "words": [
       {
        "fa": "می‌خوای",
@@ -2094,7 +2094,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "oonjā",
        "parts": []
       },
       {
@@ -2198,7 +2198,7 @@
      "id": "l05-46",
      "en": "No, I don't want to go there.",
      "fa": "نه نمی‌خوام اونجا برم",
-     "fin": "na nemikhām unjā beram",
+     "fin": "na nemikhām oonjā beram",
      "words": [
       {
        "fa": "نه",
@@ -2233,7 +2233,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "oonjā",
        "parts": []
       },
       {

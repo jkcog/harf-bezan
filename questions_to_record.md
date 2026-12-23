@@ -6,17 +6,17 @@ To replace one, save the recording as `audio/<id>.mp3` for each id listed. `gene
 
 | Persian | transliteration | ids |
 |---|---|---|
-| می‌تونی اینجا بخوری؟ | mitūni injā bokhori? | l02-11, l02-39 |
-| می‌تونه اونجا بیاد؟ | mitūne unjā biyād? | l02-25 |
+| می‌تونی اینجا بخوری؟ | mitooni injā bokhori? | l02-11, l02-39 |
+| می‌تونه اونجا بیاد؟ | mitoone oonjā biyād? | l02-25 |
 | می‌خوای بیای؟ | mikhāy biyāy? | l05-03, l05-04 |
 | می‌خوای اینجا بخوری؟ | mikhāy injā bokhori? | l05-07 |
-| می‌خوای اونجا بری؟ | mikhāy unjā beri? | l05-08 |
+| می‌خوای اونجا بری؟ | mikhāy oonjā beri? | l05-08 |
 | میشه بیام؟ | mishe biyām? | l05-28, l05-29 |
 | میشه اینجا بخورم؟ | mishe injā bokhoram? | l05-30, l05-31, l05-42 |
 | لطفا میشه اینجا بخورم؟ | lotfan mishe injā bokhoram? | l05-32 |
-| میشه اونجا برم؟ | mishe unjā beram? | l05-33 |
+| میشه اونجا برم؟ | mishe oonjā beram? | l05-33 |
 | می‌خواد اینجا بخوره؟ | mikhād injā bokhore? | l05-36 |
 | می‌خوایم اینجا بخوریم؟ | mikhāym injā bokhorim? | l05-39 |
-| می‌خوای اونجا بخوری؟ | mikhāy unjā bokhori? | l05-43 |
+| می‌خوای اونجا بخوری؟ | mikhāy oonjā bokhori? | l05-43 |
 
 Questions with کجا, چی, چرا or کی mostly fall in Persian, so those clips are left as they were.

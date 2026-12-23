@@ -38,7 +38,7 @@ Audio: ~247 clips (a few steps use "voice": "farid"); run scripts/generate_audio
 
 ## Conventions
 - Colloquial spelling, with ZWNJ in می‌/نمی‌ (so TTS and rendering are right): می‌خوام, not می‌خواهم.
-- Transliteration matches noghteh (ā, ū, ī).
+- Transliteration: ā for the long a, "oo" for the long u (oonjā, mitoonam), plain i for the long i.
 - `orders` on a prompt lists other correct word orders as positions in `words`, e.g. `[[0, 2, 1]]`.
 - Question marks go on the step's `fa` and `fin`, never on its `words`.
 - Morpheme `parts` are shown in transliteration only; Persian script is displayed whole because

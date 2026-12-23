@@ -1,13 +1,13 @@
 {
  "id": "l03",
  "title": "Now and tomorrow",
- "goal": "Use the present tense for now and tomorrow: miram, miyām, mikhoram and their negatives, with alān, emruz, fardā, emshab, plus dāram for 'right now'.",
+ "goal": "Use the present tense for now and tomorrow: miram, miyām, mikhoram and their negatives, with alān, emrooz, fardā, emshab, plus dāram for 'right now'.",
  "steps": [
   {
    "type": "teach",
    "id": "l03-01",
    "audio": "l03-01",
-   "say": "Last time you learned beram, 'that I go', which you use after 'want'. Now the real present tense. Take off be- and put mi- instead: mi-r-am, miram. You already know mi- from mikhām and mitūnam. Say it out loud first.",
+   "say": "Last time you learned beram, 'that I go', which you use after 'want'. Now the real present tense. Take off be- and put mi- instead: mi-r-am, miram. You already know mi- from mikhām and mitoonam. Say it out loud first.",
    "en": "I go / I'm going",
    "fa": "می‌رم",
    "fin": "miram",
@@ -480,14 +480,14 @@
    "type": "teach",
    "id": "l03-14",
    "audio": "l03-14",
-   "say": "Now add the place: unjā miram. You'll hear miram unjā too, and both are right. Say them both.",
+   "say": "Now add the place: oonjā miram. You'll hear miram oonjā too, and both are right. Say them both.",
    "en": "I go there",
    "fa": "اونجا می‌رم",
-   "fin": "unjā miram",
+   "fin": "oonjā miram",
    "words": [
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -957,10 +957,10 @@
    "type": "teach",
    "id": "l03-28",
    "audio": "l03-28",
-   "say": "Time first, then the place and the verb. Fardā unjā miram. Say it out loud.",
+   "say": "Time first, then the place and the verb. Fardā oonjā miram. Say it out loud.",
    "en": "Tomorrow I'm going there",
    "fa": "فردا اونجا می‌رم",
-   "fin": "fardā unjā miram",
+   "fin": "fardā oonjā miram",
    "words": [
     {
      "fa": "فردا",
@@ -969,7 +969,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -1000,7 +1000,7 @@
    "id": "l03-29",
    "en": "How do you say: Tomorrow I'm going there?",
    "fa": "فردا اونجا می‌رم",
-   "fin": "fardā unjā miram",
+   "fin": "fardā oonjā miram",
    "words": [
     {
      "fa": "فردا",
@@ -1009,7 +1009,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -1041,14 +1041,14 @@
    "type": "teach",
    "id": "l03-30",
    "audio": "l03-30",
-   "say": "Emruz means 'today'. Say it.",
+   "say": "Emrooz means 'today'. Say it.",
    "en": "today",
    "fa": "امروز",
-   "fin": "emruz",
+   "fin": "emrooz",
    "words": [
     {
      "fa": "امروز",
-     "fin": "emruz",
+     "fin": "emrooz",
      "parts": []
     }
    ]
@@ -1058,11 +1058,11 @@
    "id": "l03-31",
    "en": "How do you say: Today I'm not coming here?",
    "fa": "امروز اینجا نمیام",
-   "fin": "emruz injā nemiyām",
+   "fin": "emrooz injā nemiyām",
    "words": [
     {
      "fa": "امروز",
-     "fin": "emruz",
+     "fin": "emrooz",
      "parts": []
     },
     {
@@ -1448,10 +1448,10 @@
    "type": "teach",
    "id": "l03-41",
    "audio": "l03-41",
-   "say": "Put it together, taking your time. After 'can't' you still use the be- form: nemitūnam biyām. Say the whole thing.",
+   "say": "Put it together, taking your time. After 'can't' you still use the be- form: nemitoonam biyām. Say the whole thing.",
    "en": "I'm going there tomorrow but I can't come today",
    "fa": "فردا اونجا می‌رم ولی امروز نمی‌تونم بیام",
-   "fin": "fardā unjā miram vali emruz nemitūnam biyām",
+   "fin": "fardā oonjā miram vali emrooz nemitoonam biyām",
    "words": [
     {
      "fa": "فردا",
@@ -1460,7 +1460,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -1491,12 +1491,12 @@
     },
     {
      "fa": "امروز",
-     "fin": "emruz",
+     "fin": "emrooz",
      "parts": []
     },
     {
      "fa": "نمی‌تونم",
-     "fin": "nemitūnam",
+     "fin": "nemitoonam",
      "parts": [
       {
        "fin": "ne",
@@ -1509,7 +1509,7 @@
        "gloss": "present (replaces be-)"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -1553,7 +1553,7 @@
      "id": "l03-42",
      "en": "Tomorrow I'm going there",
      "fa": "فردا اونجا می‌رم",
-     "fin": "fardā unjā miram",
+     "fin": "fardā oonjā miram",
      "words": [
       {
        "fa": "فردا",
@@ -1562,7 +1562,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "oonjā",
        "parts": []
       },
       {
@@ -1678,7 +1678,7 @@
      "id": "l03-45",
      "en": "I'm going there tomorrow but I can't come today",
      "fa": "فردا اونجا می‌رم ولی امروز نمی‌تونم بیام",
-     "fin": "fardā unjā miram vali emruz nemitūnam biyām",
+     "fin": "fardā oonjā miram vali emrooz nemitoonam biyām",
      "words": [
       {
        "fa": "فردا",
@@ -1687,7 +1687,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "oonjā",
        "parts": []
       },
       {
@@ -1718,12 +1718,12 @@
       },
       {
        "fa": "امروز",
-       "fin": "emruz",
+       "fin": "emrooz",
        "parts": []
       },
       {
        "fa": "نمی‌تونم",
-       "fin": "nemitūnam",
+       "fin": "nemitoonam",
        "parts": [
         {
          "fin": "ne",
@@ -1736,7 +1736,7 @@
          "gloss": "present (replaces be-)"
         },
         {
-         "fin": "tūn",
+         "fin": "toon",
          "role": "stem",
          "gloss": "can"
         },
@@ -1824,11 +1824,11 @@
      "id": "l03-47",
      "en": "Today I don't want to go there",
      "fa": "امروز نمی‌خوام اونجا برم",
-     "fin": "emruz nemikhām unjā beram",
+     "fin": "emrooz nemikhām oonjā beram",
      "words": [
       {
        "fa": "امروز",
-       "fin": "emruz",
+       "fin": "emrooz",
        "parts": []
       },
       {
@@ -1859,7 +1859,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "oonjā",
        "parts": []
       },
       {

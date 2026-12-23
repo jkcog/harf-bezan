@@ -397,14 +397,14 @@
    "type": "teach",
    "id": "l04-10",
    "audio": "l04-10",
-   "say": "Two time words. Dirūz means yesterday. Say dirūz raftam.",
+   "say": "Two time words. Dirooz means yesterday. Say dirooz raftam.",
    "en": "Yesterday I went",
    "fa": "دیروز رفتم",
-   "fin": "dirūz raftam",
+   "fin": "dirooz raftam",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dirooz",
      "parts": []
     },
     {
@@ -430,11 +430,11 @@
    "id": "l04-11",
    "en": "How do you say: Yesterday I went?",
    "fa": "دیروز رفتم",
-   "fin": "dirūz raftam",
+   "fin": "dirooz raftam",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dirooz",
      "parts": []
     },
     {
@@ -460,14 +460,14 @@
    "type": "teach",
    "id": "l04-12",
    "audio": "l04-12",
-   "say": "Now contrast it with lesson three. Fardā miram, tomorrow I'm going. Past: raftam. Present as future: miram. Say the whole thing: dirūz raftam, fardā miram.",
+   "say": "Now contrast it with lesson three. Fardā miram, tomorrow I'm going. Past: raftam. Present as future: miram. Say the whole thing: dirooz raftam, fardā miram.",
    "en": "Yesterday I went, tomorrow I'm going",
    "fa": "دیروز رفتم فردا می‌رم",
-   "fin": "dirūz raftam fardā miram",
+   "fin": "dirooz raftam fardā miram",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dirooz",
      "parts": []
     },
     {
@@ -519,11 +519,11 @@
    "id": "l04-13",
    "en": "How do you say: Yesterday I went, tomorrow I'm going?",
    "fa": "دیروز رفتم فردا می‌رم",
-   "fin": "dirūz raftam fardā miram",
+   "fin": "dirooz raftam fardā miram",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dirooz",
      "parts": []
     },
     {
@@ -640,11 +640,11 @@
    "id": "l04-16",
    "en": "How do you say: Yesterday I didn't go?",
    "fa": "دیروز نرفتم",
-   "fin": "dirūz naraftam",
+   "fin": "dirooz naraftam",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dirooz",
      "parts": []
     },
     {
@@ -676,16 +676,16 @@
    "id": "l04-17",
    "en": "How do you say: I went there yesterday?",
    "fa": "دیروز اونجا رفتم",
-   "fin": "dirūz unjā raftam",
+   "fin": "dirooz oonjā raftam",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dirooz",
      "parts": []
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -936,19 +936,19 @@
    "type": "teach",
    "id": "l04-25",
    "audio": "l04-25",
-   "say": "Now other people. For he or she, the past has no ending at all, just the stem: raft. Compare the present, where it was -e. Say dirūz unjā raft. She went there yesterday.",
+   "say": "Now other people. For he or she, the past has no ending at all, just the stem: raft. Compare the present, where it was -e. Say dirooz oonjā raft. She went there yesterday.",
    "en": "She went there yesterday",
    "fa": "دیروز اونجا رفت",
-   "fin": "dirūz unjā raft",
+   "fin": "dirooz oonjā raft",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dirooz",
      "parts": []
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -970,16 +970,16 @@
    "id": "l04-26",
    "en": "How do you say: She went there yesterday?",
    "fa": "دیروز اونجا رفت",
-   "fin": "dirūz unjā raft",
+   "fin": "dirooz oonjā raft",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dirooz",
      "parts": []
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -1076,14 +1076,14 @@
    "type": "teach",
    "id": "l04-29",
    "audio": "l04-29",
-   "say": "For you, one person, it is -i: rafti. Dirūz rafti. You went yesterday. Compare present miri.",
+   "say": "For you, one person, it is -i: rafti. Dirooz rafti. You went yesterday. Compare present miri.",
    "en": "You went yesterday",
    "fa": "دیروز رفتی",
-   "fin": "dirūz rafti",
+   "fin": "dirooz rafti",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dirooz",
      "parts": []
     },
     {
@@ -1109,11 +1109,11 @@
    "id": "l04-30",
    "en": "How do you say: You went yesterday?",
    "fa": "دیروز رفتی",
-   "fin": "dirūz rafti",
+   "fin": "dirooz rafti",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dirooz",
      "parts": []
     },
     {
@@ -1139,14 +1139,14 @@
    "type": "teach",
    "id": "l04-31",
    "audio": "l04-31",
-   "say": "For they, -an. Dirūz raftan. They went yesterday. The pattern is the same as before: stem plus the ending you know.",
+   "say": "For they, -an. Dirooz raftan. They went yesterday. The pattern is the same as before: stem plus the ending you know.",
    "en": "They went yesterday",
    "fa": "دیروز رفتن",
-   "fin": "dirūz raftan",
+   "fin": "dirooz raftan",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dirooz",
      "parts": []
     },
     {
@@ -1171,14 +1171,14 @@
    "type": "teach",
    "id": "l04-32",
    "audio": "l04-32",
-   "say": "Now 'couldn't'. Mitūnam is I can. Past: mitūnestam, I could. With ne- in front: nemitūnestam, I couldn't. Say it, then add bokhoram.",
+   "say": "Now 'couldn't'. Mitoonam is I can. Past: mitoonestam, I could. With ne- in front: nemitoonestam, I couldn't. Say it, then add bokhoram.",
    "en": "I couldn't eat",
    "fa": "نمی‌تونستم بخورم",
-   "fin": "nemitūnestam bokhoram",
+   "fin": "nemitoonestam bokhoram",
    "words": [
     {
      "fa": "نمی‌تونستم",
-     "fin": "nemitūnestam",
+     "fin": "nemitoonestam",
      "parts": [
       {
        "fin": "ne",
@@ -1191,7 +1191,7 @@
        "gloss": "ongoing"
       },
       {
-       "fin": "tūnest",
+       "fin": "toonest",
        "role": "stem",
        "gloss": "could (past stem)"
       },
@@ -1224,18 +1224,18 @@
      ]
     }
    ],
-   "note": "ne- + mi- + tūnest + -am. The 'to eat' part stays bokhoram."
+   "note": "ne- + mi- + toonest + -am. The 'to eat' part stays bokhoram."
   },
   {
    "type": "prompt",
    "id": "l04-33",
    "en": "How do you say: I couldn't eat?",
    "fa": "نمی‌تونستم بخورم",
-   "fin": "nemitūnestam bokhoram",
+   "fin": "nemitoonestam bokhoram",
    "words": [
     {
      "fa": "نمی‌تونستم",
-     "fin": "nemitūnestam",
+     "fin": "nemitoonestam",
      "parts": [
       {
        "fin": "ne",
@@ -1248,7 +1248,7 @@
        "gloss": "ongoing"
       },
       {
-       "fin": "tūnest",
+       "fin": "toonest",
        "role": "stem",
        "gloss": "could (past stem)"
       },
@@ -1290,7 +1290,7 @@
    "say": "Now put two pieces together with vali, which means but. I wanted to eat, but I couldn't. Say it out loud.",
    "en": "I wanted to eat but I couldn't",
    "fa": "می‌خواستم بخورم ولی نمی‌تونستم",
-   "fin": "mikhāstam bokhoram vali nemitūnestam",
+   "fin": "mikhāstam bokhoram vali nemitoonestam",
    "words": [
     {
      "fa": "می‌خواستم",
@@ -1341,7 +1341,7 @@
     },
     {
      "fa": "نمی‌تونستم",
-     "fin": "nemitūnestam",
+     "fin": "nemitoonestam",
      "parts": [
       {
        "fin": "ne",
@@ -1354,7 +1354,7 @@
        "gloss": "ongoing"
       },
       {
-       "fin": "tūnest",
+       "fin": "toonest",
        "role": "stem",
        "gloss": "could (past stem)"
       },
@@ -1372,7 +1372,7 @@
    "id": "l04-35",
    "en": "How do you say: I wanted to eat but I couldn't?",
    "fa": "می‌خواستم بخورم ولی نمی‌تونستم",
-   "fin": "mikhāstam bokhoram vali nemitūnestam",
+   "fin": "mikhāstam bokhoram vali nemitoonestam",
    "words": [
     {
      "fa": "می‌خواستم",
@@ -1423,7 +1423,7 @@
     },
     {
      "fa": "نمی‌تونستم",
-     "fin": "nemitūnestam",
+     "fin": "nemitoonestam",
      "parts": [
       {
        "fin": "ne",
@@ -1436,7 +1436,7 @@
        "gloss": "ongoing"
       },
       {
-       "fin": "tūnest",
+       "fin": "toonest",
        "role": "stem",
        "gloss": "could (past stem)"
       },
@@ -1460,11 +1460,11 @@
      "id": "l04-36",
      "en": "Yesterday I didn't want to go",
      "fa": "دیروز نمی‌خواستم برم",
-     "fin": "dirūz nemikhāstam beram",
+     "fin": "dirooz nemikhāstam beram",
      "words": [
       {
        "fa": "دیروز",
-       "fin": "dirūz",
+       "fin": "dirooz",
        "parts": []
       },
       {
@@ -1559,7 +1559,7 @@
      "id": "l04-38",
      "en": "I wanted to eat but I couldn't",
      "fa": "می‌خواستم بخورم ولی نمی‌تونستم",
-     "fin": "mikhāstam bokhoram vali nemitūnestam",
+     "fin": "mikhāstam bokhoram vali nemitoonestam",
      "words": [
       {
        "fa": "می‌خواستم",
@@ -1610,7 +1610,7 @@
       },
       {
        "fa": "نمی‌تونستم",
-       "fin": "nemitūnestam",
+       "fin": "nemitoonestam",
        "parts": [
         {
          "fin": "ne",
@@ -1623,7 +1623,7 @@
          "gloss": "ongoing"
         },
         {
-         "fin": "tūnest",
+         "fin": "toonest",
          "role": "stem",
          "gloss": "could (past stem)"
         },
@@ -1642,16 +1642,16 @@
      "id": "l04-39",
      "en": "She went there yesterday",
      "fa": "دیروز اونجا رفت",
-     "fin": "dirūz unjā raft",
+     "fin": "dirooz oonjā raft",
      "words": [
       {
        "fa": "دیروز",
-       "fin": "dirūz",
+       "fin": "dirooz",
        "parts": []
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "oonjā",
        "parts": []
       },
       {
@@ -1674,11 +1674,11 @@
      "id": "l04-40",
      "en": "Yesterday I went, tomorrow I'm going",
      "fa": "دیروز رفتم فردا می‌رم",
-     "fin": "dirūz raftam fardā miram",
+     "fin": "dirooz raftam fardā miram",
      "words": [
       {
        "fa": "دیروز",
-       "fin": "dirūz",
+       "fin": "dirooz",
        "parts": []
       },
       {
@@ -1767,11 +1767,11 @@
      "id": "l04-42",
      "en": "I came here yesterday",
      "fa": "دیروز اینجا اومدم",
-     "fin": "dirūz injā oomadam",
+     "fin": "dirooz injā oomadam",
      "words": [
       {
        "fa": "دیروز",
-       "fin": "dirūz",
+       "fin": "dirooz",
        "parts": []
       },
       {

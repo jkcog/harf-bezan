@@ -645,11 +645,11 @@
    "say": null,
    "en": "there",
    "fa": "اونجا",
-   "fin": "unjā",
+   "fin": "oonjā",
    "words": [
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     }
    ]
@@ -717,7 +717,7 @@
    "id": "l01-18",
    "en": "How do you say: I don't want to go there?",
    "fa": "نمی‌خوام برم اونجا",
-   "fin": "nemikhām beram unjā",
+   "fin": "nemikhām beram oonjā",
    "words": [
     {
      "fa": "نمی‌خوام",
@@ -768,7 +768,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     }
    ],
@@ -782,11 +782,11 @@
    "say": "Here's the payoff. Swap 'want' for 'can' and everything else stays exactly the same.",
    "en": "I can",
    "fa": "می‌تونم",
-   "fin": "mitūnam",
+   "fin": "mitoonam",
    "words": [
     {
      "fa": "می‌تونم",
-     "fin": "mitūnam",
+     "fin": "mitoonam",
      "parts": [
       {
        "fin": "mi",
@@ -794,7 +794,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -806,18 +806,18 @@
      ]
     }
    ],
-   "note": "mi- + tūn + -am. Same pattern as mikhām."
+   "note": "mi- + toon + -am. Same pattern as mikhām."
   },
   {
    "type": "prompt",
    "id": "l01-20",
    "en": "How do you say: I can go?",
    "fa": "می‌تونم برم",
-   "fin": "mitūnam beram",
+   "fin": "mitoonam beram",
    "words": [
     {
      "fa": "می‌تونم",
-     "fin": "mitūnam",
+     "fin": "mitoonam",
      "parts": [
       {
        "fin": "mi",
@@ -825,7 +825,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -865,11 +865,11 @@
    "id": "l01-21",
    "en": "How do you say: I can't come?",
    "fa": "نمی‌تونم بیام",
-   "fin": "nemitūnam biyām",
+   "fin": "nemitoonam biyām",
    "words": [
     {
      "fa": "نمی‌تونم",
-     "fin": "nemitūnam",
+     "fin": "nemitoonam",
      "parts": [
       {
        "fin": "ne",
@@ -882,7 +882,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -922,11 +922,11 @@
    "id": "l01-22",
    "en": "How do you say: I can't eat here?",
    "fa": "نمی‌تونم اینجا بخورم",
-   "fin": "nemitūnam injā bokhoram",
+   "fin": "nemitoonam injā bokhoram",
    "words": [
     {
      "fa": "نمی‌تونم",
-     "fin": "nemitūnam",
+     "fin": "nemitoonam",
      "parts": [
       {
        "fin": "ne",
@@ -939,7 +939,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -990,7 +990,7 @@
      "id": "l01-23",
      "en": "I don't want to go there",
      "fa": "نمی‌خوام اونجا برم",
-     "fin": "nemikhām unjā beram",
+     "fin": "nemikhām oonjā beram",
      "words": [
       {
        "fa": "نمی‌خوام",
@@ -1020,7 +1020,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "oonjā",
        "parts": []
       },
       {
@@ -1053,11 +1053,11 @@
      "id": "l01-24",
      "en": "I can eat here",
      "fa": "می‌تونم اینجا بخورم",
-     "fin": "mitūnam injā bokhoram",
+     "fin": "mitoonam injā bokhoram",
      "words": [
       {
        "fa": "می‌تونم",
-       "fin": "mitūnam",
+       "fin": "mitoonam",
        "parts": [
         {
          "fin": "mi",
@@ -1065,7 +1065,7 @@
          "gloss": "ongoing / present"
         },
         {
-         "fin": "tūn",
+         "fin": "toon",
          "role": "stem",
          "gloss": "can"
         },
@@ -1110,7 +1110,7 @@
      "id": "l01-25",
      "en": "I want to come there",
      "fa": "می‌خوام اونجا بیام",
-     "fin": "mikhām unjā biyām",
+     "fin": "mikhām oonjā biyām",
      "words": [
       {
        "fa": "می‌خوام",
@@ -1135,7 +1135,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "oonjā",
        "parts": []
       },
       {
@@ -1168,11 +1168,11 @@
      "id": "l01-26",
      "en": "I can't go",
      "fa": "نمی‌تونم برم",
-     "fin": "nemitūnam beram",
+     "fin": "nemitoonam beram",
      "words": [
       {
        "fa": "نمی‌تونم",
-       "fin": "nemitūnam",
+       "fin": "nemitoonam",
        "parts": [
         {
          "fin": "ne",
@@ -1185,7 +1185,7 @@
          "gloss": "ongoing / present"
         },
         {
-         "fin": "tūn",
+         "fin": "toon",
          "role": "stem",
          "gloss": "can"
         },

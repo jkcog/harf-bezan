@@ -160,7 +160,7 @@
    "id": "l06-05",
    "en": "How do you say: I have to come there?",
    "fa": "باید اونجا بیام",
-   "fin": "bāyad unjā biyām",
+   "fin": "bāyad oonjā biyām",
    "words": [
     {
      "fa": "باید",
@@ -175,7 +175,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -335,7 +335,7 @@
      ]
     }
    ],
-   "note": "Compare mikhāy / mitūni: the person lives on the verb, not on bāyad."
+   "note": "Compare mikhāy / mitooni: the person lives on the verb, not on bāyad."
   },
   {
    "type": "prompt",
@@ -479,7 +479,7 @@
    "id": "l06-12",
    "en": "How do you say: Tomorrow I have to go there?",
    "fa": "فردا باید اونجا برم",
-   "fin": "fardā bāyad unjā beram",
+   "fin": "fardā bāyad oonjā beram",
    "words": [
     {
      "fa": "فردا",
@@ -499,7 +499,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -581,7 +581,7 @@
    "id": "l06-14",
    "en": "How do you say: You shouldn't go there?",
    "fa": "نباید اونجا بری",
-   "fin": "nabāyad unjā beri",
+   "fin": "nabāyad oonjā beri",
    "words": [
     {
      "fa": "نباید",
@@ -601,7 +601,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -634,7 +634,7 @@
    "id": "l06-15",
    "en": "How do you say: He mustn't come here today?",
    "fa": "نباید امروز اینجا بیاد",
-   "fin": "nabāyad emruz injā biyād",
+   "fin": "nabāyad emrooz injā biyād",
    "words": [
     {
      "fa": "نباید",
@@ -654,7 +654,7 @@
     },
     {
      "fa": "امروز",
-     "fin": "emruz",
+     "fin": "emrooz",
      "parts": []
     },
     {
@@ -691,10 +691,10 @@
    "type": "teach",
    "id": "l06-16",
    "audio": "l06-16",
-   "say": "Now we join ideas. Vali means 'but'. Listen: I want to go, but I can't. Mikhām beram, vali nemitūnam. Say it.",
+   "say": "Now we join ideas. Vali means 'but'. Listen: I want to go, but I can't. Mikhām beram, vali nemitoonam. Say it.",
    "en": "I want to go but I can't",
    "fa": "می‌خوام برم ولی نمی‌تونم",
-   "fin": "mikhām beram vali nemitūnam",
+   "fin": "mikhām beram vali nemitoonam",
    "words": [
     {
      "fa": "می‌خوام",
@@ -745,7 +745,7 @@
     },
     {
      "fa": "نمی‌تونم",
-     "fin": "nemitūnam",
+     "fin": "nemitoonam",
      "parts": [
       {
        "fin": "ne",
@@ -758,7 +758,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -770,14 +770,14 @@
      ]
     }
    ],
-   "note": "After vali you can drop the verb: nemitūnam alone means 'I can't (do it)'."
+   "note": "After vali you can drop the verb: nemitoonam alone means 'I can't (do it)'."
   },
   {
    "type": "prompt",
    "id": "l06-17",
    "en": "How do you say: I want to come but I can't?",
    "fa": "می‌خوام بیام ولی نمی‌تونم",
-   "fin": "mikhām biyām vali nemitūnam",
+   "fin": "mikhām biyām vali nemitoonam",
    "words": [
     {
      "fa": "می‌خوام",
@@ -828,7 +828,7 @@
     },
     {
      "fa": "نمی‌تونم",
-     "fin": "nemitūnam",
+     "fin": "nemitoonam",
      "parts": [
       {
        "fin": "ne",
@@ -841,7 +841,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -860,11 +860,11 @@
    "id": "l06-18",
    "en": "How do you say: I can't go but you can?",
    "fa": "نمی‌تونم برم ولی می‌تونی بری",
-   "fin": "nemitūnam beram vali mitūni beri",
+   "fin": "nemitoonam beram vali mitooni beri",
    "words": [
     {
      "fa": "نمی‌تونم",
-     "fin": "nemitūnam",
+     "fin": "nemitoonam",
      "parts": [
       {
        "fin": "ne",
@@ -877,7 +877,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -916,7 +916,7 @@
     },
     {
      "fa": "می‌تونی",
-     "fin": "mitūni",
+     "fin": "mitooni",
      "parts": [
       {
        "fin": "mi",
@@ -924,7 +924,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -1054,7 +1054,7 @@
    "id": "l06-20",
    "en": "How do you say: Tomorrow I have to go there but I don't want to?",
    "fa": "فردا باید اونجا برم ولی نمی‌خوام",
-   "fin": "fardā bāyad unjā beram vali nemikhām",
+   "fin": "fardā bāyad oonjā beram vali nemikhām",
    "words": [
     {
      "fa": "فردا",
@@ -1074,7 +1074,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -1138,14 +1138,14 @@
    "type": "teach",
    "id": "l06-21",
    "audio": "l06-21",
-   "say": "Next word: chon, 'because'. Nemitūnam beram, chon bāyad bokhoram. I can't go because I have to eat. Say it.",
+   "say": "Next word: chon, 'because'. Nemitoonam beram, chon bāyad bokhoram. I can't go because I have to eat. Say it.",
    "en": "I can't go because I have to eat",
    "fa": "نمی‌تونم برم چون باید بخورم",
-   "fin": "nemitūnam beram chon bāyad bokhoram",
+   "fin": "nemitoonam beram chon bāyad bokhoram",
    "words": [
     {
      "fa": "نمی‌تونم",
-     "fin": "nemitūnam",
+     "fin": "nemitoonam",
      "parts": [
       {
        "fin": "ne",
@@ -1158,7 +1158,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -1234,11 +1234,11 @@
    "id": "l06-22",
    "en": "How do you say: I can't come because I have to go there?",
    "fa": "نمی‌تونم بیام چون باید اونجا برم",
-   "fin": "nemitūnam biyām chon bāyad unjā beram",
+   "fin": "nemitoonam biyām chon bāyad oonjā beram",
    "words": [
     {
      "fa": "نمی‌تونم",
-     "fin": "nemitūnam",
+     "fin": "nemitoonam",
      "parts": [
       {
        "fin": "ne",
@@ -1251,7 +1251,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -1301,7 +1301,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -1334,11 +1334,11 @@
    "id": "l06-23",
    "en": "How do you say: You can't eat here because we have to go?",
    "fa": "نمی‌تونی اینجا بخوری چون باید بریم",
-   "fin": "nemitūni injā bokhori chon bāyad berim",
+   "fin": "nemitooni injā bokhori chon bāyad berim",
    "words": [
     {
      "fa": "نمی‌تونی",
-     "fin": "nemitūni",
+     "fin": "nemitooni",
      "parts": [
       {
        "fin": "ne",
@@ -1351,7 +1351,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -1433,7 +1433,7 @@
    "id": "l06-24",
    "en": "How do you say: Why can't you come??",
    "fa": "چرا نمی‌تونی بیای؟",
-   "fin": "cherā nemitūni biyāy?",
+   "fin": "cherā nemitooni biyāy?",
    "words": [
     {
      "fa": "چرا",
@@ -1442,7 +1442,7 @@
     },
     {
      "fa": "نمی‌تونی",
-     "fin": "nemitūni",
+     "fin": "nemitooni",
      "parts": [
       {
        "fin": "ne",
@@ -1455,7 +1455,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -1541,14 +1541,14 @@
    "type": "teach",
    "id": "l06-26",
    "audio": "l06-26",
-   "say": "Now 'or': yā. Say it with me: you can come here or go there. Mitūni injā biyāy yā unjā beri.",
+   "say": "Now 'or': yā. Say it with me: you can come here or go there. Mitooni injā biyāy yā oonjā beri.",
    "en": "you can come here or go there",
    "fa": "می‌تونی اینجا بیای یا اونجا بری",
-   "fin": "mitūni injā biyāy yā unjā beri",
+   "fin": "mitooni injā biyāy yā oonjā beri",
    "words": [
     {
      "fa": "می‌تونی",
-     "fin": "mitūni",
+     "fin": "mitooni",
      "parts": [
       {
        "fin": "mi",
@@ -1556,7 +1556,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -1600,7 +1600,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -1631,7 +1631,7 @@
    "id": "l06-27",
    "en": "How do you say: Do you want to eat here or go there??",
    "fa": "می‌خوای اینجا بخوری یا اونجا بری؟",
-   "fin": "mikhāy injā bokhori yā unjā beri?",
+   "fin": "mikhāy injā bokhori yā oonjā beri?",
    "words": [
     {
      "fa": "می‌خوای",
@@ -1687,7 +1687,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -1721,11 +1721,11 @@
    "id": "l06-28",
    "en": "How do you say: He can come today or tomorrow?",
    "fa": "می‌تونه امروز یا فردا بیاد",
-   "fin": "mitūne emruz yā fardā biyād",
+   "fin": "mitoone emrooz yā fardā biyād",
    "words": [
     {
      "fa": "می‌تونه",
-     "fin": "mitūne",
+     "fin": "mitoone",
      "parts": [
       {
        "fin": "mi",
@@ -1733,7 +1733,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -1746,7 +1746,7 @@
     },
     {
      "fa": "امروز",
-     "fin": "emruz",
+     "fin": "emrooz",
      "parts": []
     },
     {
@@ -1858,7 +1858,7 @@
    "id": "l06-30",
    "en": "How do you say: We want to go there and eat?",
    "fa": "می‌خوایم اونجا بریم و بخوریم",
-   "fin": "mikhāym unjā berim o bokhorim",
+   "fin": "mikhāym oonjā berim o bokhorim",
    "words": [
     {
      "fa": "می‌خوایم",
@@ -1883,7 +1883,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -1942,7 +1942,7 @@
    "id": "l06-31",
    "en": "How do you say: Tonight I have to go but tomorrow I can come?",
    "fa": "امشب باید برم ولی فردا می‌تونم بیام",
-   "fin": "emshab bāyad beram vali fardā mitūnam biyām",
+   "fin": "emshab bāyad beram vali fardā mitoonam biyām",
    "words": [
     {
      "fa": "امشب",
@@ -1993,7 +1993,7 @@
     },
     {
      "fa": "می‌تونم",
-     "fin": "mitūnam",
+     "fin": "mitoonam",
      "parts": [
       {
        "fin": "mi",
@@ -2001,7 +2001,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -2041,16 +2041,16 @@
    "id": "l06-32",
    "en": "How do you say: Today I can't go there because I have to come here and eat?",
    "fa": "امروز نمی‌تونم اونجا برم چون باید اینجا بیام و بخورم",
-   "fin": "emruz nemitūnam unjā beram chon bāyad injā biyām o bokhoram",
+   "fin": "emrooz nemitoonam oonjā beram chon bāyad injā biyām o bokhoram",
    "words": [
     {
      "fa": "امروز",
-     "fin": "emruz",
+     "fin": "emrooz",
      "parts": []
     },
     {
      "fa": "نمی‌تونم",
-     "fin": "nemitūnam",
+     "fin": "nemitoonam",
      "parts": [
       {
        "fin": "ne",
@@ -2063,7 +2063,7 @@
        "gloss": "ongoing / present"
       },
       {
-       "fin": "tūn",
+       "fin": "toon",
        "role": "stem",
        "gloss": "can"
       },
@@ -2076,7 +2076,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "oonjā",
      "parts": []
     },
     {
@@ -2182,7 +2182,7 @@
      "id": "l06-33",
      "en": "I want to go but I can't because I have to eat",
      "fa": "می‌خوام برم ولی نمی‌تونم چون باید بخورم",
-     "fin": "mikhām beram vali nemitūnam chon bāyad bokhoram",
+     "fin": "mikhām beram vali nemitoonam chon bāyad bokhoram",
      "words": [
       {
        "fa": "می‌خوام",
@@ -2233,7 +2233,7 @@
       },
       {
        "fa": "نمی‌تونم",
-       "fin": "nemitūnam",
+       "fin": "nemitoonam",
        "parts": [
         {
          "fin": "ne",
@@ -2246,7 +2246,7 @@
          "gloss": "ongoing / present"
         },
         {
-         "fin": "tūn",
+         "fin": "toon",
          "role": "stem",
          "gloss": "can"
         },
@@ -2302,7 +2302,7 @@
      "id": "l06-34",
      "en": "I have to go there tomorrow but I don't want to",
      "fa": "باید فردا اونجا برم ولی نمی‌خوام",
-     "fin": "bāyad fardā unjā beram vali nemikhām",
+     "fin": "bāyad fardā oonjā beram vali nemikhām",
      "words": [
       {
        "fa": "باید",
@@ -2322,7 +2322,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "oonjā",
        "parts": []
       },
       {
@@ -2386,11 +2386,11 @@
      "id": "l06-35",
      "en": "You can come here or go there",
      "fa": "می‌تونی اینجا بیای یا اونجا بری",
-     "fin": "mitūni injā biyāy yā unjā beri",
+     "fin": "mitooni injā biyāy yā oonjā beri",
      "words": [
       {
        "fa": "می‌تونی",
-       "fin": "mitūni",
+       "fin": "mitooni",
        "parts": [
         {
          "fin": "mi",
@@ -2398,7 +2398,7 @@
          "gloss": "ongoing / present"
         },
         {
-         "fin": "tūn",
+         "fin": "toon",
          "role": "stem",
          "gloss": "can"
         },
@@ -2442,7 +2442,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "oonjā",
        "parts": []
       },
       {
@@ -2475,11 +2475,11 @@
      "id": "l06-36",
      "en": "They can't eat here because they have to go",
      "fa": "نمی‌تونن اینجا بخورن چون باید برن",
-     "fin": "nemitūnan injā bokhoran chon bāyad beran",
+     "fin": "nemitoonan injā bokhoran chon bāyad beran",
      "words": [
       {
        "fa": "نمی‌تونن",
-       "fin": "nemitūnan",
+       "fin": "nemitoonan",
        "parts": [
         {
          "fin": "ne",
@@ -2492,7 +2492,7 @@
          "gloss": "ongoing / present"
         },
         {
-         "fin": "tūn",
+         "fin": "toon",
          "role": "stem",
          "gloss": "can"
         },
@@ -2574,7 +2574,7 @@
      "id": "l06-37",
      "en": "You mustn't go there but he has to go",
      "fa": "نباید اونجا بری ولی باید بره",
-     "fin": "nabāyad unjā beri vali bāyad bere",
+     "fin": "nabāyad oonjā beri vali bāyad bere",
      "words": [
       {
        "fa": "نباید",
@@ -2594,7 +2594,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "oonjā",
        "parts": []
       },
       {
@@ -2731,7 +2731,7 @@
      "id": "l06-39",
      "en": "I have to eat and go but I can't now",
      "fa": "باید بخورم و برم ولی الان نمی‌تونم",
-     "fin": "bāyad bokhoram o beram vali alān nemitūnam",
+     "fin": "bāyad bokhoram o beram vali alān nemitoonam",
      "words": [
       {
        "fa": "باید",
@@ -2803,7 +2803,7 @@
       },
       {
        "fa": "نمی‌تونم",
-       "fin": "nemitūnam",
+       "fin": "nemitoonam",
        "parts": [
         {
          "fin": "ne",
@@ -2816,7 +2816,7 @@
          "gloss": "ongoing / present"
         },
         {
-         "fin": "tūn",
+         "fin": "toon",
          "role": "stem",
          "gloss": "can"
         },
@@ -2835,11 +2835,11 @@
      "id": "l06-40",
      "en": "We can't come because we have to go",
      "fa": "نمی‌تونیم بیایم چون باید بریم",
-     "fin": "nemitūnim biyāym chon bāyad berim",
+     "fin": "nemitoonim biyāym chon bāyad berim",
      "words": [
       {
        "fa": "نمی‌تونیم",
-       "fin": "nemitūnim",
+       "fin": "nemitoonim",
        "parts": [
         {
          "fin": "ne",
@@ -2852,7 +2852,7 @@
          "gloss": "ongoing / present"
         },
         {
-         "fin": "tūn",
+         "fin": "toon",
          "role": "stem",
          "gloss": "can"
         },
