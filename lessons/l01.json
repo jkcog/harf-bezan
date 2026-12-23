@@ -626,7 +626,7 @@
    "type": "teach",
    "id": "l01-15",
    "audio": "l01-15",
-   "say": "Two small words. Persian puts them before the verb.",
+   "say": "Two small words. You'll hear them before the verb and after it. With go and come, after is very common.",
    "en": "here",
    "fa": "اینجا",
    "fin": "injā",
@@ -709,7 +709,8 @@
      "parts": []
     }
    ],
-   "audio": "l01-17"
+   "audio": "l01-17",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "prompt",
@@ -771,7 +772,8 @@
      "parts": []
     }
    ],
-   "audio": "l01-18"
+   "audio": "l01-18",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
@@ -976,7 +978,7 @@
     }
    ],
    "audio": "l01-22",
-   "hint": "Place words go before the verb that follows."
+   "hint": "The place word goes between 'can't' and 'eat'."
   },
   {
    "type": "review",
@@ -1043,7 +1045,8 @@
        ]
       }
      ],
-     "audio": "l01-23"
+     "audio": "l01-23",
+     "orders": [[0, 2, 1]]
     },
     {
      "type": "prompt",
@@ -1157,7 +1160,8 @@
        ]
       }
      ],
-     "audio": "l01-25"
+     "audio": "l01-25",
+     "orders": [[0, 2, 1]]
     },
     {
      "type": "prompt",

@@ -200,7 +200,8 @@
      ]
     }
    ],
-   "audio": "l06-05"
+   "audio": "l06-05",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
@@ -523,7 +524,8 @@
      ]
     }
    ],
-   "audio": "l06-12"
+   "audio": "l06-12",
+   "orders": [[0, 1, 3, 2]]
   },
   {
    "type": "teach",
@@ -572,7 +574,7 @@
      ]
     }
    ],
-   "note": "na- here, not ne-: nabāyad, but nemikhām."
+   "note": "ne- only goes in front of mi-. Bāyad has no mi-, so it takes na-."
   },
   {
    "type": "prompt",
@@ -624,7 +626,8 @@
      ]
     }
    ],
-   "audio": "l06-14"
+   "audio": "l06-14",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "prompt",
@@ -681,7 +684,8 @@
      ]
     }
    ],
-   "audio": "l06-15"
+   "audio": "l06-15",
+   "orders": [[0, 1, 3, 2]]
   },
   {
    "type": "teach",
@@ -1127,7 +1131,8 @@
     }
    ],
    "audio": "l06-20",
-   "hint": "After vali: nemikhām on its own."
+   "hint": "After vali: nemikhām on its own.",
+   "orders": [[0, 1, 3, 2, 4, 5]]
   },
   {
    "type": "teach",
@@ -1321,7 +1326,8 @@
      ]
     }
    ],
-   "audio": "l06-22"
+   "audio": "l06-22",
+   "orders": [[0, 1, 2, 3, 5, 4]]
   },
   {
    "type": "prompt",
@@ -1426,8 +1432,8 @@
    "type": "prompt",
    "id": "l06-24",
    "en": "How do you say: Why can't you come??",
-   "fa": "چرا نمی‌تونی بیای",
-   "fin": "cherā nemitūni biyāy",
+   "fa": "چرا نمی‌تونی بیای؟",
+   "fin": "cherā nemitūni biyāy?",
    "words": [
     {
      "fa": "چرا",
@@ -1624,8 +1630,8 @@
    "type": "prompt",
    "id": "l06-27",
    "en": "How do you say: Do you want to eat here or go there??",
-   "fa": "می‌خوای اینجا بخوری یا اونجا بری",
-   "fin": "mikhāy injā bokhori yā unjā beri",
+   "fa": "می‌خوای اینجا بخوری یا اونجا بری؟",
+   "fin": "mikhāy injā bokhori yā unjā beri?",
    "words": [
     {
      "fa": "می‌خوای",
@@ -1707,7 +1713,8 @@
     }
    ],
    "audio": "l06-27",
-   "hint": "Raise your voice at the end: it's a question."
+   "hint": "Two choices, joined with yā.",
+   "orders": [[0, 1, 2, 3, 5, 4]]
   },
   {
    "type": "prompt",
@@ -1927,7 +1934,8 @@
      ]
     }
    ],
-   "audio": "l06-30"
+   "audio": "l06-30",
+   "orders": [[0, 2, 1, 3, 4]]
   },
   {
    "type": "prompt",
@@ -2161,7 +2169,8 @@
      ]
     }
    ],
-   "audio": "l06-32"
+   "audio": "l06-32",
+   "orders": [[0, 1, 3, 2, 4, 5, 6, 7, 8, 9], [0, 1, 2, 3, 4, 5, 7, 6, 8, 9], [0, 1, 3, 2, 4, 5, 7, 6, 8, 9]]
   },
   {
    "type": "review",
@@ -2369,7 +2378,8 @@
        ]
       }
      ],
-     "audio": "l06-34"
+     "audio": "l06-34",
+     "orders": [[0, 1, 3, 2, 4, 5]]
     },
     {
      "type": "prompt",
@@ -2457,7 +2467,8 @@
        ]
       }
      ],
-     "audio": "l06-35"
+     "audio": "l06-35",
+     "orders": [[0, 2, 1, 3, 4, 5], [0, 1, 2, 3, 5, 4], [0, 2, 1, 3, 5, 4]]
     },
     {
      "type": "prompt",
@@ -2645,14 +2656,15 @@
        ]
       }
      ],
-     "audio": "l06-37"
+     "audio": "l06-37",
+     "orders": [[0, 2, 1, 3, 4, 5]]
     },
     {
      "type": "prompt",
      "id": "l06-38",
      "en": "Do you want to come tomorrow or tonight?",
-     "fa": "می‌خوای فردا بیای یا امشب",
-     "fin": "mikhāy fardā biyāy yā emshab",
+     "fa": "می‌خوای فردا بیای یا امشب؟",
+     "fin": "mikhāy fardā biyāy yā emshab?",
      "words": [
       {
        "fa": "می‌خوای",

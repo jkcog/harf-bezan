@@ -5,8 +5,8 @@
   --line: #e5dcc6;
   --line-soft: #ede5d2;
   --ink: #2c2620;
-  --dim: #8a8070;
-  --accent: #2b8088;
+  --dim: #6f6657;
+  --accent: #28777f;
   --accent-ink: #1f5b61;
   --good: #4f7a5c;
   --bad: #b5533c;
@@ -484,6 +484,30 @@ button:disabled {
 }
 .blur .fin.show {
   filter: none;
+}
+.also {
+  text-align: center;
+  color: var(--dim);
+  font: 14px/1.6 var(--sans);
+  margin-top: 14px;
+}
+.also .fa {
+  font-family: var(--fa);
+  font-size: 19px;
+  color: var(--ink);
+  margin: 0 6px;
+}
+[data-focus]:focus {
+  outline: none;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 .note {
   color: var(--dim);
