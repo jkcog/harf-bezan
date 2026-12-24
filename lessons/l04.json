@@ -7,17 +7,17 @@
    "type": "teach",
    "id": "l04-01",
    "audio": "l04-01",
-   "say": "Today we go back in time. You already know mikhām, I want. To say I wanted, the ending -am stays, mi- stays, and the middle changes: khā becomes khāst. Say it out loud: mikhāstam.",
+   "say": "Today we go back in time. You already know mīkhām, I want. To say I wanted, the ending -am stays, mī- stays, and the middle changes: khā becomes khāst. Say it out loud: mīkhāstam.",
    "en": "I wanted",
    "fa": "می‌خواستم",
-   "fin": "mikhāstam",
+   "fin": "mīkhāstam",
    "words": [
     {
      "fa": "می‌خواستم",
-     "fin": "mikhāstam",
+     "fin": "mīkhāstam",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing"
       },
@@ -34,21 +34,21 @@
      ]
     }
    ],
-   "note": "mi- + khāst + -am. The past ending for 'I' is -am, like beram. The stem khāst is the past stem of 'want'."
+   "note": "mī- + khāst + -am. The past ending for 'I' is -am, like beram. The stem khāst is the past stem of 'want'."
   },
   {
    "type": "prompt",
    "id": "l04-02",
    "en": "How do you say: I wanted?",
    "fa": "می‌خواستم",
-   "fin": "mikhāstam",
+   "fin": "mīkhāstam",
    "words": [
     {
      "fa": "می‌خواستم",
-     "fin": "mikhāstam",
+     "fin": "mīkhāstam",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing"
       },
@@ -71,17 +71,17 @@
    "type": "teach",
    "id": "l04-03",
    "audio": "l04-03",
-   "say": "Now reuse lesson one. You already say mikhām beram, I want to go. Put the past want in front and nothing else changes: mikhāstam beram. I wanted to go. Say it.",
+   "say": "Now reuse lesson one. You already say mīkhām beram, I want to go. Put the past want in front and nothing else changes: mīkhāstam beram. I wanted to go. Say it.",
    "en": "I wanted to go",
    "fa": "می‌خواستم برم",
-   "fin": "mikhāstam beram",
+   "fin": "mīkhāstam beram",
    "words": [
     {
      "fa": "می‌خواستم",
-     "fin": "mikhāstam",
+     "fin": "mīkhāstam",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing"
       },
@@ -125,14 +125,14 @@
    "id": "l04-04",
    "en": "How do you say: I want to go?",
    "fa": "می‌خوام برم",
-   "fin": "mikhām beram",
+   "fin": "mīkhām beram",
    "words": [
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -177,14 +177,14 @@
    "id": "l04-05",
    "en": "How do you say: I wanted to go?",
    "fa": "می‌خواستم برم",
-   "fin": "mikhāstam beram",
+   "fin": "mīkhāstam beram",
    "words": [
     {
      "fa": "می‌خواستم",
-     "fin": "mikhāstam",
+     "fin": "mīkhāstam",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing"
       },
@@ -228,14 +228,14 @@
    "type": "teach",
    "id": "l04-06",
    "audio": "l04-06",
-   "say": "To say I didn't want, you do what you did before: ne- goes in front of mi-. Nemikhāstam. Say it, then add beram.",
+   "say": "To say I didn't want, you do what you did before: ne- goes in front of mī-. Nemīkhāstam. Say it, then add beram.",
    "en": "I didn't want to go",
    "fa": "نمی‌خواستم برم",
-   "fin": "nemikhāstam beram",
+   "fin": "nemīkhāstam beram",
    "words": [
     {
      "fa": "نمی‌خواستم",
-     "fin": "nemikhāstam",
+     "fin": "nemīkhāstam",
      "parts": [
       {
        "fin": "ne",
@@ -243,7 +243,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing"
       },
@@ -287,11 +287,11 @@
    "id": "l04-07",
    "en": "How do you say: I didn't want to go?",
    "fa": "نمی‌خواستم برم",
-   "fin": "nemikhāstam beram",
+   "fin": "nemīkhāstam beram",
    "words": [
     {
      "fa": "نمی‌خواستم",
-     "fin": "nemikhāstam",
+     "fin": "nemīkhāstam",
      "parts": [
       {
        "fin": "ne",
@@ -299,7 +299,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing"
       },
@@ -343,7 +343,7 @@
    "type": "teach",
    "id": "l04-08",
    "audio": "l04-08",
-   "say": "Now the real past, with no wanting. 'Go' has a past stem: raft. Add -am for I: raftam. No mi-, no be-. Just the stem and the ending. Say it.",
+   "say": "Now the real past, with no wanting. 'Go' has a past stem: raft. Add -am for I: raftam. No mī-, no be-. Just the stem and the ending. Say it.",
    "en": "I went",
    "fa": "رفتم",
    "fin": "raftam",
@@ -397,14 +397,14 @@
    "type": "teach",
    "id": "l04-10",
    "audio": "l04-10",
-   "say": "Two time words. Dirūz means yesterday. Say dirūz raftam.",
+   "say": "Two time words. Dīrūz means yesterday. Say dīrūz raftam.",
    "en": "Yesterday I went",
    "fa": "دیروز رفتم",
-   "fin": "dirūz raftam",
+   "fin": "dīrūz raftam",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dīrūz",
      "parts": []
     },
     {
@@ -430,11 +430,11 @@
    "id": "l04-11",
    "en": "How do you say: Yesterday I went?",
    "fa": "دیروز رفتم",
-   "fin": "dirūz raftam",
+   "fin": "dīrūz raftam",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dīrūz",
      "parts": []
     },
     {
@@ -460,14 +460,14 @@
    "type": "teach",
    "id": "l04-12",
    "audio": "l04-12",
-   "say": "Now contrast it with lesson three. Fardā miram, tomorrow I'm going. Past: raftam. Present as future: miram. Say the whole thing: dirūz raftam, fardā miram.",
+   "say": "Now contrast it with lesson three. Fardā mīram, tomorrow I'm going. Past: raftam. Present as future: mīram. Say the whole thing: dīrūz raftam, fardā mīram.",
    "en": "Yesterday I went, tomorrow I'm going",
    "fa": "دیروز رفتم فردا می‌رم",
-   "fin": "dirūz raftam fardā miram",
+   "fin": "dīrūz raftam fardā mīram",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dīrūz",
      "parts": []
     },
     {
@@ -493,10 +493,10 @@
     },
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -519,11 +519,11 @@
    "id": "l04-13",
    "en": "How do you say: Yesterday I went, tomorrow I'm going?",
    "fa": "دیروز رفتم فردا می‌رم",
-   "fin": "dirūz raftam fardā miram",
+   "fin": "dīrūz raftam fardā mīram",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dīrūz",
      "parts": []
     },
     {
@@ -549,10 +549,10 @@
     },
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -575,7 +575,7 @@
    "type": "teach",
    "id": "l04-14",
    "audio": "l04-14",
-   "say": "To say I didn't go, put na- in front: naraftam. Ne- only goes in front of mi-. Raftam has no mi-, so it takes na-. Say it out loud.",
+   "say": "To say I didn't go, put na- in front: naraftam. Ne- only goes in front of mī-. Raftam has no mī-, so it takes na-. Say it out loud.",
    "en": "I didn't go",
    "fa": "نرفتم",
    "fin": "naraftam",
@@ -602,7 +602,7 @@
      ]
     }
    ],
-   "note": "na- + raft + -am. ne- before mi- (nemikhāstam), na- before anything else."
+   "note": "na- + raft + -am. ne- before mī- (nemīkhāstam), na- before anything else."
   },
   {
    "type": "prompt",
@@ -640,11 +640,11 @@
    "id": "l04-16",
    "en": "How do you say: Yesterday I didn't go?",
    "fa": "دیروز نرفتم",
-   "fin": "dirūz naraftam",
+   "fin": "dīrūz naraftam",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dīrūz",
      "parts": []
     },
     {
@@ -676,16 +676,16 @@
    "id": "l04-17",
    "en": "How do you say: I went there yesterday?",
    "fa": "دیروز اونجا رفتم",
-   "fin": "dirūz unjā raftam",
+   "fin": "dīrūz ūnjā raftam",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dīrūz",
      "parts": []
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     },
     {
@@ -712,17 +712,17 @@
    "type": "teach",
    "id": "l04-18",
    "audio": "l04-18",
-   "say": "Now 'come'. Its past stem is oomad, and with -am it's oomadam. Say it. Don't mix it up with miyām, which is the present.",
+   "say": "Now 'come'. Its past stem is ūmad, and with -am it's ūmadam. Say it. Don't mix it up with miyām, which is the present.",
    "en": "I came",
    "fa": "اومدم",
-   "fin": "oomadam",
+   "fin": "ūmadam",
    "words": [
     {
      "fa": "اومدم",
-     "fin": "oomadam",
+     "fin": "ūmadam",
      "parts": [
       {
-       "fin": "oomad",
+       "fin": "ūmad",
        "role": "stem",
        "gloss": "came (past stem)"
       },
@@ -734,21 +734,21 @@
      ]
     }
    ],
-   "note": "oomad + -am. Compare miyām / biyām, which use the stem yā."
+   "note": "ūmad + -am. Compare miyām / biyām, which use the stem yā."
   },
   {
    "type": "prompt",
    "id": "l04-19",
    "en": "How do you say: I came?",
    "fa": "اومدم",
-   "fin": "oomadam",
+   "fin": "ūmadam",
    "words": [
     {
      "fa": "اومدم",
-     "fin": "oomadam",
+     "fin": "ūmadam",
      "parts": [
       {
-       "fin": "oomad",
+       "fin": "ūmad",
        "role": "stem",
        "gloss": "came (past stem)"
       },
@@ -766,22 +766,22 @@
    "type": "teach",
    "id": "l04-20",
    "audio": "l04-20",
-   "say": "Another time word: dishab. It means last night. Say dishab oomadam, last night I came.",
+   "say": "Another time word: dīshab. It means last night. Say dīshab ūmadam, last night I came.",
    "en": "Last night I came",
    "fa": "دیشب اومدم",
-   "fin": "dishab oomadam",
+   "fin": "dīshab ūmadam",
    "words": [
     {
      "fa": "دیشب",
-     "fin": "dishab",
+     "fin": "dīshab",
      "parts": []
     },
     {
      "fa": "اومدم",
-     "fin": "oomadam",
+     "fin": "ūmadam",
      "parts": [
       {
-       "fin": "oomad",
+       "fin": "ūmad",
        "role": "stem",
        "gloss": "came (past stem)"
       },
@@ -799,24 +799,24 @@
    "id": "l04-21",
    "en": "How do you say: Last night I came here?",
    "fa": "دیشب اینجا اومدم",
-   "fin": "dishab injā oomadam",
+   "fin": "dīshab īnjā ūmadam",
    "words": [
     {
      "fa": "دیشب",
-     "fin": "dishab",
+     "fin": "dīshab",
      "parts": []
     },
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     },
     {
      "fa": "اومدم",
-     "fin": "oomadam",
+     "fin": "ūmadam",
      "parts": [
       {
-       "fin": "oomad",
+       "fin": "ūmad",
        "role": "stem",
        "gloss": "came (past stem)"
       },
@@ -835,7 +835,7 @@
    "type": "teach",
    "id": "l04-22",
    "audio": "l04-22",
-   "say": "Now 'eat'. Past stem khord, so khordam. Say it. Compare mikhoram, I eat.",
+   "say": "Now 'eat'. Past stem khord, so khordam. Say it. Compare mīkhoram, I eat.",
    "en": "I ate",
    "fa": "خوردم",
    "fin": "khordam",
@@ -863,14 +863,14 @@
    "type": "teach",
    "id": "l04-23",
    "audio": "l04-23",
-   "say": "And na- again: nakhordam. I didn't eat. Say dishab nakhordam, last night I didn't eat.",
+   "say": "And na- again: nakhordam. I didn't eat. Say dīshab nakhordam, last night I didn't eat.",
    "en": "Last night I didn't eat",
    "fa": "دیشب نخوردم",
-   "fin": "dishab nakhordam",
+   "fin": "dīshab nakhordam",
    "words": [
     {
      "fa": "دیشب",
-     "fin": "dishab",
+     "fin": "dīshab",
      "parts": []
     },
     {
@@ -901,11 +901,11 @@
    "id": "l04-24",
    "en": "How do you say: Last night I didn't eat?",
    "fa": "دیشب نخوردم",
-   "fin": "dishab nakhordam",
+   "fin": "dīshab nakhordam",
    "words": [
     {
      "fa": "دیشب",
-     "fin": "dishab",
+     "fin": "dīshab",
      "parts": []
     },
     {
@@ -936,19 +936,19 @@
    "type": "teach",
    "id": "l04-25",
    "audio": "l04-25",
-   "say": "Now other people. For he or she, the past has no ending at all, just the stem: raft. Compare the present, where it was -e. Say dirūz unjā raft. She went there yesterday.",
+   "say": "Now other people. For he or she, the past has no ending at all, just the stem: raft. Compare the present, where it was -eh. Say dīrūz ūnjā raft. She went there yesterday.",
    "en": "She went there yesterday",
    "fa": "دیروز اونجا رفت",
-   "fin": "dirūz unjā raft",
+   "fin": "dīrūz ūnjā raft",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dīrūz",
      "parts": []
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     },
     {
@@ -970,16 +970,16 @@
    "id": "l04-26",
    "en": "How do you say: She went there yesterday?",
    "fa": "دیروز اونجا رفت",
-   "fin": "dirūz unjā raft",
+   "fin": "dīrūz ūnjā raft",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dīrūz",
      "parts": []
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     },
     {
@@ -1001,68 +1001,68 @@
    "type": "teach",
    "id": "l04-27",
    "audio": "l04-27",
-   "say": "For we it is -im: oomadim. Last night we came here. Say it.",
+   "say": "For we it is -īm: ūmadīm. Last night we came here. Say it.",
    "en": "Last night we came here",
    "fa": "دیشب اینجا اومدیم",
-   "fin": "dishab injā oomadim",
+   "fin": "dīshab īnjā ūmadīm",
    "words": [
     {
      "fa": "دیشب",
-     "fin": "dishab",
+     "fin": "dīshab",
      "parts": []
     },
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     },
     {
      "fa": "اومدیم",
-     "fin": "oomadim",
+     "fin": "ūmadīm",
      "parts": [
       {
-       "fin": "oomad",
+       "fin": "ūmad",
        "role": "stem",
        "gloss": "came (past stem)"
       },
       {
-       "fin": "im",
+       "fin": "īm",
        "role": "ending",
        "gloss": "we"
       }
      ]
     }
    ],
-   "note": "-im is the same ending as in the present."
+   "note": "-īm is the same ending as in the present."
   },
   {
    "type": "prompt",
    "id": "l04-28",
    "en": "How do you say: Last night we came here?",
    "fa": "دیشب اینجا اومدیم",
-   "fin": "dishab injā oomadim",
+   "fin": "dīshab īnjā ūmadīm",
    "words": [
     {
      "fa": "دیشب",
-     "fin": "dishab",
+     "fin": "dīshab",
      "parts": []
     },
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     },
     {
      "fa": "اومدیم",
-     "fin": "oomadim",
+     "fin": "ūmadīm",
      "parts": [
       {
-       "fin": "oomad",
+       "fin": "ūmad",
        "role": "stem",
        "gloss": "came (past stem)"
       },
       {
-       "fin": "im",
+       "fin": "īm",
        "role": "ending",
        "gloss": "we"
       }
@@ -1076,19 +1076,19 @@
    "type": "teach",
    "id": "l04-29",
    "audio": "l04-29",
-   "say": "For you, one person, it is -i: rafti. Dirūz rafti. You went yesterday. Compare present miri.",
+   "say": "For you, one person, it is -ī: raftī. Dīrūz raftī. You went yesterday. Compare present mīrī.",
    "en": "You went yesterday",
    "fa": "دیروز رفتی",
-   "fin": "dirūz rafti",
+   "fin": "dīrūz raftī",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dīrūz",
      "parts": []
     },
     {
      "fa": "رفتی",
-     "fin": "rafti",
+     "fin": "raftī",
      "parts": [
       {
        "fin": "raft",
@@ -1096,7 +1096,7 @@
        "gloss": "went (past stem)"
       },
       {
-       "fin": "i",
+       "fin": "ī",
        "role": "ending",
        "gloss": "you"
       }
@@ -1109,16 +1109,16 @@
    "id": "l04-30",
    "en": "How do you say: You went yesterday?",
    "fa": "دیروز رفتی",
-   "fin": "dirūz rafti",
+   "fin": "dīrūz raftī",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dīrūz",
      "parts": []
     },
     {
      "fa": "رفتی",
-     "fin": "rafti",
+     "fin": "raftī",
      "parts": [
       {
        "fin": "raft",
@@ -1126,7 +1126,7 @@
        "gloss": "went (past stem)"
       },
       {
-       "fin": "i",
+       "fin": "ī",
        "role": "ending",
        "gloss": "you"
       }
@@ -1139,14 +1139,14 @@
    "type": "teach",
    "id": "l04-31",
    "audio": "l04-31",
-   "say": "For they, -an. Dirūz raftan. They went yesterday. The pattern is the same as before: stem plus the ending you know.",
+   "say": "For they, -an. Dīrūz raftan. They went yesterday. The pattern is the same as before: stem plus the ending you know.",
    "en": "They went yesterday",
    "fa": "دیروز رفتن",
-   "fin": "dirūz raftan",
+   "fin": "dīrūz raftan",
    "words": [
     {
      "fa": "دیروز",
-     "fin": "dirūz",
+     "fin": "dīrūz",
      "parts": []
     },
     {
@@ -1171,14 +1171,14 @@
    "type": "teach",
    "id": "l04-32",
    "audio": "l04-32",
-   "say": "Now 'couldn't'. Mitūnam is I can. Past: mitūnestam, I could. With ne- in front: nemitūnestam, I couldn't. Say it, then add bokhoram.",
+   "say": "Now 'couldn't'. Mītūnam is I can. Past: mītūnestam, I could. With ne- in front: nemītūnestam, I couldn't. Say it, then add bokhoram.",
    "en": "I couldn't eat",
    "fa": "نمی‌تونستم بخورم",
-   "fin": "nemitūnestam bokhoram",
+   "fin": "nemītūnestam bokhoram",
    "words": [
     {
      "fa": "نمی‌تونستم",
-     "fin": "nemitūnestam",
+     "fin": "nemītūnestam",
      "parts": [
       {
        "fin": "ne",
@@ -1186,7 +1186,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing"
       },
@@ -1224,18 +1224,18 @@
      ]
     }
    ],
-   "note": "ne- + mi- + tūnest + -am. The 'to eat' part stays bokhoram."
+   "note": "ne- + mī- + tūnest + -am. The 'to eat' part stays bokhoram."
   },
   {
    "type": "prompt",
    "id": "l04-33",
    "en": "How do you say: I couldn't eat?",
    "fa": "نمی‌تونستم بخورم",
-   "fin": "nemitūnestam bokhoram",
+   "fin": "nemītūnestam bokhoram",
    "words": [
     {
      "fa": "نمی‌تونستم",
-     "fin": "nemitūnestam",
+     "fin": "nemītūnestam",
      "parts": [
       {
        "fin": "ne",
@@ -1243,7 +1243,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing"
       },
@@ -1287,17 +1287,17 @@
    "type": "teach",
    "id": "l04-34",
    "audio": "l04-34",
-   "say": "Now put two pieces together with vali, which means but. I wanted to eat, but I couldn't. Say it out loud.",
+   "say": "Now put two pieces together with valī, which means but. I wanted to eat, but I couldn't. Say it out loud.",
    "en": "I wanted to eat but I couldn't",
    "fa": "می‌خواستم بخورم ولی نمی‌تونستم",
-   "fin": "mikhāstam bokhoram vali nemitūnestam",
+   "fin": "mīkhāstam bokhoram valī nemītūnestam",
    "words": [
     {
      "fa": "می‌خواستم",
-     "fin": "mikhāstam",
+     "fin": "mīkhāstam",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing"
       },
@@ -1336,12 +1336,12 @@
     },
     {
      "fa": "ولی",
-     "fin": "vali",
+     "fin": "valī",
      "parts": []
     },
     {
      "fa": "نمی‌تونستم",
-     "fin": "nemitūnestam",
+     "fin": "nemītūnestam",
      "parts": [
       {
        "fin": "ne",
@@ -1349,7 +1349,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing"
       },
@@ -1372,14 +1372,14 @@
    "id": "l04-35",
    "en": "How do you say: I wanted to eat but I couldn't?",
    "fa": "می‌خواستم بخورم ولی نمی‌تونستم",
-   "fin": "mikhāstam bokhoram vali nemitūnestam",
+   "fin": "mīkhāstam bokhoram valī nemītūnestam",
    "words": [
     {
      "fa": "می‌خواستم",
-     "fin": "mikhāstam",
+     "fin": "mīkhāstam",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing"
       },
@@ -1418,12 +1418,12 @@
     },
     {
      "fa": "ولی",
-     "fin": "vali",
+     "fin": "valī",
      "parts": []
     },
     {
      "fa": "نمی‌تونستم",
-     "fin": "nemitūnestam",
+     "fin": "nemītūnestam",
      "parts": [
       {
        "fin": "ne",
@@ -1431,7 +1431,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing"
       },
@@ -1460,16 +1460,16 @@
      "id": "l04-36",
      "en": "Yesterday I didn't want to go",
      "fa": "دیروز نمی‌خواستم برم",
-     "fin": "dirūz nemikhāstam beram",
+     "fin": "dīrūz nemīkhāstam beram",
      "words": [
       {
        "fa": "دیروز",
-       "fin": "dirūz",
+       "fin": "dīrūz",
        "parts": []
       },
       {
        "fa": "نمی‌خواستم",
-       "fin": "nemikhāstam",
+       "fin": "nemīkhāstam",
        "parts": [
         {
          "fin": "ne",
@@ -1477,7 +1477,7 @@
          "gloss": "not"
         },
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing"
         },
@@ -1522,29 +1522,29 @@
      "id": "l04-37",
      "en": "Last night we came here",
      "fa": "دیشب اینجا اومدیم",
-     "fin": "dishab injā oomadim",
+     "fin": "dīshab īnjā ūmadīm",
      "words": [
       {
        "fa": "دیشب",
-       "fin": "dishab",
+       "fin": "dīshab",
        "parts": []
       },
       {
        "fa": "اینجا",
-       "fin": "injā",
+       "fin": "īnjā",
        "parts": []
       },
       {
        "fa": "اومدیم",
-       "fin": "oomadim",
+       "fin": "ūmadīm",
        "parts": [
         {
-         "fin": "oomad",
+         "fin": "ūmad",
          "role": "stem",
          "gloss": "came (past stem)"
         },
         {
-         "fin": "im",
+         "fin": "īm",
          "role": "ending",
          "gloss": "we"
         }
@@ -1559,14 +1559,14 @@
      "id": "l04-38",
      "en": "I wanted to eat but I couldn't",
      "fa": "می‌خواستم بخورم ولی نمی‌تونستم",
-     "fin": "mikhāstam bokhoram vali nemitūnestam",
+     "fin": "mīkhāstam bokhoram valī nemītūnestam",
      "words": [
       {
        "fa": "می‌خواستم",
-       "fin": "mikhāstam",
+       "fin": "mīkhāstam",
        "parts": [
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing"
         },
@@ -1605,12 +1605,12 @@
       },
       {
        "fa": "ولی",
-       "fin": "vali",
+       "fin": "valī",
        "parts": []
       },
       {
        "fa": "نمی‌تونستم",
-       "fin": "nemitūnestam",
+       "fin": "nemītūnestam",
        "parts": [
         {
          "fin": "ne",
@@ -1618,7 +1618,7 @@
          "gloss": "not"
         },
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing"
         },
@@ -1642,16 +1642,16 @@
      "id": "l04-39",
      "en": "She went there yesterday",
      "fa": "دیروز اونجا رفت",
-     "fin": "dirūz unjā raft",
+     "fin": "dīrūz ūnjā raft",
      "words": [
       {
        "fa": "دیروز",
-       "fin": "dirūz",
+       "fin": "dīrūz",
        "parts": []
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "ūnjā",
        "parts": []
       },
       {
@@ -1674,11 +1674,11 @@
      "id": "l04-40",
      "en": "Yesterday I went, tomorrow I'm going",
      "fa": "دیروز رفتم فردا می‌رم",
-     "fin": "dirūz raftam fardā miram",
+     "fin": "dīrūz raftam fardā mīram",
      "words": [
       {
        "fa": "دیروز",
-       "fin": "dirūz",
+       "fin": "dīrūz",
        "parts": []
       },
       {
@@ -1704,10 +1704,10 @@
       },
       {
        "fa": "می‌رم",
-       "fin": "miram",
+       "fin": "mīram",
        "parts": [
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing / present"
         },
@@ -1731,11 +1731,11 @@
      "id": "l04-41",
      "en": "Last night I didn't eat",
      "fa": "دیشب نخوردم",
-     "fin": "dishab nakhordam",
+     "fin": "dīshab nakhordam",
      "words": [
       {
        "fa": "دیشب",
-       "fin": "dishab",
+       "fin": "dīshab",
        "parts": []
       },
       {
@@ -1767,24 +1767,24 @@
      "id": "l04-42",
      "en": "I came here yesterday",
      "fa": "دیروز اینجا اومدم",
-     "fin": "dirūz injā oomadam",
+     "fin": "dīrūz īnjā ūmadam",
      "words": [
       {
        "fa": "دیروز",
-       "fin": "dirūz",
+       "fin": "dīrūz",
        "parts": []
       },
       {
        "fa": "اینجا",
-       "fin": "injā",
+       "fin": "īnjā",
        "parts": []
       },
       {
        "fa": "اومدم",
-       "fin": "oomadam",
+       "fin": "ūmadam",
        "parts": [
         {
-         "fin": "oomad",
+         "fin": "ūmad",
          "role": "stem",
          "gloss": "came (past stem)"
         },
