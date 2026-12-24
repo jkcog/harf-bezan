@@ -487,7 +487,7 @@ function promptView(step) {
   const b = settings.assemble ? blocks(step) : null;
   return h('div', { class: 'step' },
     h('p', { class: 'prompt' }, step.retry ? 'Once more, in Persian' : 'Say it in Persian'),
-    h('h1', { class: 'shout', 'data-focus': true, tabindex: '-1' }, ask(step)),
+    h('h2', { class: 'shout', 'data-focus': true, tabindex: '-1' }, ask(step)),
     b ? b.view : h('p', {}, 'Say it out loud, then check.'),
     recordButton(),
     step.hint ? (S.hint ? h('p', { class: 'note' }, step.hint) : h('button', { class: 'text', onclick: () => { S.hint = true; render(); } }, 'Give me a hint')) : null,
@@ -598,7 +598,7 @@ function listenView() {
         : heard ? [persian(step.words, { question: isQuestion(step), cls: 'big' }), latin(step.words, { question: isQuestion(step) }), h('p', { class: 'say' }, ask(step))]
           : step && part === 'ask' ? [h('p', { class: 'prompt' }, 'Say it in Persian'), h('h2', { class: 'shout' }, ask(step))]
             : step ? h('h2', { class: 'shout' }, step.en)
-              : [h('h1', { class: 'shout', 'data-focus': true, tabindex: '-1' }, S.track.title),
+              : [h('h2', { class: 'shout', 'data-focus': true, tabindex: '-1' }, S.track.title),
                 h('p', { class: 'say' }, 'Answer out loud in every gap. If nothing comes, wait and you’ll hear it.')]),
     h('div', { class: 'actions deck' },
       h('button', { class: 'plain', 'data-key': 'back', onclick: () => hop(-1) }, 'Back one'),
