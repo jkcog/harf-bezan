@@ -16,7 +16,7 @@ import parselmouth
 from parselmouth.praat import call
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-QUESTION_WORDS = {"کجا", "چی", "چرا", "کی"}
+QUESTION_WORDS = {"کجا", "کجاست", "چی", "چیه", "چرا", "کی", "کیه"}
 EITHER_OR = "یا"
 FLOOR, CEILING = 75, 500
 RISE = 6        # semitones above the clip's median at the very end

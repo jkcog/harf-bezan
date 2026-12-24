@@ -7,6 +7,6 @@
     "lexicon-audit": "node scripts/lexicon-audit.mjs"
   },
   "devDependencies": {
-    "persian-core": "github:jkcog/persian-core#d0d75e4463e11b850b6becc6277202768dcce5cc"
+    "persian-core": "github:jkcog/persian-core#aac7a9bfd394ef2e48c9089925f9830781977710"
   }
 }

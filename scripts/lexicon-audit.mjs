@@ -8,6 +8,7 @@
 import { readFileSync } from 'node:fs';
 import { lookup } from 'persian-core';
 import { ROWS, START, build, choose } from '../builder.js';
+import { bare } from '../sentence.js';
 
 const read = path => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url)));
 const words = new Map(); // "fa|fin" -> { fa, fin, stepIds }
@@ -15,7 +16,7 @@ const words = new Map(); // "fa|fin" -> { fa, fin, stepIds }
 for (const id of read('lessons/index.json')) {
   for (const step of read(`lessons/${id}.json`).steps) {
     for (const item of [step, ...(step.items ?? [])]) {
-      for (const { fa, fin } of item.words ?? []) {
+      for (const { fa, fin } of (item.words ?? []).map(bare)) {
         const key = `${fa}|${fin}`;
         if (!words.has(key)) words.set(key, { fa, fin, stepIds: [] });
         words.get(key).stepIds.push(item.id);

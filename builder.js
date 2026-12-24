@@ -102,3 +102,13 @@ export function choose(choice, key, option) {
   if (nextChoice.first === 'must') nextChoice.when = 'now';
   return nextChoice;
 }
+
+export function choices() {
+  let all = [START];
+  for (const row of ROWS) all = all.flatMap(c => row.options.map(o => ({ ...c, [row.key]: o })));
+  return all.filter(c => c.first !== 'must' || c.when === 'now');
+}
+
+// she/he-don’t-want-go-now becomes built/she-dont-want-go-now
+export const clipName = c =>
+  `built/${ROWS.map(r => c[r.key].replace('/he', '').replace('’', '').replace(' ', '-').toLowerCase()).join('-')}`;

@@ -7,3 +7,5 @@
 5. How does the voice move in either/or questions: می‌خوای اینجا بخوری یا اونجا بری؟ and می‌خوای فردا بیای یا امشب؟ (l06-27, l06-38)
 6. Do questions with کجا, چی, چرا and کی sound right with a falling voice? (l05-11, l05-16, l05-21, l05-25)
 7. The "unsure forms" at the top of each `lessons/lNN.notes.md`.
+
+The easiest way to get sentences checked is to send someone `check.html`. The questions above are the ones it can't ask.

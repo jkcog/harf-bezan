@@ -1,0 +1,1871 @@
+{
+  "id": "l08",
+  "title": "I have, I need, I like",
+  "goal": "One small verb, dāram, gives you having, needing and liking.",
+  "steps": [
+    {
+      "type": "teach",
+      "id": "l08-01",
+      "en": "I have time",
+      "fa": "وقت دارم",
+      "fin": "vaght dāram",
+      "words": [
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "دارم",
+          "fin": "dāram",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-01",
+      "say": "You’ve met dāram: it made “right now”. On its own it means I have. Time is vaght. Vaght dāram. I have time. Say it.",
+      "note": "The gh in vaght is made at the back of the throat."
+    },
+    {
+      "type": "prompt",
+      "id": "l08-02",
+      "en": "I have time",
+      "fa": "وقت دارم",
+      "fin": "vaght dāram",
+      "words": [
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "دارم",
+          "fin": "dāram",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-02"
+    },
+    {
+      "type": "teach",
+      "id": "l08-03",
+      "en": "I don’t have time",
+      "fa": "وقت ندارم",
+      "fin": "vaght nadāram",
+      "words": [
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "ندارم",
+          "fin": "nadāram",
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-03",
+      "say": "Dāram never takes mī-, so not is the short one: na-. Vaght nadāram. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l08-04",
+      "en": "I don’t have time",
+      "fa": "وقت ندارم",
+      "fin": "vaght nadāram",
+      "words": [
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "ندارم",
+          "fin": "nadāram",
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-04"
+    },
+    {
+      "type": "teach",
+      "id": "l08-05",
+      "en": "Do you have time?",
+      "fa": "وقت داری؟",
+      "fin": "vaght dārī?",
+      "words": [
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "داری",
+          "fin": "dārī",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-05",
+      "say": "You is -ī, as always. Vaght dārī? Do you have time? Say it, and let it rise."
+    },
+    {
+      "type": "prompt",
+      "id": "l08-06",
+      "en": "You don’t have time",
+      "fa": "وقت نداری",
+      "fin": "vaght nadārī",
+      "words": [
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "نداری",
+          "fin": "nadārī",
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-06"
+    },
+    {
+      "type": "teach",
+      "id": "l08-07",
+      "en": "I have time to come",
+      "fa": "وقت دارم بیام",
+      "fin": "vaght dāram biyām",
+      "words": [
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "دارم",
+          "fin": "dāram",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "بیام",
+          "fin": "biyām",
+          "parts": [
+            {
+              "fin": "bi",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-07",
+      "say": "Now hang a second verb on it, just as you did with want. Vaght dāram biyām. I have time to come. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l08-08",
+      "en": "I don’t have time to eat",
+      "fa": "وقت ندارم بخورم",
+      "fin": "vaght nadāram bokhoram",
+      "words": [
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "ندارم",
+          "fin": "nadāram",
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "بخورم",
+          "fin": "bokhoram",
+          "parts": [
+            {
+              "fin": "bo",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "khor",
+              "role": "stem",
+              "gloss": "eat"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-08"
+    },
+    {
+      "type": "prompt",
+      "id": "l08-09",
+      "en": "Do you have time to come here tomorrow?",
+      "fa": "فردا وقت داری اینجا بیای؟",
+      "fin": "fardā vaght dārī īnjā biyāy?",
+      "words": [
+        {
+          "fa": "فردا",
+          "fin": "fardā",
+          "parts": []
+        },
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "داری",
+          "fin": "dārī",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        },
+        {
+          "fa": "اینجا",
+          "fin": "īnjā",
+          "parts": []
+        },
+        {
+          "fa": "بیای",
+          "fin": "biyāy",
+          "parts": [
+            {
+              "fin": "bi",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "y",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-09",
+      "orders": [
+        [
+          0,
+          1,
+          2,
+          4,
+          3
+        ],
+        [
+          1,
+          2,
+          0,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "type": "teach",
+      "id": "l08-10",
+      "en": "She has time",
+      "fa": "وقت داره",
+      "fin": "vaght dāreh",
+      "words": [
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "داره",
+          "fin": "dāreh",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "he/she"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-10",
+      "say": "He or she is -eh. Vaght dāreh. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l08-11",
+      "en": "She doesn’t have time today",
+      "fa": "امروز وقت نداره",
+      "fin": "emrūz vaght nadāreh",
+      "words": [
+        {
+          "fa": "امروز",
+          "fin": "emrūz",
+          "parts": []
+        },
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "نداره",
+          "fin": "nadāreh",
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "he/she"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-11",
+      "orders": [
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "teach",
+      "id": "l08-12",
+      "en": "I’m busy",
+      "fa": "کار دارم",
+      "fin": "kār dāram",
+      "words": [
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "دارم",
+          "fin": "dāram",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-12",
+      "say": "Kār is work. Kār dāram, I have work, is how you say I’m busy. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l08-13",
+      "en": "I can’t come because I’m busy",
+      "fa": "نمی‌تونم بیام چون کار دارم",
+      "fin": "nemītūnam biyām chon kār dāram",
+      "words": [
+        {
+          "fa": "نمی‌تونم",
+          "fin": "nemītūnam",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "tūn",
+              "role": "stem",
+              "gloss": "can"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "بیام",
+          "fin": "biyām",
+          "parts": [
+            {
+              "fin": "bi",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "چون",
+          "fin": "chon",
+          "parts": []
+        },
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "دارم",
+          "fin": "dāram",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-13"
+    },
+    {
+      "type": "prompt",
+      "id": "l08-14",
+      "en": "Are you busy tonight?",
+      "fa": "امشب کار داری؟",
+      "fin": "emshab kār dārī?",
+      "words": [
+        {
+          "fa": "امشب",
+          "fin": "emshab",
+          "parts": []
+        },
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "داری",
+          "fin": "dārī",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-14",
+      "orders": [
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "prompt",
+      "id": "l08-15",
+      "en": "We’re busy tomorrow",
+      "fa": "فردا کار داریم",
+      "fin": "fardā kār dārīm",
+      "words": [
+        {
+          "fa": "فردا",
+          "fin": "fardā",
+          "parts": []
+        },
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "داریم",
+          "fin": "dārīm",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "īm",
+              "role": "ending",
+              "gloss": "we"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-15",
+      "orders": [
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "teach",
+      "id": "l08-16",
+      "en": "I need money",
+      "fa": "پول لازم دارم",
+      "fin": "pūl lāzem dāram",
+      "words": [
+        {
+          "fa": "پول",
+          "fin": "pūl",
+          "parts": []
+        },
+        {
+          "fa": "لازم",
+          "fin": "lāzem",
+          "parts": []
+        },
+        {
+          "fa": "دارم",
+          "fin": "dāram",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-16",
+      "say": "Lāzem means necessary, so I need is lāzem dāram, I have it necessary. Money is pūl, and it goes in front. Pūl lāzem dāram. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l08-17",
+      "en": "I don’t need money",
+      "fa": "پول لازم ندارم",
+      "fin": "pūl lāzem nadāram",
+      "words": [
+        {
+          "fa": "پول",
+          "fin": "pūl",
+          "parts": []
+        },
+        {
+          "fa": "لازم",
+          "fin": "lāzem",
+          "parts": []
+        },
+        {
+          "fa": "ندارم",
+          "fin": "nadāram",
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-17"
+    },
+    {
+      "type": "prompt",
+      "id": "l08-18",
+      "en": "What do you need?",
+      "fa": "چی لازم داری؟",
+      "fin": "chī lāzem dārī?",
+      "words": [
+        {
+          "fa": "چی",
+          "fin": "chī",
+          "parts": []
+        },
+        {
+          "fa": "لازم",
+          "fin": "lāzem",
+          "parts": []
+        },
+        {
+          "fa": "داری",
+          "fin": "dārī",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-18"
+    },
+    {
+      "type": "teach",
+      "id": "l08-19",
+      "en": "I like going there",
+      "fa": "دوست دارم اونجا برم",
+      "fin": "dūst dāram ūnjā beram",
+      "words": [
+        {
+          "fa": "دوست",
+          "fin": "dūst",
+          "parts": []
+        },
+        {
+          "fa": "دارم",
+          "fin": "dāram",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "اونجا",
+          "fin": "ūnjā",
+          "parts": []
+        },
+        {
+          "fa": "برم",
+          "fin": "beram",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "r",
+              "role": "stem",
+              "gloss": "go"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-19",
+      "say": "Dūst dāram means I like, or I love: I hold it dear. Dūst dāram ūnjā beram. I like going there. Say it.",
+      "note": "The same be- verb follows it, as after want, can and must."
+    },
+    {
+      "type": "prompt",
+      "id": "l08-20",
+      "en": "I don’t like going there",
+      "fa": "دوست ندارم اونجا برم",
+      "fin": "dūst nadāram ūnjā beram",
+      "words": [
+        {
+          "fa": "دوست",
+          "fin": "dūst",
+          "parts": []
+        },
+        {
+          "fa": "ندارم",
+          "fin": "nadāram",
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "اونجا",
+          "fin": "ūnjā",
+          "parts": []
+        },
+        {
+          "fa": "برم",
+          "fin": "beram",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "r",
+              "role": "stem",
+              "gloss": "go"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-20",
+      "orders": [
+        [
+          0,
+          1,
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "type": "prompt",
+      "id": "l08-21",
+      "en": "Do you like eating here?",
+      "fa": "دوست داری اینجا بخوری؟",
+      "fin": "dūst dārī īnjā bokhorī?",
+      "words": [
+        {
+          "fa": "دوست",
+          "fin": "dūst",
+          "parts": []
+        },
+        {
+          "fa": "داری",
+          "fin": "dārī",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        },
+        {
+          "fa": "اینجا",
+          "fin": "īnjā",
+          "parts": []
+        },
+        {
+          "fa": "بخوری",
+          "fin": "bokhorī",
+          "parts": [
+            {
+              "fin": "bo",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "khor",
+              "role": "stem",
+              "gloss": "eat"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-21"
+    },
+    {
+      "type": "teach",
+      "id": "l08-22",
+      "en": "I had time",
+      "fa": "وقت داشتم",
+      "fin": "vaght dāshtam",
+      "words": [
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "داشتم",
+          "fin": "dāshtam",
+          "parts": [
+            {
+              "fin": "dāsht",
+              "role": "stem",
+              "gloss": "had"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-22",
+      "say": "For the past, dār becomes dāsht. Vaght dāshtam. I had time. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l08-23",
+      "en": "I didn’t have time",
+      "fa": "وقت نداشتم",
+      "fin": "vaght nadāshtam",
+      "words": [
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "نداشتم",
+          "fin": "nadāshtam",
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "dāsht",
+              "role": "stem",
+              "gloss": "had"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-23"
+    },
+    {
+      "type": "prompt",
+      "id": "l08-24",
+      "en": "I was busy yesterday",
+      "fa": "دیروز کار داشتم",
+      "fin": "dīrūz kār dāshtam",
+      "words": [
+        {
+          "fa": "دیروز",
+          "fin": "dīrūz",
+          "parts": []
+        },
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "داشتم",
+          "fin": "dāshtam",
+          "parts": [
+            {
+              "fin": "dāsht",
+              "role": "stem",
+              "gloss": "had"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-24",
+      "orders": [
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "prompt",
+      "id": "l08-25",
+      "en": "I wanted to come but I didn’t have time",
+      "fa": "می‌خواستم بیام ولی وقت نداشتم",
+      "fin": "mīkhāstam biyām valī vaght nadāshtam",
+      "words": [
+        {
+          "fa": "می‌خواستم",
+          "fin": "mīkhāstam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing"
+            },
+            {
+              "fin": "khāst",
+              "role": "stem",
+              "gloss": "wanted (past stem)"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "بیام",
+          "fin": "biyām",
+          "parts": [
+            {
+              "fin": "bi",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "ولی",
+          "fin": "valī",
+          "parts": []
+        },
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "نداشتم",
+          "fin": "nadāshtam",
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "dāsht",
+              "role": "stem",
+              "gloss": "had"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-25"
+    },
+    {
+      "type": "teach",
+      "id": "l08-26",
+      "en": "Do you have something to eat?",
+      "fa": "چیزی داری بخورم؟",
+      "fin": "chīzī dārī bokhoram?",
+      "words": [
+        {
+          "fa": "چیزی",
+          "fin": "chīzī",
+          "parts": []
+        },
+        {
+          "fa": "داری",
+          "fin": "dārī",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        },
+        {
+          "fa": "بخورم",
+          "fin": "bokhoram",
+          "parts": [
+            {
+              "fin": "bo",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "khor",
+              "role": "stem",
+              "gloss": "eat"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-26",
+      "say": "Something is chīzī. Chīzī dārī bokhoram? Do you have something that I eat? Say it."
+    },
+    {
+      "type": "teach",
+      "id": "l08-27",
+      "en": "I have a question",
+      "fa": "یه سوال دارم",
+      "fin": "yeh so'āl dāram",
+      "words": [
+        {
+          "fa": "یه",
+          "fin": "yeh",
+          "parts": []
+        },
+        {
+          "fa": "سوال",
+          "fin": "so'āl",
+          "parts": []
+        },
+        {
+          "fa": "دارم",
+          "fin": "dāram",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-27",
+      "say": "A is yeh, short for one. A question is so'āl. Yeh so'āl dāram. I have a question. Say it.",
+      "note": "The mark in so'āl is a tiny catch, as in “uh-oh”."
+    },
+    {
+      "type": "prompt",
+      "id": "l08-28",
+      "en": "Do you have a question?",
+      "fa": "یه سوال داری؟",
+      "fin": "yeh so'āl dārī?",
+      "words": [
+        {
+          "fa": "یه",
+          "fin": "yeh",
+          "parts": []
+        },
+        {
+          "fa": "سوال",
+          "fin": "so'āl",
+          "parts": []
+        },
+        {
+          "fa": "داری",
+          "fin": "dārī",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l08-28"
+    },
+    {
+      "type": "review",
+      "id": "l08-29",
+      "say": "Now put them together with everything else you know.",
+      "items": [
+        {
+          "type": "prompt",
+          "id": "l08-30",
+          "en": "I have to go because I don’t have time",
+          "fa": "باید برم چون وقت ندارم",
+          "fin": "bāyad beram chon vaght nadāram",
+          "words": [
+            {
+              "fa": "باید",
+              "fin": "bāyad",
+              "parts": [
+                {
+                  "fin": "bāyad",
+                  "role": "stem",
+                  "gloss": "must / have to"
+                }
+              ]
+            },
+            {
+              "fa": "برم",
+              "fin": "beram",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "r",
+                  "role": "stem",
+                  "gloss": "go"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "چون",
+              "fin": "chon",
+              "parts": []
+            },
+            {
+              "fa": "وقت",
+              "fin": "vaght",
+              "parts": []
+            },
+            {
+              "fa": "ندارم",
+              "fin": "nadāram",
+              "parts": [
+                {
+                  "fin": "na",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "dār",
+                  "role": "stem",
+                  "gloss": "have"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l08-30"
+        },
+        {
+          "type": "prompt",
+          "id": "l08-31",
+          "en": "I want to eat but I don’t have money",
+          "fa": "می‌خوام بخورم ولی پول ندارم",
+          "fin": "mīkhām bokhoram valī pūl nadāram",
+          "words": [
+            {
+              "fa": "می‌خوام",
+              "fin": "mīkhām",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "khā",
+                  "role": "stem",
+                  "gloss": "want"
+                },
+                {
+                  "fin": "m",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "بخورم",
+              "fin": "bokhoram",
+              "parts": [
+                {
+                  "fin": "bo",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "khor",
+                  "role": "stem",
+                  "gloss": "eat"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "ولی",
+              "fin": "valī",
+              "parts": []
+            },
+            {
+              "fa": "پول",
+              "fin": "pūl",
+              "parts": []
+            },
+            {
+              "fa": "ندارم",
+              "fin": "nadāram",
+              "parts": [
+                {
+                  "fin": "na",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "dār",
+                  "role": "stem",
+                  "gloss": "have"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l08-31"
+        },
+        {
+          "type": "prompt",
+          "id": "l08-32",
+          "en": "Why don’t you have time today?",
+          "fa": "چرا امروز وقت نداری؟",
+          "fin": "cherā emrūz vaght nadārī?",
+          "words": [
+            {
+              "fa": "چرا",
+              "fin": "cherā",
+              "parts": []
+            },
+            {
+              "fa": "امروز",
+              "fin": "emrūz",
+              "parts": []
+            },
+            {
+              "fa": "وقت",
+              "fin": "vaght",
+              "parts": []
+            },
+            {
+              "fa": "نداری",
+              "fin": "nadārī",
+              "parts": [
+                {
+                  "fin": "na",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "dār",
+                  "role": "stem",
+                  "gloss": "have"
+                },
+                {
+                  "fin": "ī",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            }
+          ],
+          "audio": "l08-32",
+          "orders": [
+            [
+              1,
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l08-33",
+          "en": "When do you have time?",
+          "fa": "کی وقت داری؟",
+          "fin": "key vaght dārī?",
+          "words": [
+            {
+              "fa": "کی",
+              "fin": "key",
+              "parts": []
+            },
+            {
+              "fa": "وقت",
+              "fin": "vaght",
+              "parts": []
+            },
+            {
+              "fa": "داری",
+              "fin": "dārī",
+              "parts": [
+                {
+                  "fin": "dār",
+                  "role": "stem",
+                  "gloss": "have"
+                },
+                {
+                  "fin": "ī",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            }
+          ],
+          "audio": "l08-33"
+        },
+        {
+          "type": "prompt",
+          "id": "l08-34",
+          "en": "I was busy last night but I have time tonight",
+          "fa": "دیشب کار داشتم ولی امشب وقت دارم",
+          "fin": "dīshab kār dāshtam valī emshab vaght dāram",
+          "words": [
+            {
+              "fa": "دیشب",
+              "fin": "dīshab",
+              "parts": []
+            },
+            {
+              "fa": "کار",
+              "fin": "kār",
+              "parts": []
+            },
+            {
+              "fa": "داشتم",
+              "fin": "dāshtam",
+              "parts": [
+                {
+                  "fin": "dāsht",
+                  "role": "stem",
+                  "gloss": "had"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "ولی",
+              "fin": "valī",
+              "parts": []
+            },
+            {
+              "fa": "امشب",
+              "fin": "emshab",
+              "parts": []
+            },
+            {
+              "fa": "وقت",
+              "fin": "vaght",
+              "parts": []
+            },
+            {
+              "fa": "دارم",
+              "fin": "dāram",
+              "parts": [
+                {
+                  "fin": "dār",
+                  "role": "stem",
+                  "gloss": "have"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l08-34"
+        },
+        {
+          "type": "prompt",
+          "id": "l08-35",
+          "en": "I like coming here but it’s cold",
+          "fa": "دوست دارم اینجا بیام ولی سرده",
+          "fin": "dūst dāram īnjā biyām valī sardeh",
+          "words": [
+            {
+              "fa": "دوست",
+              "fin": "dūst",
+              "parts": []
+            },
+            {
+              "fa": "دارم",
+              "fin": "dāram",
+              "parts": [
+                {
+                  "fin": "dār",
+                  "role": "stem",
+                  "gloss": "have"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "اینجا",
+              "fin": "īnjā",
+              "parts": []
+            },
+            {
+              "fa": "بیام",
+              "fin": "biyām",
+              "parts": [
+                {
+                  "fin": "bi",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "yā",
+                  "role": "stem",
+                  "gloss": "come"
+                },
+                {
+                  "fin": "m",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "ولی",
+              "fin": "valī",
+              "parts": []
+            },
+            {
+              "fa": "سرده",
+              "fin": "sardeh",
+              "parts": [
+                {
+                  "fin": "sard",
+                  "role": "stem",
+                  "gloss": "cold"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "it is"
+                }
+              ]
+            }
+          ],
+          "audio": "l08-35",
+          "orders": [
+            [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l08-36",
+          "en": "She can’t come tomorrow because she’s busy",
+          "fa": "فردا نمی‌تونه بیاد چون کار داره",
+          "fin": "fardā nemītūneh biyād chon kār dāreh",
+          "words": [
+            {
+              "fa": "فردا",
+              "fin": "fardā",
+              "parts": []
+            },
+            {
+              "fa": "نمی‌تونه",
+              "fin": "nemītūneh",
+              "parts": [
+                {
+                  "fin": "ne",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "tūn",
+                  "role": "stem",
+                  "gloss": "can"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "he/she"
+                }
+              ]
+            },
+            {
+              "fa": "بیاد",
+              "fin": "biyād",
+              "parts": [
+                {
+                  "fin": "bi",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "yā",
+                  "role": "stem",
+                  "gloss": "come"
+                },
+                {
+                  "fin": "d",
+                  "role": "ending",
+                  "gloss": "he/she"
+                }
+              ]
+            },
+            {
+              "fa": "چون",
+              "fin": "chon",
+              "parts": []
+            },
+            {
+              "fa": "کار",
+              "fin": "kār",
+              "parts": []
+            },
+            {
+              "fa": "داره",
+              "fin": "dāreh",
+              "parts": [
+                {
+                  "fin": "dār",
+                  "role": "stem",
+                  "gloss": "have"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "he/she"
+                }
+              ]
+            }
+          ],
+          "audio": "l08-36",
+          "orders": [
+            [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l08-37",
+          "en": "I have a question. Do you have time?",
+          "fa": "یه سوال دارم وقت داری؟",
+          "fin": "yeh so'āl dāram vaght dārī?",
+          "words": [
+            {
+              "fa": "یه",
+              "fin": "yeh",
+              "parts": []
+            },
+            {
+              "fa": "سوال",
+              "fin": "so'āl",
+              "parts": []
+            },
+            {
+              "fa": "دارم",
+              "fin": "dāram",
+              "parts": [
+                {
+                  "fin": "dār",
+                  "role": "stem",
+                  "gloss": "have"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "وقت",
+              "fin": "vaght",
+              "parts": []
+            },
+            {
+              "fa": "داری",
+              "fin": "dārī",
+              "parts": [
+                {
+                  "fin": "dār",
+                  "role": "stem",
+                  "gloss": "have"
+                },
+                {
+                  "fin": "ī",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            }
+          ],
+          "audio": "l08-37"
+        }
+      ]
+    }
+  ]
+}

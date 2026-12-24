@@ -1,7 +1,8 @@
 // Harf Bezan: say it first, then reveal. No build step; serve this folder statically.
 
-import { ROWS, START, build, choose, taughtIn } from './builder.js';
+import { ROWS, START, build, choose, clipName, taughtIn } from './builder.js';
 import { isQuestion, isRightOrder, pieces, risesAtEnd, spell, wordOrders } from './sentence.js';
+import { due, pick, record } from './warmup.js';
 
 const app = document.getElementById('app');
 const status = document.getElementById('status');
@@ -25,7 +26,7 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } },
 };
-const settings = Object.assign({ blurFin: false, assemble: true, sound: true }, store.get('hb_settings', {}));
+const settings = Object.assign({ blurFin: false, assemble: true, sound: true, record: false }, store.get('hb_settings', {}));
 const saveSettings = () => store.set('hb_settings', settings);
 
 // ---------- audio ----------
@@ -59,9 +60,63 @@ function play(step) {
   a.play().catch(() => { /* autoplay blocked or file missing: error handler covers missing */ });
 }
 
+// ---------- hearing yourself ----------
+// Optional. Records one answer at a time, keeps it in memory only, and plays it
+// next to the right one. Nothing is saved or sent.
+const voice = { recorder: null, take: null, refused: false };
+
+const canRecord = () => Boolean(navigator.mediaDevices?.getUserMedia && window.MediaRecorder);
+
+function dropTake() {
+  if (voice.recorder?.state === 'recording') voice.recorder.stop();
+  if (voice.take) URL.revokeObjectURL(voice.take);
+  voice.recorder = null;
+  voice.take = null;
+}
+
+async function startTake() {
+  stopAudio();
+  dropTake();
+  try {
+    const mic = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const recorder = new MediaRecorder(mic);
+    const bits = [];
+    recorder.ondataavailable = e => bits.push(e.data);
+    recorder.onstop = () => {
+      mic.getTracks().forEach(t => t.stop());
+      if (voice.recorder !== recorder) return;
+      voice.recorder = null;
+      voice.take = URL.createObjectURL(new Blob(bits, { type: recorder.mimeType }));
+      render();
+    };
+    voice.recorder = recorder;
+    recorder.start();
+  } catch {
+    voice.refused = true;
+  }
+  render();
+}
+
+// Yours first, then the course's, so the difference is easy to hear.
+function compare(step) {
+  stopAudio();
+  const mine = new Audio(voice.take);
+  current = mine;
+  mine.addEventListener('ended', () => { if (current === mine) play(step); }, { once: true });
+  mine.play().catch(() => {});
+}
+
+function recordButton() {
+  if (!settings.record) return null;
+  if (!canRecord()) return h('p', { class: 'note' }, 'This browser can’t record.');
+  if (voice.refused) return h('p', { class: 'note' }, 'The microphone is turned off for this page. Allow it in your browser to record yourself.');
+  if (voice.recorder) return h('button', { class: 'text', 'data-key': 'record', onclick: () => voice.recorder.stop() }, 'Recording. Tap to stop');
+  return h('button', { class: 'text', 'data-key': 'record', onclick: startTake }, voice.take ? 'Record it again' : 'Record yourself');
+}
+
 // ---------- state ----------
 const S = {
-  view: 'home',      // home | step | done | builder | piece
+  view: 'home',      // home | step | done | builder | piece | listen
   lessons: [],
   lesson: null,
   queue: [],
@@ -75,6 +130,9 @@ const S = {
   choice: { ...START },
   register: 'spoken',
   back: null,
+  warmup: false,
+  track: null,       // the lesson being listened to
+  cue: -1,
 };
 
 async function load() {
@@ -94,8 +152,20 @@ function flatten(lesson) {
   return q;
 }
 
-function startLesson(lesson) {
+// Every sentence the course asks for, for finding clips and warm-ups.
+const allSteps = () => S.lessons.flatMap(flatten).filter(s => s.fa);
+const dueNow = () => due(store.get('hb_boxes', {}), allSteps());
+
+function startWarmup() {
+  const steps = pick(store.get('hb_boxes', {}), allSteps()).map(s => ({ ...s, type: 'prompt' }));
+  begin({ title: 'Warm-up', steps }, true);
+}
+
+const startLesson = lesson => begin(lesson, false);
+
+function begin(lesson, warmup) {
   S.lesson = lesson;
+  S.warmup = warmup;
   S.queue = flatten(lesson);
   S.total = S.queue.filter(s => s.type !== 'interlude').length;
   S.completed = new Set();
@@ -111,6 +181,7 @@ function startLesson(lesson) {
 }
 
 function enterStep() {
+  dropTake();
   S.phase = 'think'; S.hint = false; S.built = []; S.solvedByBuild = false;
   const step = S.queue[S.i];
   if (step?.type === 'prompt') {
@@ -138,14 +209,17 @@ function next() {
 }
 
 function finish() {
+  S.view = 'done';
+  if (S.warmup) { render(); return; }
   const done = store.get('hb_done', {});
   done[S.lesson.id] = { at: Date.now(), missed: S.missed.size, total: S.total };
   store.set('hb_done', done);
-  S.view = 'done';
   render();
 }
 
 function rate(step, good) {
+  // The second go at a missed sentence doesn't count: it was only just shown.
+  if (!step.retry) store.set('hb_boxes', record(store.get('hb_boxes', {}), step.id, good));
   if (good) S.completed.add(step.id);
   else {
     S.missed.add(step.id);
@@ -156,7 +230,7 @@ function rate(step, good) {
 
 // ---------- views ----------
 const HUB = 'https://jkcog.github.io/persian-resources/';
-const go = view => () => { stopAudio(); S.view = view; render(); window.scrollTo(0, 0); };
+const go = view => () => { stopAudio(); dropTake(); leaveTrack(); S.view = view; render(); window.scrollTo(0, 0); };
 
 function openPiece() {
   stopAudio();
@@ -212,7 +286,8 @@ function settingsBar() {
   return h('div', { class: 'settings' },
     toggle('Play sound', 'sound', () => stopAudio()),
     toggle('Build sentences from blocks', 'assemble', () => render()),
-    toggle('Blur the Latin letters', 'blurFin', () => render()));
+    toggle('Blur the Latin letters', 'blurFin', () => render()),
+    toggle('Record my answers, so I can compare', 'record', () => render()));
 }
 
 function top(name, right) {
@@ -264,19 +339,23 @@ function homeView() {
     : h('button', { class: 'primary', onclick: () => startLesson(S.lessons[nextLesson]) },
       started ? `Start lesson ${nextLesson + 1}` : 'Say your first sentence');
   const finished = S.lessons.filter(l => done[l.id]).length;
+  const waiting = dueNow().length;
   return h('div', { class: 'page' },
     hero(),
-    h('div', { class: 'cta' }, cta),
+    h('div', { class: 'cta' }, cta,
+      waiting ? h('button', { class: 'plain', onclick: startWarmup }, `Warm up first: ${Math.min(waiting, 8)} ${waiting === 1 ? 'sentence' : 'sentences'}`) : null),
     h('section', {},
       h('div', { class: 'heading' }, h('h2', {}, 'Lessons'), diamonds(finished, S.lessons.length, `${finished} of ${S.lessons.length} lessons finished`)),
       h('ol', { class: 'lessons' }, S.lessons.map((l, n) => h('li', {},
         h('button', { class: 'lesson', onclick: () => startLesson(l) },
           h('span', { class: 'num' }, n + 1),
           h('span', { class: 'about' }, h('strong', {}, l.title), h('span', {}, l.goal)),
-          done[l.id] ? h('span', { class: 'score' }, `${done[l.id].total - done[l.id].missed} of ${done[l.id].total} right first time`) : null))))),
+          done[l.id] ? h('span', { class: 'score' }, `${done[l.id].total - done[l.id].missed} of ${done[l.id].total} right first time`) : null),
+        h('button', { class: 'ear', 'aria-label': `Listen to lesson ${n + 1}, hands free`, onclick: () => openTrack(l) }, 'Listen'))))),
     h('section', {},
       h('h2', {}, 'Between lessons'),
       h('div', { class: 'more' },
+        h('button', { onclick: () => openTrack(S.lessons[Math.max(0, nextLesson < 0 ? 0 : nextLesson)]) }, h('strong', {}, 'Listen and answer, hands free'), h('span', {}, 'For a walk or the washing-up. You hear the English, answer in the gap, then hear the Persian. It keeps going with your screen off.')),
         h('button', { onclick: go('builder') }, h('strong', {}, 'Build your own sentence'), h('span', {}, 'Change who, what and when, and watch the pieces move.')),
         h('button', { onclick: openPiece }, h('strong', {}, 'The two jobs of be-'), h('span', {}, 'It gives orders, and it follows want, can and must.')))),
     h('section', {},
@@ -286,7 +365,8 @@ function homeView() {
         h('li', {}, h('b', { class: 'is-prefix' }, 'mī-'), 'it happens'),
         h('li', {}, h('b', { class: 'is-prefix' }, 'be-'), 'it’s wanted, or ordered'),
         h('li', {}, h('b', { class: 'is-stem' }, 'zan'), 'the verb itself'),
-        h('li', {}, h('b', { class: 'is-ending' }, '-am'), 'who')),
+        h('li', {}, h('b', { class: 'is-ending' }, '-am'), 'who'),
+        h('li', {}, h('b', { class: 'is-link' }, '-e'), 'joins two words')),
       settingsBar()),
     h('footer', {}, h('a', { href: HUB }, 'More free Persian tools')));
 }
@@ -324,9 +404,10 @@ const voiceTip = step => (risesAtEnd(step) ? h('p', { class: 'note' }, 'It’s a
 
 function stepTop() {
   const n = S.lessons.indexOf(S.lesson) + 1;
+  const name = S.warmup ? 'warm-up' : `lesson ${n}`;
   const done = S.completed.size;
   return h('div', {},
-    top(`lesson ${n}`, h('p', { 'aria-hidden': 'true' }, `${done} of ${S.total}`)),
+    top(name, h('p', { 'aria-hidden': 'true' }, `${done} of ${S.total}`)),
     diamonds(Math.floor(12 * done / S.total), 12, `${done} of ${S.total} done`));
 }
 
@@ -349,7 +430,11 @@ function interludeView(step) {
     h('div', { class: 'actions' }, h('button', { class: 'primary', onclick: next }, 'Start')));
 }
 
-function reveal(step, byBuild) {
+async function reveal(step, byBuild) {
+  if (voice.recorder) {
+    const { recorder } = voice;
+    await new Promise(done => { recorder.addEventListener('stop', done, { once: true }); recorder.stop(); });
+  }
   S.phase = 'revealed'; S.solvedByBuild = !!byBuild;
   render();
   play(step);
@@ -392,6 +477,7 @@ function promptView(step) {
       h('h2', {}, ask(step)),
       voiceTip(step),
       otherOrder(step),
+      voice.take ? h('button', { class: 'text', onclick: () => compare(step) }, 'Hear yourself, then the answer') : null,
       glosses(step),
       h('div', { class: 'actions' }, listenBtn(step),
         h('button', { class: 'again', title: 'Press N', onclick: () => rate(step, false) }, 'Not yet'),
@@ -402,13 +488,25 @@ function promptView(step) {
     h('p', { class: 'prompt' }, step.retry ? 'Once more, in Persian' : 'Say it in Persian'),
     h('h2', { class: 'shout', 'data-focus': true, tabindex: '-1' }, ask(step)),
     b ? b.view : h('p', {}, 'Say it out loud, then check.'),
+    recordButton(),
     step.hint ? (S.hint ? h('p', { class: 'note' }, step.hint) : h('button', { class: 'text', onclick: () => { S.hint = true; render(); } }, 'Give me a hint')) : null,
     h('div', { class: 'actions' },
       h('button', { class: b?.full ? 'plain' : 'primary', onclick: () => reveal(step, false) }, 'Show me'),
       b?.full ? h('button', { class: 'primary', onclick: () => checkBuild(step, b.slots) }, 'Check') : null));
 }
 
+function warmDone() {
+  const left = dueNow().length;
+  return h('div', { class: 'step' },
+    h('h2', { class: 'shout', 'data-focus': true, tabindex: '-1' }, 'You’re warmed up'),
+    h('p', { class: 'say' }, `${S.total - S.missed.size} of ${S.total} right first time.${S.missed.size ? ' The ones you missed will come back sooner.' : ''}`),
+    h('div', { class: 'actions' },
+      h('button', { class: left ? 'plain' : 'primary', onclick: go('home') }, 'Home'),
+      left ? h('button', { class: 'primary', onclick: startWarmup }, `${Math.min(left, 8)} more`) : null));
+}
+
 function doneView() {
+  if (S.warmup) return warmDone();
   const first = S.total - S.missed.size;
   const n = S.lessons.indexOf(S.lesson);
   const after = S.lessons[n + 1];
@@ -419,17 +517,101 @@ function doneView() {
     h('p', { class: 'say' }, `${first} of ${S.total} right first time.`),
     h('div', { class: 'more' },
       h('button', { onclick: go('builder') }, h('strong', {}, 'Build your own sentence'), h('span', {}, 'Change one piece at a time, using what you just learned.')),
+      h('button', { onclick: () => openTrack(S.lesson) }, h('strong', {}, 'Hear it hands free'), h('span', {}, 'The same lesson as a recording, with gaps for you to answer.')),
       h('button', { onclick: () => startLesson(S.lesson) }, h('strong', {}, 'Do this lesson again'))),
     h('div', { class: 'actions' },
       h('button', { class: 'plain', onclick: go('home') }, 'Home'),
       after ? h('button', { class: 'primary', onclick: () => startLesson(after) }, `Start lesson ${n + 2}`) : null));
 }
 
+// ---------- listen and answer ----------
+// One long recording per lesson, so the phone can lock and it carries on. `cues`
+// says which sentence is playing, and whether its answer has been heard yet.
+const tape = new Audio();
+tape.preload = 'metadata';
+let cues = [];
+
+function leaveTrack() {
+  if (!S.track) return;
+  store.set('hb_tape', { ...store.get('hb_tape', {}), [S.track.id]: tape.ended ? 0 : tape.currentTime });
+  tape.pause();
+  S.track = null;
+}
+
+async function openTrack(lesson) {
+  stopAudio();
+  leaveTrack();
+  S.track = lesson;
+  S.view = 'listen';
+  S.cue = -1;
+  cues = [];
+  tape.src = `audio/listen/${lesson.id}.mp3`;
+  const from = store.get('hb_tape', {})[lesson.id] ?? 0;
+  if (from > 5) tape.addEventListener('loadedmetadata', () => { tape.currentTime = from; }, { once: true });
+  render();
+  window.scrollTo(0, 0);
+  const about = await fetch(`audio/listen/${lesson.id}.json`).then(r => r.json()).catch(() => null);
+  if (S.track !== lesson) return;
+  cues = about?.cues ?? [];
+  followTape();
+  if ('mediaSession' in navigator) {
+    navigator.mediaSession.metadata = new MediaMetadata({ title: `${S.lessons.indexOf(lesson) + 1}. ${lesson.title}`, artist: 'Harf Bezan' });
+    const does = { play: () => tape.play(), pause: () => tape.pause(), previoustrack: () => hop(-1), nexttrack: () => hop(1) };
+    for (const [name, fn] of Object.entries(does)) navigator.mediaSession.setActionHandler(name, fn);
+  }
+}
+
+// Where each sentence starts, so back and next move a whole sentence.
+const starts = () => cues.filter(c => c[2] !== 'answer').map(c => c[0]);
+
+function hop(way) {
+  const now = tape.currentTime;
+  const to = way > 0 ? starts().find(t => t > now + 0.2) : starts().findLast(t => t < now - 2.5) ?? 0;
+  if (to != null) tape.currentTime = to;
+}
+
+function followTape() {
+  const at = cues.findLastIndex(c => c[0] <= tape.currentTime + 0.05);
+  if (S.view === 'listen' && at !== S.cue) { S.cue = at; render(); }
+  const bar = app.querySelector('.tape progress');
+  if (bar && tape.duration) bar.value = tape.currentTime / tape.duration;
+}
+tape.addEventListener('timeupdate', followTape);
+for (const e of ['play', 'pause', 'ended']) tape.addEventListener(e, () => { if (S.view === 'listen') render(); });
+window.addEventListener('pagehide', () => { if (S.track) store.set('hb_tape', { ...store.get('hb_tape', {}), [S.track.id]: tape.currentTime }); });
+
+const minutes = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+
+function listenView() {
+  const n = S.lessons.indexOf(S.track);
+  const after = S.lessons[n + 1];
+  const [, id, part] = cues[S.cue] ?? [];
+  const step = id && allSteps().find(s => s.id === id);
+  const heard = step && part === 'answer';
+  return h('div', { class: 'step' },
+    top(`lesson ${n + 1}, hands free`, h('p', {}, tape.duration ? minutes(tape.duration) : '')),
+    h('div', { class: 'tape' },
+      h('progress', { max: 1, value: tape.duration ? tape.currentTime / tape.duration : 0, 'aria-label': 'How far through the recording you are' })),
+    h('div', { class: 'stage' },
+      tape.ended ? h('h2', { class: 'shout' }, `That’s lesson ${n + 1}`)
+        : heard ? [persian(step.words, { question: isQuestion(step), cls: 'big' }), latin(step.words, { question: isQuestion(step) }), h('p', { class: 'say' }, ask(step))]
+          : step && part === 'ask' ? [h('p', { class: 'prompt' }, 'Say it in Persian'), h('h2', { class: 'shout' }, ask(step))]
+            : step ? h('h2', { class: 'shout' }, step.en)
+              : [h('h2', { class: 'shout', 'data-focus': true, tabindex: '-1' }, S.track.title),
+                h('p', { class: 'say' }, 'Answer out loud in every gap. If nothing comes, wait and you’ll hear it.')]),
+    h('div', { class: 'actions deck' },
+      h('button', { class: 'plain', 'data-key': 'back', onclick: () => hop(-1) }, 'Back one'),
+      h('button', { class: 'primary', 'data-key': 'play', onclick: () => (tape.paused ? tape.play().catch(() => { status.textContent = 'This recording would not play.'; }) : tape.pause()) }, tape.paused ? 'Play' : 'Pause'),
+      h('button', { class: 'plain', 'data-key': 'next', onclick: () => hop(1) }, 'Next one')),
+    h('div', { class: 'more' },
+      after ? h('button', { onclick: () => openTrack(after).then(() => tape.play()).catch(() => {}) }, h('strong', {}, `Lesson ${n + 2}`), h('span', {}, after.title)) : null,
+      h('a', { href: `audio/listen/${S.track.id}.mp3`, download: `Harf Bezan ${n + 1}.mp3` }, h('strong', {}, 'Download it'), h('span', {}, 'An ordinary mp3, for any player.'))));
+}
+
 // ---------- build your own ----------
 let clips = null;
 
-// A built sentence can be played when some lesson already has a clip of it, or
-// when the device has a Persian voice of its own.
+// Some built sentences are in a lesson too. Those use the lesson's clip.
 function clipFor(fa) {
   if (!clips) {
     clips = new Map();
@@ -441,7 +623,7 @@ function clipFor(fa) {
 function builderView() {
   const done = store.get('hb_done', {});
   const s = build(S.choice);
-  const clip = clipFor(s.fa);
+  const clip = clipFor(s.fa) ?? { fa: s.fa, audio: clipName(S.choice) };
   const locked = (row, option) => { const id = taughtIn(row, option); return id && !done[id] ? id : null; };
   const opened = Boolean(done.l01);
   const number = id => S.lessons.findIndex(l => l.id === id) + 1;
@@ -476,7 +658,7 @@ function builderView() {
     })),
     h('p', { class: 'note' }, s.note),
     h('div', { class: 'actions' },
-      clip || hasPersianVoice() ? h('button', { class: 'plain', onclick: () => { stopAudio(); if (clip) play(clip); else if (settings.sound) speak(s.fa); } }, 'Listen') : h('p', { class: 'later' }, 'There’s no recording of this one yet.'),
+      listenBtn(clip),
       opened ? null : h('button', { class: 'primary', onclick: () => startLesson(S.lessons[0]) }, 'Start lesson 1')));
 }
 
@@ -544,11 +726,12 @@ function render() {
   const byKeyboard = old instanceof HTMLButtonElement && old.matches(':focus-visible');
   const key = old?.dataset?.key;
   const step = S.view === 'step' ? S.queue[S.i] : null;
-  const dark = S.view === 'home' || S.view === 'done' || step?.type === 'interlude';
+  const dark = S.view === 'home' || S.view === 'listen' || S.view === 'done' || step?.type === 'interlude';
   document.body.className = dark ? 'dark' : 'light';
   document.querySelector('meta[name="theme-color"]').content = dark ? '#0b0b0c' : '#ffffff';
   app.className = `view-${S.view}`;
-  if (S.view === 'home') app.replaceChildren(homeView());
+  if (S.view === 'listen') app.replaceChildren(listenView());
+  else if (S.view === 'home') app.replaceChildren(homeView());
   else if (S.view === 'done') app.replaceChildren(doneView());
   else if (S.view === 'builder') app.replaceChildren(builderView());
   else if (S.view === 'piece') app.replaceChildren(pieceView());
@@ -563,6 +746,7 @@ function render() {
 document.addEventListener('keydown', e => {
   if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return;
   if (e.key.toLowerCase() === 'n') { document.querySelector('button.again')?.click(); return; }
+  if (e.key === ' ' && S.view === 'listen' && !document.activeElement?.matches('button, a, input')) { e.preventDefault(); app.querySelector('[data-key="play"]').click(); return; }
   if (e.key !== 'Enter' || document.activeElement?.matches('button, a, input')) return;
   document.querySelector('button.primary')?.click();
 });
@@ -570,3 +754,6 @@ document.addEventListener('keydown', e => {
 load().catch(err => {
   app.append(h('div', { class: 'step' }, h('p', {}, 'The lessons would not load. Serve this folder with ./serve.sh instead of opening the file directly.'), h('p', { class: 'note' }, String(err))));
 });
+
+// Works offline after the first visit. Not on localhost, where it would hide edits.
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

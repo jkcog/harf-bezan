@@ -1,0 +1,2105 @@
+{
+  "id": "l09",
+  "title": "This, that, it and you",
+  "goal": "Buy it, see it, eat it: the things and people your verbs act on.",
+  "steps": [
+    {
+      "type": "teach",
+      "id": "l09-01",
+      "en": "I want this",
+      "fa": "اینو می‌خوام",
+      "fin": "īno mīkhām",
+      "words": [
+        {
+          "fa": "اینو",
+          "fin": "īno",
+          "parts": [
+            {
+              "fin": "īn",
+              "role": "stem",
+              "gloss": "this"
+            },
+            {
+              "fin": "o",
+              "role": "link",
+              "gloss": "the thing you act on"
+            }
+          ]
+        },
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-01",
+      "say": "When you do something to this or that, it takes a small -o. Īn becomes īno. Īno mīkhām. I want this. Say it.",
+      "note": "In writing this -o is the word rā. In speech it shrinks and sticks to the word."
+    },
+    {
+      "type": "prompt",
+      "id": "l09-02",
+      "en": "I want that",
+      "fa": "اونو می‌خوام",
+      "fin": "ūno mīkhām",
+      "words": [
+        {
+          "fa": "اونو",
+          "fin": "ūno",
+          "parts": [
+            {
+              "fin": "ūn",
+              "role": "stem",
+              "gloss": "that"
+            },
+            {
+              "fin": "o",
+              "role": "link",
+              "gloss": "the thing you act on"
+            }
+          ]
+        },
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-02"
+    },
+    {
+      "type": "prompt",
+      "id": "l09-03",
+      "en": "I don’t want this",
+      "fa": "اینو نمی‌خوام",
+      "fin": "īno nemīkhām",
+      "words": [
+        {
+          "fa": "اینو",
+          "fin": "īno",
+          "parts": [
+            {
+              "fin": "īn",
+              "role": "stem",
+              "gloss": "this"
+            },
+            {
+              "fin": "o",
+              "role": "link",
+              "gloss": "the thing you act on"
+            }
+          ]
+        },
+        {
+          "fa": "نمی‌خوام",
+          "fin": "nemīkhām",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-03"
+    },
+    {
+      "type": "prompt",
+      "id": "l09-04",
+      "en": "I want this, I don’t want that",
+      "fa": "اینو می‌خوام اونو نمی‌خوام",
+      "fin": "īno mīkhām ūno nemīkhām",
+      "words": [
+        {
+          "fa": "اینو",
+          "fin": "īno",
+          "parts": [
+            {
+              "fin": "īn",
+              "role": "stem",
+              "gloss": "this"
+            },
+            {
+              "fin": "o",
+              "role": "link",
+              "gloss": "the thing you act on"
+            }
+          ]
+        },
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "اونو",
+          "fin": "ūno",
+          "parts": [
+            {
+              "fin": "ūn",
+              "role": "stem",
+              "gloss": "that"
+            },
+            {
+              "fin": "o",
+              "role": "link",
+              "gloss": "the thing you act on"
+            }
+          ]
+        },
+        {
+          "fa": "نمی‌خوام",
+          "fin": "nemīkhām",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-04"
+    },
+    {
+      "type": "teach",
+      "id": "l09-05",
+      "en": "I want to buy this",
+      "fa": "می‌خوام اینو بخرم",
+      "fin": "mīkhām īno bekharam",
+      "words": [
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "اینو",
+          "fin": "īno",
+          "parts": [
+            {
+              "fin": "īn",
+              "role": "stem",
+              "gloss": "this"
+            },
+            {
+              "fin": "o",
+              "role": "link",
+              "gloss": "the thing you act on"
+            }
+          ]
+        },
+        {
+          "fa": "بخرم",
+          "fin": "bekharam",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "khar",
+              "role": "stem",
+              "gloss": "buy"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-05",
+      "say": "To buy: bekharam. The thing goes just in front of it. Mīkhām īno bekharam. I want to buy this. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l09-06",
+      "en": "Do you want to buy that?",
+      "fa": "می‌خوای اونو بخری؟",
+      "fin": "mīkhāy ūno bekharī?",
+      "words": [
+        {
+          "fa": "می‌خوای",
+          "fin": "mīkhāy",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "y",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        },
+        {
+          "fa": "اونو",
+          "fin": "ūno",
+          "parts": [
+            {
+              "fin": "ūn",
+              "role": "stem",
+              "gloss": "that"
+            },
+            {
+              "fin": "o",
+              "role": "link",
+              "gloss": "the thing you act on"
+            }
+          ]
+        },
+        {
+          "fa": "بخری",
+          "fin": "bekharī",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "khar",
+              "role": "stem",
+              "gloss": "buy"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-06",
+      "orders": [
+        [
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "type": "teach",
+      "id": "l09-07",
+      "en": "I want to see that",
+      "fa": "می‌خوام اونو ببینم",
+      "fin": "mīkhām ūno bebīnam",
+      "words": [
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "اونو",
+          "fin": "ūno",
+          "parts": [
+            {
+              "fin": "ūn",
+              "role": "stem",
+              "gloss": "that"
+            },
+            {
+              "fin": "o",
+              "role": "link",
+              "gloss": "the thing you act on"
+            }
+          ]
+        },
+        {
+          "fa": "ببینم",
+          "fin": "bebīnam",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "bīn",
+              "role": "stem",
+              "gloss": "see"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-07",
+      "say": "To see: bebīnam. Mīkhām ūno bebīnam. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l09-08",
+      "en": "Can I see this?",
+      "fa": "میشه اینو ببینم؟",
+      "fin": "mīsheh īno bebīnam?",
+      "words": [
+        {
+          "fa": "میشه",
+          "fin": "mīsheh",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "sh",
+              "role": "stem",
+              "gloss": "become"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it"
+            }
+          ]
+        },
+        {
+          "fa": "اینو",
+          "fin": "īno",
+          "parts": [
+            {
+              "fin": "īn",
+              "role": "stem",
+              "gloss": "this"
+            },
+            {
+              "fin": "o",
+              "role": "link",
+              "gloss": "the thing you act on"
+            }
+          ]
+        },
+        {
+          "fa": "ببینم",
+          "fin": "bebīnam",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "bīn",
+              "role": "stem",
+              "gloss": "see"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-08",
+      "orders": [
+        [
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "type": "teach",
+      "id": "l09-09",
+      "en": "I want it",
+      "fa": "می‌خوامش",
+      "fin": "mīkhāmesh",
+      "words": [
+        {
+          "fa": "می‌خوامش",
+          "fin": "mīkhāmesh",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-09",
+      "say": "What about just “it”? It hangs on the very end of the verb: -esh. Mīkhām, I want. Mīkhāmesh, I want it. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l09-10",
+      "en": "I don’t want it",
+      "fa": "نمی‌خوامش",
+      "fin": "nemīkhāmesh",
+      "words": [
+        {
+          "fa": "نمی‌خوامش",
+          "fin": "nemīkhāmesh",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-10"
+    },
+    {
+      "type": "teach",
+      "id": "l09-11",
+      "en": "I want to buy it",
+      "fa": "می‌خوام بخرمش",
+      "fin": "mīkhām bekharamesh",
+      "words": [
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "بخرمش",
+          "fin": "bekharamesh",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "khar",
+              "role": "stem",
+              "gloss": "buy"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-11",
+      "say": "With two verbs, it goes on the second one. Mīkhām bekharamesh. I want to buy it. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l09-12",
+      "en": "I want to eat it",
+      "fa": "می‌خوام بخورمش",
+      "fin": "mīkhām bokhoramesh",
+      "words": [
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "بخورمش",
+          "fin": "bokhoramesh",
+          "parts": [
+            {
+              "fin": "bo",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "khor",
+              "role": "stem",
+              "gloss": "eat"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-12"
+    },
+    {
+      "type": "prompt",
+      "id": "l09-13",
+      "en": "I can’t eat it",
+      "fa": "نمی‌تونم بخورمش",
+      "fin": "nemītūnam bokhoramesh",
+      "words": [
+        {
+          "fa": "نمی‌تونم",
+          "fin": "nemītūnam",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "tūn",
+              "role": "stem",
+              "gloss": "can"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "بخورمش",
+          "fin": "bokhoramesh",
+          "parts": [
+            {
+              "fin": "bo",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "khor",
+              "role": "stem",
+              "gloss": "eat"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-13"
+    },
+    {
+      "type": "prompt",
+      "id": "l09-14",
+      "en": "I want to see him",
+      "fa": "می‌خوام ببینمش",
+      "fin": "mīkhām bebīnamesh",
+      "words": [
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "ببینمش",
+          "fin": "bebīnamesh",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "bīn",
+              "role": "stem",
+              "gloss": "see"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it / him / her"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-14",
+      "note": "-esh is it, him and her, all at once."
+    },
+    {
+      "type": "prompt",
+      "id": "l09-15",
+      "en": "I have to see it",
+      "fa": "باید ببینمش",
+      "fin": "bāyad bebīnamesh",
+      "words": [
+        {
+          "fa": "باید",
+          "fin": "bāyad",
+          "parts": [
+            {
+              "fin": "bāyad",
+              "role": "stem",
+              "gloss": "must / have to"
+            }
+          ]
+        },
+        {
+          "fa": "ببینمش",
+          "fin": "bebīnamesh",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "bīn",
+              "role": "stem",
+              "gloss": "see"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it / him / her"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-15"
+    },
+    {
+      "type": "teach",
+      "id": "l09-16",
+      "en": "I want to see you",
+      "fa": "می‌خوام ببینمت",
+      "fin": "mīkhām bebīnamet",
+      "words": [
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "ببینمت",
+          "fin": "bebīnamet",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "bīn",
+              "role": "stem",
+              "gloss": "see"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "et",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-16",
+      "say": "And you is -et. Mīkhām bebīnamet. I want to see you. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l09-17",
+      "en": "I can’t see you tomorrow",
+      "fa": "فردا نمی‌تونم ببینمت",
+      "fin": "fardā nemītūnam bebīnamet",
+      "words": [
+        {
+          "fa": "فردا",
+          "fin": "fardā",
+          "parts": []
+        },
+        {
+          "fa": "نمی‌تونم",
+          "fin": "nemītūnam",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "tūn",
+              "role": "stem",
+              "gloss": "can"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "ببینمت",
+          "fin": "bebīnamet",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "bīn",
+              "role": "stem",
+              "gloss": "see"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "et",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-17",
+      "orders": [
+        [
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "type": "teach",
+      "id": "l09-18",
+      "en": "See you tomorrow",
+      "fa": "فردا می‌بینمت",
+      "fin": "fardā mībīnamet",
+      "words": [
+        {
+          "fa": "فردا",
+          "fin": "fardā",
+          "parts": []
+        },
+        {
+          "fa": "می‌بینمت",
+          "fin": "mībīnamet",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "bīn",
+              "role": "stem",
+              "gloss": "see"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "et",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-18",
+      "say": "Turn be- into mī- and you have a goodbye people really use. Fardā mībīnamet. Tomorrow I see you. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l09-19",
+      "en": "See you tonight",
+      "fa": "امشب می‌بینمت",
+      "fin": "emshab mībīnamet",
+      "words": [
+        {
+          "fa": "امشب",
+          "fin": "emshab",
+          "parts": []
+        },
+        {
+          "fa": "می‌بینمت",
+          "fin": "mībīnamet",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "bīn",
+              "role": "stem",
+              "gloss": "see"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "et",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-19",
+      "orders": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "teach",
+      "id": "l09-20",
+      "en": "I bought it",
+      "fa": "خریدمش",
+      "fin": "kharīdamesh",
+      "words": [
+        {
+          "fa": "خریدمش",
+          "fin": "kharīdamesh",
+          "parts": [
+            {
+              "fin": "kharīd",
+              "role": "stem",
+              "gloss": "bought"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-20",
+      "say": "In the past it works just the same. Kharīdam, I bought. Kharīdamesh, I bought it. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l09-21",
+      "en": "I didn’t buy it",
+      "fa": "نخریدمش",
+      "fin": "nakharīdamesh",
+      "words": [
+        {
+          "fa": "نخریدمش",
+          "fin": "nakharīdamesh",
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "kharīd",
+              "role": "stem",
+              "gloss": "bought"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-21"
+    },
+    {
+      "type": "teach",
+      "id": "l09-22",
+      "en": "I saw it",
+      "fa": "دیدمش",
+      "fin": "dīdamesh",
+      "words": [
+        {
+          "fa": "دیدمش",
+          "fin": "dīdamesh",
+          "parts": [
+            {
+              "fin": "dīd",
+              "role": "stem",
+              "gloss": "saw"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it / him / her"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-22",
+      "say": "I saw is dīdam. So I saw it? Try it first: dīdamesh."
+    },
+    {
+      "type": "prompt",
+      "id": "l09-23",
+      "en": "I saw him yesterday",
+      "fa": "دیروز دیدمش",
+      "fin": "dīrūz dīdamesh",
+      "words": [
+        {
+          "fa": "دیروز",
+          "fin": "dīrūz",
+          "parts": []
+        },
+        {
+          "fa": "دیدمش",
+          "fin": "dīdamesh",
+          "parts": [
+            {
+              "fin": "dīd",
+              "role": "stem",
+              "gloss": "saw"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it / him / her"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-23",
+      "orders": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "prompt",
+      "id": "l09-24",
+      "en": "I saw you",
+      "fa": "دیدمت",
+      "fin": "dīdamet",
+      "words": [
+        {
+          "fa": "دیدمت",
+          "fin": "dīdamet",
+          "parts": [
+            {
+              "fin": "dīd",
+              "role": "stem",
+              "gloss": "saw"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "et",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-24"
+    },
+    {
+      "type": "prompt",
+      "id": "l09-25",
+      "en": "I ate it",
+      "fa": "خوردمش",
+      "fin": "khordamesh",
+      "words": [
+        {
+          "fa": "خوردمش",
+          "fin": "khordamesh",
+          "parts": [
+            {
+              "fin": "khord",
+              "role": "stem",
+              "gloss": "ate"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-25"
+    },
+    {
+      "type": "teach",
+      "id": "l09-26",
+      "en": "What did you buy?",
+      "fa": "چی خریدی؟",
+      "fin": "chī kharīdī?",
+      "words": [
+        {
+          "fa": "چی",
+          "fin": "chī",
+          "parts": []
+        },
+        {
+          "fa": "خریدی",
+          "fin": "kharīdī",
+          "parts": [
+            {
+              "fin": "kharīd",
+              "role": "stem",
+              "gloss": "bought"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-26",
+      "say": "You bought: kharīdī. Chī kharīdī? What did you buy? Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l09-27",
+      "en": "What did you see?",
+      "fa": "چی دیدی؟",
+      "fin": "chī dīdī?",
+      "words": [
+        {
+          "fa": "چی",
+          "fin": "chī",
+          "parts": []
+        },
+        {
+          "fa": "دیدی",
+          "fin": "dīdī",
+          "parts": [
+            {
+              "fin": "dīd",
+              "role": "stem",
+              "gloss": "saw"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-27"
+    },
+    {
+      "type": "prompt",
+      "id": "l09-28",
+      "en": "What did you eat last night?",
+      "fa": "دیشب چی خوردی؟",
+      "fin": "dīshab chī khordī?",
+      "words": [
+        {
+          "fa": "دیشب",
+          "fin": "dīshab",
+          "parts": []
+        },
+        {
+          "fa": "چی",
+          "fin": "chī",
+          "parts": []
+        },
+        {
+          "fa": "خوردی",
+          "fin": "khordī",
+          "parts": [
+            {
+              "fin": "khord",
+              "role": "stem",
+              "gloss": "ate"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-28",
+      "orders": [
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "teach",
+      "id": "l09-29",
+      "en": "I bought the book",
+      "fa": "کتابو خریدم",
+      "fin": "ketābo kharīdam",
+      "words": [
+        {
+          "fa": "کتابو",
+          "fin": "ketābo",
+          "parts": [
+            {
+              "fin": "ketāb",
+              "role": "stem",
+              "gloss": "book"
+            },
+            {
+              "fin": "o",
+              "role": "link",
+              "gloss": "the thing you act on"
+            }
+          ]
+        },
+        {
+          "fa": "خریدم",
+          "fin": "kharīdam",
+          "parts": [
+            {
+              "fin": "kharīd",
+              "role": "stem",
+              "gloss": "bought"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-29",
+      "say": "That small -o goes on any thing you both know about. Ketāb, book. Ketābo kharīdam. I bought the book. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l09-30",
+      "en": "I want to buy the book",
+      "fa": "می‌خوام کتابو بخرم",
+      "fin": "mīkhām ketābo bekharam",
+      "words": [
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "کتابو",
+          "fin": "ketābo",
+          "parts": [
+            {
+              "fin": "ketāb",
+              "role": "stem",
+              "gloss": "book"
+            },
+            {
+              "fin": "o",
+              "role": "link",
+              "gloss": "the thing you act on"
+            }
+          ]
+        },
+        {
+          "fa": "بخرم",
+          "fin": "bekharam",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "khar",
+              "role": "stem",
+              "gloss": "buy"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l09-30",
+      "orders": [
+        [
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "type": "review",
+      "id": "l09-31",
+      "say": "Longer ones now. Listen for where “it” lands.",
+      "items": [
+        {
+          "type": "prompt",
+          "id": "l09-32",
+          "en": "This is good. I want to buy it",
+          "fa": "این خوبه می‌خوام بخرمش",
+          "fin": "īn khūbeh mīkhām bekharamesh",
+          "words": [
+            {
+              "fa": "این",
+              "fin": "īn",
+              "parts": []
+            },
+            {
+              "fa": "خوبه",
+              "fin": "khūbeh",
+              "parts": [
+                {
+                  "fin": "khūb",
+                  "role": "stem",
+                  "gloss": "good"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "it is"
+                }
+              ]
+            },
+            {
+              "fa": "می‌خوام",
+              "fin": "mīkhām",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "khā",
+                  "role": "stem",
+                  "gloss": "want"
+                },
+                {
+                  "fin": "m",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "بخرمش",
+              "fin": "bekharamesh",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "khar",
+                  "role": "stem",
+                  "gloss": "buy"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                },
+                {
+                  "fin": "esh",
+                  "role": "ending",
+                  "gloss": "it"
+                }
+              ]
+            }
+          ],
+          "audio": "l09-32"
+        },
+        {
+          "type": "prompt",
+          "id": "l09-33",
+          "en": "I saw it but I didn’t buy it",
+          "fa": "دیدمش ولی نخریدمش",
+          "fin": "dīdamesh valī nakharīdamesh",
+          "words": [
+            {
+              "fa": "دیدمش",
+              "fin": "dīdamesh",
+              "parts": [
+                {
+                  "fin": "dīd",
+                  "role": "stem",
+                  "gloss": "saw"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                },
+                {
+                  "fin": "esh",
+                  "role": "ending",
+                  "gloss": "it / him / her"
+                }
+              ]
+            },
+            {
+              "fa": "ولی",
+              "fin": "valī",
+              "parts": []
+            },
+            {
+              "fa": "نخریدمش",
+              "fin": "nakharīdamesh",
+              "parts": [
+                {
+                  "fin": "na",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "kharīd",
+                  "role": "stem",
+                  "gloss": "bought"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                },
+                {
+                  "fin": "esh",
+                  "role": "ending",
+                  "gloss": "it"
+                }
+              ]
+            }
+          ],
+          "audio": "l09-33"
+        },
+        {
+          "type": "prompt",
+          "id": "l09-34",
+          "en": "I don’t want this because it’s not good",
+          "fa": "اینو نمی‌خوام چون خوب نیست",
+          "fin": "īno nemīkhām chon khūb nīst",
+          "words": [
+            {
+              "fa": "اینو",
+              "fin": "īno",
+              "parts": [
+                {
+                  "fin": "īn",
+                  "role": "stem",
+                  "gloss": "this"
+                },
+                {
+                  "fin": "o",
+                  "role": "link",
+                  "gloss": "the thing you act on"
+                }
+              ]
+            },
+            {
+              "fa": "نمی‌خوام",
+              "fin": "nemīkhām",
+              "parts": [
+                {
+                  "fin": "ne",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "khā",
+                  "role": "stem",
+                  "gloss": "want"
+                },
+                {
+                  "fin": "m",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "چون",
+              "fin": "chon",
+              "parts": []
+            },
+            {
+              "fa": "خوب",
+              "fin": "khūb",
+              "parts": []
+            },
+            {
+              "fa": "نیست",
+              "fin": "nīst",
+              "parts": [
+                {
+                  "fin": "nīst",
+                  "role": "stem",
+                  "gloss": "isn’t"
+                }
+              ]
+            }
+          ],
+          "audio": "l09-34"
+        },
+        {
+          "type": "prompt",
+          "id": "l09-35",
+          "en": "I wanted to see you but I was busy",
+          "fa": "می‌خواستم ببینمت ولی کار داشتم",
+          "fin": "mīkhāstam bebīnamet valī kār dāshtam",
+          "words": [
+            {
+              "fa": "می‌خواستم",
+              "fin": "mīkhāstam",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing"
+                },
+                {
+                  "fin": "khāst",
+                  "role": "stem",
+                  "gloss": "wanted (past stem)"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "ببینمت",
+              "fin": "bebīnamet",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "bīn",
+                  "role": "stem",
+                  "gloss": "see"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                },
+                {
+                  "fin": "et",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            },
+            {
+              "fa": "ولی",
+              "fin": "valī",
+              "parts": []
+            },
+            {
+              "fa": "کار",
+              "fin": "kār",
+              "parts": []
+            },
+            {
+              "fa": "داشتم",
+              "fin": "dāshtam",
+              "parts": [
+                {
+                  "fin": "dāsht",
+                  "role": "stem",
+                  "gloss": "had"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l09-35"
+        },
+        {
+          "type": "prompt",
+          "id": "l09-36",
+          "en": "Where did you buy this?",
+          "fa": "اینو کجا خریدی؟",
+          "fin": "īno kojā kharīdī?",
+          "words": [
+            {
+              "fa": "اینو",
+              "fin": "īno",
+              "parts": [
+                {
+                  "fin": "īn",
+                  "role": "stem",
+                  "gloss": "this"
+                },
+                {
+                  "fin": "o",
+                  "role": "link",
+                  "gloss": "the thing you act on"
+                }
+              ]
+            },
+            {
+              "fa": "کجا",
+              "fin": "kojā",
+              "parts": []
+            },
+            {
+              "fa": "خریدی",
+              "fin": "kharīdī",
+              "parts": [
+                {
+                  "fin": "kharīd",
+                  "role": "stem",
+                  "gloss": "bought"
+                },
+                {
+                  "fin": "ī",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            }
+          ],
+          "audio": "l09-36",
+          "orders": [
+            [
+              1,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l09-37",
+          "en": "I can’t buy it because I don’t have money",
+          "fa": "نمی‌تونم بخرمش چون پول ندارم",
+          "fin": "nemītūnam bekharamesh chon pūl nadāram",
+          "words": [
+            {
+              "fa": "نمی‌تونم",
+              "fin": "nemītūnam",
+              "parts": [
+                {
+                  "fin": "ne",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "tūn",
+                  "role": "stem",
+                  "gloss": "can"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "بخرمش",
+              "fin": "bekharamesh",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "khar",
+                  "role": "stem",
+                  "gloss": "buy"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                },
+                {
+                  "fin": "esh",
+                  "role": "ending",
+                  "gloss": "it"
+                }
+              ]
+            },
+            {
+              "fa": "چون",
+              "fin": "chon",
+              "parts": []
+            },
+            {
+              "fa": "پول",
+              "fin": "pūl",
+              "parts": []
+            },
+            {
+              "fa": "ندارم",
+              "fin": "nadāram",
+              "parts": [
+                {
+                  "fin": "na",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "dār",
+                  "role": "stem",
+                  "gloss": "have"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l09-37"
+        },
+        {
+          "type": "prompt",
+          "id": "l09-38",
+          "en": "When can I see you?",
+          "fa": "کی می‌تونم ببینمت؟",
+          "fin": "key mītūnam bebīnamet?",
+          "words": [
+            {
+              "fa": "کی",
+              "fin": "key",
+              "parts": []
+            },
+            {
+              "fa": "می‌تونم",
+              "fin": "mītūnam",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "tūn",
+                  "role": "stem",
+                  "gloss": "can"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "ببینمت",
+              "fin": "bebīnamet",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "bīn",
+                  "role": "stem",
+                  "gloss": "see"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                },
+                {
+                  "fin": "et",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            }
+          ],
+          "audio": "l09-38"
+        },
+        {
+          "type": "prompt",
+          "id": "l09-39",
+          "en": "I ate it. It was very good",
+          "fa": "خوردمش خیلی خوب بود",
+          "fin": "khordamesh kheylī khūb būd",
+          "words": [
+            {
+              "fa": "خوردمش",
+              "fin": "khordamesh",
+              "parts": [
+                {
+                  "fin": "khord",
+                  "role": "stem",
+                  "gloss": "ate"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                },
+                {
+                  "fin": "esh",
+                  "role": "ending",
+                  "gloss": "it"
+                }
+              ]
+            },
+            {
+              "fa": "خیلی",
+              "fin": "kheylī",
+              "parts": []
+            },
+            {
+              "fa": "خوب",
+              "fin": "khūb",
+              "parts": []
+            },
+            {
+              "fa": "بود",
+              "fin": "būd",
+              "parts": [
+                {
+                  "fin": "būd",
+                  "role": "stem",
+                  "gloss": "was"
+                }
+              ]
+            }
+          ],
+          "audio": "l09-39"
+        }
+      ]
+    }
+  ]
+}
