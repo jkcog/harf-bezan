@@ -1,0 +1,1779 @@
+{
+  "id": "l11",
+  "title": "My friend, our house",
+  "goal": "Say whose things are, and join two words with one small sound.",
+  "steps": [
+    {
+      "type": "teach",
+      "id": "l11-01",
+      "en": "my friend",
+      "fa": "دوستم",
+      "fin": "dūstam",
+      "words": [
+        {
+          "fa": "دوستم",
+          "fin": "dūstam",
+          "parts": [
+            {
+              "fin": "dūst",
+              "role": "stem",
+              "gloss": "friend"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "my"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-01",
+      "say": "You know -am as I. Put it on a thing, and it’s my. Dūst is friend. Dūstam, my friend. Say it.",
+      "note": "This is the dūst from dūst dāram: someone you hold dear."
+    },
+    {
+      "type": "teach",
+      "id": "l11-02",
+      "en": "your friend",
+      "fa": "دوستت",
+      "fin": "dūstet",
+      "words": [
+        {
+          "fa": "دوستت",
+          "fin": "dūstet",
+          "parts": [
+            {
+              "fin": "dūst",
+              "role": "stem",
+              "gloss": "friend"
+            },
+            {
+              "fin": "et",
+              "role": "ending",
+              "gloss": "your"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-02",
+      "say": "And you know -et as you. On a thing it’s your. Dūstet. Say it."
+    },
+    {
+      "type": "teach",
+      "id": "l11-03",
+      "en": "his friend, her friend",
+      "fa": "دوستش",
+      "fin": "dūstesh",
+      "words": [
+        {
+          "fa": "دوستش",
+          "fin": "dūstesh",
+          "parts": [
+            {
+              "fin": "dūst",
+              "role": "stem",
+              "gloss": "friend"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "his / her"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-03",
+      "say": "You can see it coming: -esh was him and her, so now it’s his and her. Dūstesh. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l11-04",
+      "en": "My friend is coming",
+      "fa": "دوستم میاد",
+      "fin": "dūstam miyād",
+      "words": [
+        {
+          "fa": "دوستم",
+          "fin": "dūstam",
+          "parts": [
+            {
+              "fin": "dūst",
+              "role": "stem",
+              "gloss": "friend"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "my"
+            }
+          ]
+        },
+        {
+          "fa": "میاد",
+          "fin": "miyād",
+          "parts": [
+            {
+              "fin": "mi",
+              "role": "prefix",
+              "gloss": "present (replaces be-)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "d",
+              "role": "ending",
+              "gloss": "he / she"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-04"
+    },
+    {
+      "type": "prompt",
+      "id": "l11-05",
+      "en": "Is your friend coming?",
+      "fa": "دوستت میاد؟",
+      "fin": "dūstet miyād?",
+      "words": [
+        {
+          "fa": "دوستت",
+          "fin": "dūstet",
+          "parts": [
+            {
+              "fin": "dūst",
+              "role": "stem",
+              "gloss": "friend"
+            },
+            {
+              "fin": "et",
+              "role": "ending",
+              "gloss": "your"
+            }
+          ]
+        },
+        {
+          "fa": "میاد",
+          "fin": "miyād",
+          "parts": [
+            {
+              "fin": "mi",
+              "role": "prefix",
+              "gloss": "present (replaces be-)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "d",
+              "role": "ending",
+              "gloss": "he / she"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-05"
+    },
+    {
+      "type": "teach",
+      "id": "l11-06",
+      "en": "Her friend is here",
+      "fa": "دوستش اینجاست",
+      "fin": "dūstesh īnjāst",
+      "words": [
+        {
+          "fa": "دوستش",
+          "fin": "dūstesh",
+          "parts": [
+            {
+              "fin": "dūst",
+              "role": "stem",
+              "gloss": "friend"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "his / her"
+            }
+          ]
+        },
+        {
+          "fa": "اینجاست",
+          "fin": "īnjāst",
+          "parts": [
+            {
+              "fin": "īnjā",
+              "role": "stem",
+              "gloss": "here"
+            },
+            {
+              "fin": "st",
+              "role": "ending",
+              "gloss": "is"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-06",
+      "say": "Here ends in ā, so “is” is st again. Dūstesh īnjāst. Her friend is here. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l11-07",
+      "en": "My friend isn’t here",
+      "fa": "دوستم اینجا نیست",
+      "fin": "dūstam īnjā nīst",
+      "words": [
+        {
+          "fa": "دوستم",
+          "fin": "dūstam",
+          "parts": [
+            {
+              "fin": "dūst",
+              "role": "stem",
+              "gloss": "friend"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "my"
+            }
+          ]
+        },
+        {
+          "fa": "اینجا",
+          "fin": "īnjā",
+          "parts": []
+        },
+        {
+          "fa": "نیست",
+          "fin": "nīst",
+          "parts": [
+            {
+              "fin": "nīst",
+              "role": "stem",
+              "gloss": "isn’t"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-07"
+    },
+    {
+      "type": "teach",
+      "id": "l11-08",
+      "en": "What’s your name?",
+      "fa": "اسمت چیه؟",
+      "fin": "esmet chīyeh?",
+      "words": [
+        {
+          "fa": "اسمت",
+          "fin": "esmet",
+          "parts": [
+            {
+              "fin": "esm",
+              "role": "stem",
+              "gloss": "name"
+            },
+            {
+              "fin": "et",
+              "role": "ending",
+              "gloss": "your"
+            }
+          ]
+        },
+        {
+          "fa": "چیه",
+          "fin": "chīyeh",
+          "parts": [
+            {
+              "fin": "chī",
+              "role": "stem",
+              "gloss": "what"
+            },
+            {
+              "fin": "yeh",
+              "role": "ending",
+              "gloss": "is it"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-08",
+      "say": "Esm is name. Esmet chīyeh? Your name, what is it? Say it.",
+      "note": "To someone you don’t know, say esmetūn chīyeh?"
+    },
+    {
+      "type": "prompt",
+      "id": "l11-09",
+      "en": "What’s her name?",
+      "fa": "اسمش چیه؟",
+      "fin": "esmesh chīyeh?",
+      "words": [
+        {
+          "fa": "اسمش",
+          "fin": "esmesh",
+          "parts": [
+            {
+              "fin": "esm",
+              "role": "stem",
+              "gloss": "name"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "his / her"
+            }
+          ]
+        },
+        {
+          "fa": "چیه",
+          "fin": "chīyeh",
+          "parts": [
+            {
+              "fin": "chī",
+              "role": "stem",
+              "gloss": "what"
+            },
+            {
+              "fin": "yeh",
+              "role": "ending",
+              "gloss": "is it"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-09"
+    },
+    {
+      "type": "teach",
+      "id": "l11-10",
+      "en": "I want to go home",
+      "fa": "می‌خوام برم خونه",
+      "fin": "mīkhām beram khūneh",
+      "words": [
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "برم",
+          "fin": "beram",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "r",
+              "role": "stem",
+              "gloss": "go"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "خونه",
+          "fin": "khūneh",
+          "parts": []
+        }
+      ],
+      "audio": "l11-10",
+      "say": "House and home are both khūneh. After go, it needs no “to”. Mīkhām beram khūneh. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l11-11",
+      "en": "I have to go home",
+      "fa": "باید برم خونه",
+      "fin": "bāyad beram khūneh",
+      "words": [
+        {
+          "fa": "باید",
+          "fin": "bāyad",
+          "parts": [
+            {
+              "fin": "bāyad",
+              "role": "stem",
+              "gloss": "must / have to"
+            }
+          ]
+        },
+        {
+          "fa": "برم",
+          "fin": "beram",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "r",
+              "role": "stem",
+              "gloss": "go"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "خونه",
+          "fin": "khūneh",
+          "parts": []
+        }
+      ],
+      "audio": "l11-11"
+    },
+    {
+      "type": "teach",
+      "id": "l11-12",
+      "en": "our house",
+      "fa": "خونه‌ی ما",
+      "fin": "khūneh-ye mā",
+      "words": [
+        {
+          "fa": "خونه‌ی",
+          "fin": "khūneh-ye",
+          "parts": [
+            {
+              "fin": "khūneh",
+              "role": "stem",
+              "gloss": "house"
+            },
+            {
+              "fin": "-ye",
+              "role": "link",
+              "gloss": "joins"
+            }
+          ]
+        },
+        {
+          "fa": "ما",
+          "fin": "mā",
+          "parts": []
+        }
+      ],
+      "audio": "l11-12",
+      "say": "To join two words, Persian uses one small sound: -e, or -ye after a vowel. Khūneh-ye mā. House-of us, our house. Say it.",
+      "note": "You’ll hear this link everywhere. After a consonant it isn’t written at all."
+    },
+    {
+      "type": "prompt",
+      "id": "l11-13",
+      "en": "your house",
+      "fa": "خونه‌ی تو",
+      "fin": "khūneh-ye to",
+      "words": [
+        {
+          "fa": "خونه‌ی",
+          "fin": "khūneh-ye",
+          "parts": [
+            {
+              "fin": "khūneh",
+              "role": "stem",
+              "gloss": "house"
+            },
+            {
+              "fin": "-ye",
+              "role": "link",
+              "gloss": "joins"
+            }
+          ]
+        },
+        {
+          "fa": "تو",
+          "fin": "to",
+          "parts": []
+        }
+      ],
+      "audio": "l11-13"
+    },
+    {
+      "type": "prompt",
+      "id": "l11-14",
+      "en": "Where is your house?",
+      "fa": "خونه‌ی تو کجاست؟",
+      "fin": "khūneh-ye to kojāst?",
+      "words": [
+        {
+          "fa": "خونه‌ی",
+          "fin": "khūneh-ye",
+          "parts": [
+            {
+              "fin": "khūneh",
+              "role": "stem",
+              "gloss": "house"
+            },
+            {
+              "fin": "-ye",
+              "role": "link",
+              "gloss": "joins"
+            }
+          ]
+        },
+        {
+          "fa": "تو",
+          "fin": "to",
+          "parts": []
+        },
+        {
+          "fa": "کجاست",
+          "fin": "kojāst",
+          "parts": [
+            {
+              "fin": "kojā",
+              "role": "stem",
+              "gloss": "where"
+            },
+            {
+              "fin": "st",
+              "role": "ending",
+              "gloss": "is it"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-14"
+    },
+    {
+      "type": "teach",
+      "id": "l11-15",
+      "en": "my friend’s house",
+      "fa": "خونه‌ی دوستم",
+      "fin": "khūneh-ye dūstam",
+      "words": [
+        {
+          "fa": "خونه‌ی",
+          "fin": "khūneh-ye",
+          "parts": [
+            {
+              "fin": "khūneh",
+              "role": "stem",
+              "gloss": "house"
+            },
+            {
+              "fin": "-ye",
+              "role": "link",
+              "gloss": "joins"
+            }
+          ]
+        },
+        {
+          "fa": "دوستم",
+          "fin": "dūstam",
+          "parts": [
+            {
+              "fin": "dūst",
+              "role": "stem",
+              "gloss": "friend"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "my"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-15",
+      "say": "Anything can follow the link. Khūneh-ye dūstam. The house of my friend. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l11-16",
+      "en": "I want to go to my friend’s house",
+      "fa": "می‌خوام برم خونه‌ی دوستم",
+      "fin": "mīkhām beram khūneh-ye dūstam",
+      "words": [
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "برم",
+          "fin": "beram",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "r",
+              "role": "stem",
+              "gloss": "go"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "خونه‌ی",
+          "fin": "khūneh-ye",
+          "parts": [
+            {
+              "fin": "khūneh",
+              "role": "stem",
+              "gloss": "house"
+            },
+            {
+              "fin": "-ye",
+              "role": "link",
+              "gloss": "joins"
+            }
+          ]
+        },
+        {
+          "fa": "دوستم",
+          "fin": "dūstam",
+          "parts": [
+            {
+              "fin": "dūst",
+              "role": "stem",
+              "gloss": "friend"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "my"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-16"
+    },
+    {
+      "type": "teach",
+      "id": "l11-17",
+      "en": "a good friend",
+      "fa": "یه دوست خوب",
+      "fin": "yeh dūst-e khūb",
+      "words": [
+        {
+          "fa": "یه",
+          "fin": "yeh",
+          "parts": []
+        },
+        {
+          "fa": "دوست",
+          "fin": "dūst-e",
+          "parts": [
+            {
+              "fin": "dūst",
+              "role": "stem",
+              "gloss": "friend"
+            },
+            {
+              "fin": "-e",
+              "role": "link",
+              "gloss": "joins"
+            }
+          ]
+        },
+        {
+          "fa": "خوب",
+          "fin": "khūb",
+          "parts": []
+        }
+      ],
+      "audio": "l11-17",
+      "say": "Descriptions use the same link, and they come second. Dūst-e khūb. A good friend is yeh dūst-e khūb. Say it."
+    },
+    {
+      "type": "teach",
+      "id": "l11-18",
+      "en": "a big house",
+      "fa": "یه خونه‌ی بزرگ",
+      "fin": "yeh khūneh-ye bozorg",
+      "words": [
+        {
+          "fa": "یه",
+          "fin": "yeh",
+          "parts": []
+        },
+        {
+          "fa": "خونه‌ی",
+          "fin": "khūneh-ye",
+          "parts": [
+            {
+              "fin": "khūneh",
+              "role": "stem",
+              "gloss": "house"
+            },
+            {
+              "fin": "-ye",
+              "role": "link",
+              "gloss": "joins"
+            }
+          ]
+        },
+        {
+          "fa": "بزرگ",
+          "fin": "bozorg",
+          "parts": []
+        }
+      ],
+      "audio": "l11-18",
+      "say": "Big is bozorg. Yeh khūneh-ye bozorg. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l11-19",
+      "en": "Our house is good",
+      "fa": "خونه‌ی ما خوبه",
+      "fin": "khūneh-ye mā khūbeh",
+      "words": [
+        {
+          "fa": "خونه‌ی",
+          "fin": "khūneh-ye",
+          "parts": [
+            {
+              "fin": "khūneh",
+              "role": "stem",
+              "gloss": "house"
+            },
+            {
+              "fin": "-ye",
+              "role": "link",
+              "gloss": "joins"
+            }
+          ]
+        },
+        {
+          "fa": "ما",
+          "fin": "mā",
+          "parts": []
+        },
+        {
+          "fa": "خوبه",
+          "fin": "khūbeh",
+          "parts": [
+            {
+              "fin": "khūb",
+              "role": "stem",
+              "gloss": "good"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-19"
+    },
+    {
+      "type": "teach",
+      "id": "l11-20",
+      "en": "It’s mine",
+      "fa": "مال منه",
+      "fin": "māl-e maneh",
+      "words": [
+        {
+          "fa": "مال",
+          "fin": "māl-e",
+          "parts": [
+            {
+              "fin": "māl",
+              "role": "stem",
+              "gloss": "belonging"
+            },
+            {
+              "fin": "-e",
+              "role": "link",
+              "gloss": "to"
+            }
+          ]
+        },
+        {
+          "fa": "منه",
+          "fin": "maneh",
+          "parts": [
+            {
+              "fin": "man",
+              "role": "stem",
+              "gloss": "me"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-20",
+      "say": "Māl-e means belonging to. Māl-e maneh. It’s mine. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l11-21",
+      "en": "Is this mine?",
+      "fa": "این مال منه؟",
+      "fin": "īn māl-e maneh?",
+      "words": [
+        {
+          "fa": "این",
+          "fin": "īn",
+          "parts": []
+        },
+        {
+          "fa": "مال",
+          "fin": "māl-e",
+          "parts": [
+            {
+              "fin": "māl",
+              "role": "stem",
+              "gloss": "belonging"
+            },
+            {
+              "fin": "-e",
+              "role": "link",
+              "gloss": "to"
+            }
+          ]
+        },
+        {
+          "fa": "منه",
+          "fin": "maneh",
+          "parts": [
+            {
+              "fin": "man",
+              "role": "stem",
+              "gloss": "me"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-21"
+    },
+    {
+      "type": "prompt",
+      "id": "l11-22",
+      "en": "It’s not mine",
+      "fa": "مال من نیست",
+      "fin": "māl-e man nīst",
+      "words": [
+        {
+          "fa": "مال",
+          "fin": "māl-e",
+          "parts": [
+            {
+              "fin": "māl",
+              "role": "stem",
+              "gloss": "belonging"
+            },
+            {
+              "fin": "-e",
+              "role": "link",
+              "gloss": "to"
+            }
+          ]
+        },
+        {
+          "fa": "من",
+          "fin": "man",
+          "parts": []
+        },
+        {
+          "fa": "نیست",
+          "fin": "nīst",
+          "parts": [
+            {
+              "fin": "nīst",
+              "role": "stem",
+              "gloss": "isn’t"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-22"
+    },
+    {
+      "type": "teach",
+      "id": "l11-23",
+      "en": "Who is it?",
+      "fa": "کیه؟",
+      "fin": "kīyeh?",
+      "words": [
+        {
+          "fa": "کیه",
+          "fin": "kīyeh",
+          "parts": [
+            {
+              "fin": "kī",
+              "role": "stem",
+              "gloss": "who"
+            },
+            {
+              "fin": "yeh",
+              "role": "ending",
+              "gloss": "is it"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-23",
+      "say": "Who is kī. It works like chīyeh. Kīyeh? Who is it? Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l11-24",
+      "en": "Who is this?",
+      "fa": "این کیه؟",
+      "fin": "īn kīyeh?",
+      "words": [
+        {
+          "fa": "این",
+          "fin": "īn",
+          "parts": []
+        },
+        {
+          "fa": "کیه",
+          "fin": "kīyeh",
+          "parts": [
+            {
+              "fin": "kī",
+              "role": "stem",
+              "gloss": "who"
+            },
+            {
+              "fin": "yeh",
+              "role": "ending",
+              "gloss": "is it"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-24"
+    },
+    {
+      "type": "teach",
+      "id": "l11-25",
+      "en": "Whose is it?",
+      "fa": "مال کیه؟",
+      "fin": "māl-e kīyeh?",
+      "words": [
+        {
+          "fa": "مال",
+          "fin": "māl-e",
+          "parts": [
+            {
+              "fin": "māl",
+              "role": "stem",
+              "gloss": "belonging"
+            },
+            {
+              "fin": "-e",
+              "role": "link",
+              "gloss": "to"
+            }
+          ]
+        },
+        {
+          "fa": "کیه",
+          "fin": "kīyeh",
+          "parts": [
+            {
+              "fin": "kī",
+              "role": "stem",
+              "gloss": "who"
+            },
+            {
+              "fin": "yeh",
+              "role": "ending",
+              "gloss": "is it"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-25",
+      "say": "Now put the two together. Māl-e kīyeh? Belonging to whom is it? Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l11-26",
+      "en": "Whose is that?",
+      "fa": "اون مال کیه؟",
+      "fin": "ūn māl-e kīyeh?",
+      "words": [
+        {
+          "fa": "اون",
+          "fin": "ūn",
+          "parts": []
+        },
+        {
+          "fa": "مال",
+          "fin": "māl-e",
+          "parts": [
+            {
+              "fin": "māl",
+              "role": "stem",
+              "gloss": "belonging"
+            },
+            {
+              "fin": "-e",
+              "role": "link",
+              "gloss": "to"
+            }
+          ]
+        },
+        {
+          "fa": "کیه",
+          "fin": "kīyeh",
+          "parts": [
+            {
+              "fin": "kī",
+              "role": "stem",
+              "gloss": "who"
+            },
+            {
+              "fin": "yeh",
+              "role": "ending",
+              "gloss": "is it"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-26"
+    },
+    {
+      "type": "teach",
+      "id": "l11-27",
+      "en": "I bought this for you",
+      "fa": "اینو برای تو خریدم",
+      "fin": "īno barāye to kharīdam",
+      "words": [
+        {
+          "fa": "اینو",
+          "fin": "īno",
+          "parts": [
+            {
+              "fin": "īn",
+              "role": "stem",
+              "gloss": "this"
+            },
+            {
+              "fin": "o",
+              "role": "link",
+              "gloss": "the thing you act on"
+            }
+          ]
+        },
+        {
+          "fa": "برای",
+          "fin": "barāye",
+          "parts": []
+        },
+        {
+          "fa": "تو",
+          "fin": "to",
+          "parts": []
+        },
+        {
+          "fa": "خریدم",
+          "fin": "kharīdam",
+          "parts": [
+            {
+              "fin": "kharīd",
+              "role": "stem",
+              "gloss": "bought"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-27",
+      "say": "For is barāye. The link is already inside it. Īno barāye to kharīdam. I bought this for you. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l11-28",
+      "en": "I bought it for my friend",
+      "fa": "برای دوستم خریدمش",
+      "fin": "barāye dūstam kharīdamesh",
+      "words": [
+        {
+          "fa": "برای",
+          "fin": "barāye",
+          "parts": []
+        },
+        {
+          "fa": "دوستم",
+          "fin": "dūstam",
+          "parts": [
+            {
+              "fin": "dūst",
+              "role": "stem",
+              "gloss": "friend"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "my"
+            }
+          ]
+        },
+        {
+          "fa": "خریدمش",
+          "fin": "kharīdamesh",
+          "parts": [
+            {
+              "fin": "kharīd",
+              "role": "stem",
+              "gloss": "bought"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it"
+            }
+          ]
+        }
+      ],
+      "audio": "l11-28",
+      "orders": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "type": "review",
+      "id": "l11-29",
+      "say": "These are things you might really say this week.",
+      "items": [
+        {
+          "type": "prompt",
+          "id": "l11-30",
+          "en": "I want to speak with your friend",
+          "fa": "می‌خوام با دوستت حرف بزنم",
+          "fin": "mīkhām bā dūstet harf bezanam",
+          "words": [
+            {
+              "fa": "می‌خوام",
+              "fin": "mīkhām",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "khā",
+                  "role": "stem",
+                  "gloss": "want"
+                },
+                {
+                  "fin": "m",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "با",
+              "fin": "bā",
+              "parts": []
+            },
+            {
+              "fa": "دوستت",
+              "fin": "dūstet",
+              "parts": [
+                {
+                  "fin": "dūst",
+                  "role": "stem",
+                  "gloss": "friend"
+                },
+                {
+                  "fin": "et",
+                  "role": "ending",
+                  "gloss": "your"
+                }
+              ]
+            },
+            {
+              "fa": "حرف",
+              "fin": "harf",
+              "parts": []
+            },
+            {
+              "fa": "بزنم",
+              "fin": "bezanam",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "zan",
+                  "role": "stem",
+                  "gloss": "hit / do"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l11-30"
+        },
+        {
+          "type": "prompt",
+          "id": "l11-31",
+          "en": "My friend speaks Persian",
+          "fa": "دوستم فارسی حرف می‌زنه",
+          "fin": "dūstam fārsī harf mīzaneh",
+          "words": [
+            {
+              "fa": "دوستم",
+              "fin": "dūstam",
+              "parts": [
+                {
+                  "fin": "dūst",
+                  "role": "stem",
+                  "gloss": "friend"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "my"
+                }
+              ]
+            },
+            {
+              "fa": "فارسی",
+              "fin": "fārsī",
+              "parts": []
+            },
+            {
+              "fa": "حرف",
+              "fin": "harf",
+              "parts": []
+            },
+            {
+              "fa": "می‌زنه",
+              "fin": "mīzaneh",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "zan",
+                  "role": "stem",
+                  "gloss": "hit / do"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "he/she"
+                }
+              ]
+            }
+          ],
+          "audio": "l11-31"
+        },
+        {
+          "type": "prompt",
+          "id": "l11-32",
+          "en": "I was at my friend’s house last night",
+          "fa": "دیشب خونه‌ی دوستم بودم",
+          "fin": "dīshab khūneh-ye dūstam būdam",
+          "words": [
+            {
+              "fa": "دیشب",
+              "fin": "dīshab",
+              "parts": []
+            },
+            {
+              "fa": "خونه‌ی",
+              "fin": "khūneh-ye",
+              "parts": [
+                {
+                  "fin": "khūneh",
+                  "role": "stem",
+                  "gloss": "house"
+                },
+                {
+                  "fin": "-ye",
+                  "role": "link",
+                  "gloss": "joins"
+                }
+              ]
+            },
+            {
+              "fa": "دوستم",
+              "fin": "dūstam",
+              "parts": [
+                {
+                  "fin": "dūst",
+                  "role": "stem",
+                  "gloss": "friend"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "my"
+                }
+              ]
+            },
+            {
+              "fa": "بودم",
+              "fin": "būdam",
+              "parts": [
+                {
+                  "fin": "būd",
+                  "role": "stem",
+                  "gloss": "was"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l11-32"
+        },
+        {
+          "type": "prompt",
+          "id": "l11-33",
+          "en": "I think it’s mine",
+          "fa": "فکر می‌کنم مال منه",
+          "fin": "fekr mīkonam māl-e maneh",
+          "words": [
+            {
+              "fa": "فکر",
+              "fin": "fekr",
+              "parts": []
+            },
+            {
+              "fa": "می‌کنم",
+              "fin": "mīkonam",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "kon",
+                  "role": "stem",
+                  "gloss": "do"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "مال",
+              "fin": "māl-e",
+              "parts": [
+                {
+                  "fin": "māl",
+                  "role": "stem",
+                  "gloss": "belonging"
+                },
+                {
+                  "fin": "-e",
+                  "role": "link",
+                  "gloss": "to"
+                }
+              ]
+            },
+            {
+              "fa": "منه",
+              "fin": "maneh",
+              "parts": [
+                {
+                  "fin": "man",
+                  "role": "stem",
+                  "gloss": "me"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "it is"
+                }
+              ]
+            }
+          ],
+          "audio": "l11-33"
+        },
+        {
+          "type": "prompt",
+          "id": "l11-34",
+          "en": "Our house isn’t big but it’s good",
+          "fa": "خونه‌ی ما بزرگ نیست ولی خوبه",
+          "fin": "khūneh-ye mā bozorg nīst valī khūbeh",
+          "words": [
+            {
+              "fa": "خونه‌ی",
+              "fin": "khūneh-ye",
+              "parts": [
+                {
+                  "fin": "khūneh",
+                  "role": "stem",
+                  "gloss": "house"
+                },
+                {
+                  "fin": "-ye",
+                  "role": "link",
+                  "gloss": "joins"
+                }
+              ]
+            },
+            {
+              "fa": "ما",
+              "fin": "mā",
+              "parts": []
+            },
+            {
+              "fa": "بزرگ",
+              "fin": "bozorg",
+              "parts": []
+            },
+            {
+              "fa": "نیست",
+              "fin": "nīst",
+              "parts": [
+                {
+                  "fin": "nīst",
+                  "role": "stem",
+                  "gloss": "isn’t"
+                }
+              ]
+            },
+            {
+              "fa": "ولی",
+              "fin": "valī",
+              "parts": []
+            },
+            {
+              "fa": "خوبه",
+              "fin": "khūbeh",
+              "parts": [
+                {
+                  "fin": "khūb",
+                  "role": "stem",
+                  "gloss": "good"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "it is"
+                }
+              ]
+            }
+          ],
+          "audio": "l11-34"
+        },
+        {
+          "type": "prompt",
+          "id": "l11-35",
+          "en": "I have to buy something for my friend",
+          "fa": "باید برای دوستم یه چیزی بخرم",
+          "fin": "bāyad barāye dūstam yeh chīzī bekharam",
+          "words": [
+            {
+              "fa": "باید",
+              "fin": "bāyad",
+              "parts": [
+                {
+                  "fin": "bāyad",
+                  "role": "stem",
+                  "gloss": "must / have to"
+                }
+              ]
+            },
+            {
+              "fa": "برای",
+              "fin": "barāye",
+              "parts": []
+            },
+            {
+              "fa": "دوستم",
+              "fin": "dūstam",
+              "parts": [
+                {
+                  "fin": "dūst",
+                  "role": "stem",
+                  "gloss": "friend"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "my"
+                }
+              ]
+            },
+            {
+              "fa": "یه",
+              "fin": "yeh",
+              "parts": []
+            },
+            {
+              "fa": "چیزی",
+              "fin": "chīzī",
+              "parts": []
+            },
+            {
+              "fa": "بخرم",
+              "fin": "bekharam",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "khar",
+                  "role": "stem",
+                  "gloss": "buy"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l11-35",
+          "orders": [
+            [
+              0,
+              3,
+              4,
+              1,
+              2,
+              5
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l11-36",
+          "en": "Can you come to our house tomorrow?",
+          "fa": "می‌تونی فردا بیای خونه‌ی ما؟",
+          "fin": "mītūnī fardā biyāy khūneh-ye mā?",
+          "words": [
+            {
+              "fa": "می‌تونی",
+              "fin": "mītūnī",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "tūn",
+                  "role": "stem",
+                  "gloss": "can"
+                },
+                {
+                  "fin": "ī",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            },
+            {
+              "fa": "فردا",
+              "fin": "fardā",
+              "parts": []
+            },
+            {
+              "fa": "بیای",
+              "fin": "biyāy",
+              "parts": [
+                {
+                  "fin": "bi",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "yā",
+                  "role": "stem",
+                  "gloss": "come"
+                },
+                {
+                  "fin": "y",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            },
+            {
+              "fa": "خونه‌ی",
+              "fin": "khūneh-ye",
+              "parts": [
+                {
+                  "fin": "khūneh",
+                  "role": "stem",
+                  "gloss": "house"
+                },
+                {
+                  "fin": "-ye",
+                  "role": "link",
+                  "gloss": "joins"
+                }
+              ]
+            },
+            {
+              "fa": "ما",
+              "fin": "mā",
+              "parts": []
+            }
+          ],
+          "audio": "l11-36",
+          "orders": [
+            [
+              1,
+              0,
+              2,
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l11-37",
+          "en": "What’s your friend’s name?",
+          "fa": "اسم دوستت چیه؟",
+          "fin": "esm-e dūstet chīyeh?",
+          "words": [
+            {
+              "fa": "اسم",
+              "fin": "esm-e",
+              "parts": [
+                {
+                  "fin": "esm",
+                  "role": "stem",
+                  "gloss": "name"
+                },
+                {
+                  "fin": "-e",
+                  "role": "link",
+                  "gloss": "of"
+                }
+              ]
+            },
+            {
+              "fa": "دوستت",
+              "fin": "dūstet",
+              "parts": [
+                {
+                  "fin": "dūst",
+                  "role": "stem",
+                  "gloss": "friend"
+                },
+                {
+                  "fin": "et",
+                  "role": "ending",
+                  "gloss": "your"
+                }
+              ]
+            },
+            {
+              "fa": "چیه",
+              "fin": "chīyeh",
+              "parts": [
+                {
+                  "fin": "chī",
+                  "role": "stem",
+                  "gloss": "what"
+                },
+                {
+                  "fin": "yeh",
+                  "role": "ending",
+                  "gloss": "is it"
+                }
+              ]
+            }
+          ],
+          "audio": "l11-37"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2372 @@
+{
+  "id": "l12",
+  "title": "If, when and that",
+  "goal": "Join whole thoughts: ‘if I can, I’ll come’, ‘he said he’s busy’.",
+  "steps": [
+    {
+      "type": "teach",
+      "id": "l12-01",
+      "en": "If you come, I’ll come",
+      "fa": "اگه بیای میام",
+      "fin": "ageh biyāy miyām",
+      "words": [
+        {
+          "fa": "اگه",
+          "fin": "ageh",
+          "parts": []
+        },
+        {
+          "fa": "بیای",
+          "fin": "biyāy",
+          "pause": true,
+          "parts": [
+            {
+              "fin": "bi",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "y",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        },
+        {
+          "fa": "میام",
+          "fin": "miyām",
+          "parts": [
+            {
+              "fin": "mi",
+              "role": "prefix",
+              "gloss": "present (replaces be-)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-01",
+      "say": "If is ageh. Something you’re only supposing takes be-, so if you come is ageh biyāy. Then carry on as normal: miyām. Ageh biyāy, miyām. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l12-02",
+      "en": "If you go, I’ll go",
+      "fa": "اگه بری می‌رم",
+      "fin": "ageh berī mīram",
+      "words": [
+        {
+          "fa": "اگه",
+          "fin": "ageh",
+          "parts": []
+        },
+        {
+          "fa": "بری",
+          "fin": "berī",
+          "pause": true,
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "r",
+              "role": "stem",
+              "gloss": "go"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        },
+        {
+          "fa": "می‌رم",
+          "fin": "mīram",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "present (replaces be-)"
+            },
+            {
+              "fin": "r",
+              "role": "stem",
+              "gloss": "go"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-02"
+    },
+    {
+      "type": "teach",
+      "id": "l12-03",
+      "en": "If I can, I’ll come",
+      "fa": "اگه بتونم میام",
+      "fin": "ageh betūnam miyām",
+      "words": [
+        {
+          "fa": "اگه",
+          "fin": "ageh",
+          "parts": []
+        },
+        {
+          "fa": "بتونم",
+          "fin": "betūnam",
+          "pause": true,
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "tūn",
+              "role": "stem",
+              "gloss": "can"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "میام",
+          "fin": "miyām",
+          "parts": [
+            {
+              "fin": "mi",
+              "role": "prefix",
+              "gloss": "present (replaces be-)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-03",
+      "say": "Can does the same: mītūnam becomes betūnam. Ageh betūnam, miyām. If I can, I’ll come. Say it."
+    },
+    {
+      "type": "teach",
+      "id": "l12-04",
+      "en": "If I can’t, I’ll call",
+      "fa": "اگه نتونم زنگ می‌زنم",
+      "fin": "ageh natūnam zang mīzanam",
+      "words": [
+        {
+          "fa": "اگه",
+          "fin": "ageh",
+          "parts": []
+        },
+        {
+          "fa": "نتونم",
+          "fin": "natūnam",
+          "pause": true,
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "tūn",
+              "role": "stem",
+              "gloss": "can"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "زنگ",
+          "fin": "zang",
+          "parts": []
+        },
+        {
+          "fa": "می‌زنم",
+          "fin": "mīzanam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-04",
+      "say": "And if I can’t? Na- takes the place of be-. Ageh natūnam, zang mīzanam. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l12-05",
+      "en": "If I can, I’ll call tonight",
+      "fa": "اگه بتونم امشب زنگ می‌زنم",
+      "fin": "ageh betūnam emshab zang mīzanam",
+      "words": [
+        {
+          "fa": "اگه",
+          "fin": "ageh",
+          "parts": []
+        },
+        {
+          "fa": "بتونم",
+          "fin": "betūnam",
+          "pause": true,
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "tūn",
+              "role": "stem",
+              "gloss": "can"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "امشب",
+          "fin": "emshab",
+          "parts": []
+        },
+        {
+          "fa": "زنگ",
+          "fin": "zang",
+          "parts": []
+        },
+        {
+          "fa": "می‌زنم",
+          "fin": "mīzanam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-05"
+    },
+    {
+      "type": "teach",
+      "id": "l12-06",
+      "en": "If you want, we can go",
+      "fa": "اگه می‌خوای می‌تونیم بریم",
+      "fin": "ageh mīkhāy mītūnīm berīm",
+      "words": [
+        {
+          "fa": "اگه",
+          "fin": "ageh",
+          "parts": []
+        },
+        {
+          "fa": "می‌خوای",
+          "fin": "mīkhāy",
+          "pause": true,
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "y",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        },
+        {
+          "fa": "می‌تونیم",
+          "fin": "mītūnīm",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "tūn",
+              "role": "stem",
+              "gloss": "can"
+            },
+            {
+              "fin": "īm",
+              "role": "ending",
+              "gloss": "we"
+            }
+          ]
+        },
+        {
+          "fa": "بریم",
+          "fin": "berīm",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "r",
+              "role": "stem",
+              "gloss": "go"
+            },
+            {
+              "fin": "īm",
+              "role": "ending",
+              "gloss": "we"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-06",
+      "say": "Want can simply stay as it is. Ageh mīkhāy, mītūnīm berīm. If you want, we can go. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l12-07",
+      "en": "If you want, I can come tomorrow",
+      "fa": "اگه می‌خوای فردا می‌تونم بیام",
+      "fin": "ageh mīkhāy fardā mītūnam biyām",
+      "words": [
+        {
+          "fa": "اگه",
+          "fin": "ageh",
+          "parts": []
+        },
+        {
+          "fa": "می‌خوای",
+          "fin": "mīkhāy",
+          "pause": true,
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "y",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        },
+        {
+          "fa": "فردا",
+          "fin": "fardā",
+          "parts": []
+        },
+        {
+          "fa": "می‌تونم",
+          "fin": "mītūnam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "tūn",
+              "role": "stem",
+              "gloss": "can"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "بیام",
+          "fin": "biyām",
+          "parts": [
+            {
+              "fin": "bi",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-07",
+      "orders": [
+        [
+          0,
+          1,
+          3,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "type": "teach",
+      "id": "l12-08",
+      "en": "If you have time, come to our house",
+      "fa": "اگه وقت داری بیا خونه‌ی ما",
+      "fin": "ageh vaght dārī biyā khūneh-ye mā",
+      "words": [
+        {
+          "fa": "اگه",
+          "fin": "ageh",
+          "parts": []
+        },
+        {
+          "fa": "وقت",
+          "fin": "vaght",
+          "parts": []
+        },
+        {
+          "fa": "داری",
+          "fin": "dārī",
+          "pause": true,
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        },
+        {
+          "fa": "بیا",
+          "fin": "biyā",
+          "parts": [
+            {
+              "fin": "bi",
+              "role": "prefix",
+              "gloss": "order"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            }
+          ]
+        },
+        {
+          "fa": "خونه‌ی",
+          "fin": "khūneh-ye",
+          "parts": [
+            {
+              "fin": "khūneh",
+              "role": "stem",
+              "gloss": "house"
+            },
+            {
+              "fin": "-ye",
+              "role": "link",
+              "gloss": "joins"
+            }
+          ]
+        },
+        {
+          "fa": "ما",
+          "fin": "mā",
+          "parts": []
+        }
+      ],
+      "audio": "l12-08",
+      "say": "So can have. And come! as an order is biyā. Ageh vaght dārī, biyā khūneh-ye mā. Say it."
+    },
+    {
+      "type": "teach",
+      "id": "l12-09",
+      "en": "When I came, you weren’t here",
+      "fa": "وقتی اومدم اینجا نبودی",
+      "fin": "vaghtī ūmadam īnjā nabūdī",
+      "words": [
+        {
+          "fa": "وقتی",
+          "fin": "vaghtī",
+          "parts": []
+        },
+        {
+          "fa": "اومدم",
+          "fin": "ūmadam",
+          "pause": true,
+          "parts": [
+            {
+              "fin": "ūmad",
+              "role": "stem",
+              "gloss": "came (past stem)"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "اینجا",
+          "fin": "īnjā",
+          "parts": []
+        },
+        {
+          "fa": "نبودی",
+          "fin": "nabūdī",
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "būd",
+              "role": "stem",
+              "gloss": "was"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-09",
+      "say": "You asked “when?” with key. To join two thoughts, when is vaghtī: the time that. Vaghtī ūmadam, īnjā nabūdī. Say it.",
+      "note": "Key only asks. Vaghtī only joins."
+    },
+    {
+      "type": "prompt",
+      "id": "l12-10",
+      "en": "When I went, it was cold",
+      "fa": "وقتی رفتم سرد بود",
+      "fin": "vaghtī raftam sard būd",
+      "words": [
+        {
+          "fa": "وقتی",
+          "fin": "vaghtī",
+          "parts": []
+        },
+        {
+          "fa": "رفتم",
+          "fin": "raftam",
+          "pause": true,
+          "parts": [
+            {
+              "fin": "raft",
+              "role": "stem",
+              "gloss": "went (past stem)"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "سرد",
+          "fin": "sard",
+          "parts": []
+        },
+        {
+          "fa": "بود",
+          "fin": "būd",
+          "parts": [
+            {
+              "fin": "būd",
+              "role": "stem",
+              "gloss": "was"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-10"
+    },
+    {
+      "type": "prompt",
+      "id": "l12-11",
+      "en": "When I saw it, I wanted to buy it",
+      "fa": "وقتی دیدمش می‌خواستم بخرمش",
+      "fin": "vaghtī dīdamesh mīkhāstam bekharamesh",
+      "words": [
+        {
+          "fa": "وقتی",
+          "fin": "vaghtī",
+          "parts": []
+        },
+        {
+          "fa": "دیدمش",
+          "fin": "dīdamesh",
+          "pause": true,
+          "parts": [
+            {
+              "fin": "dīd",
+              "role": "stem",
+              "gloss": "saw"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it / him / her"
+            }
+          ]
+        },
+        {
+          "fa": "می‌خواستم",
+          "fin": "mīkhāstam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing"
+            },
+            {
+              "fin": "khāst",
+              "role": "stem",
+              "gloss": "wanted (past stem)"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "بخرمش",
+          "fin": "bekharamesh",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "khar",
+              "role": "stem",
+              "gloss": "buy"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-11"
+    },
+    {
+      "type": "teach",
+      "id": "l12-12",
+      "en": "I don’t know",
+      "fa": "نمی‌دونم",
+      "fin": "nemīdūnam",
+      "words": [
+        {
+          "fa": "نمی‌دونم",
+          "fin": "nemīdūnam",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "dūn",
+              "role": "stem",
+              "gloss": "know"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-12",
+      "say": "Know is dūn. I know, mīdūnam. I don’t know, nemīdūnam. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l12-13",
+      "en": "Do you know?",
+      "fa": "می‌دونی؟",
+      "fin": "mīdūnī?",
+      "words": [
+        {
+          "fa": "می‌دونی",
+          "fin": "mīdūnī",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "dūn",
+              "role": "stem",
+              "gloss": "know"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-13"
+    },
+    {
+      "type": "teach",
+      "id": "l12-14",
+      "en": "I don’t know where it is",
+      "fa": "نمی‌دونم کجاست",
+      "fin": "nemīdūnam kojāst",
+      "words": [
+        {
+          "fa": "نمی‌دونم",
+          "fin": "nemīdūnam",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "dūn",
+              "role": "stem",
+              "gloss": "know"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "کجاست",
+          "fin": "kojāst",
+          "parts": [
+            {
+              "fin": "kojā",
+              "role": "stem",
+              "gloss": "where"
+            },
+            {
+              "fin": "st",
+              "role": "ending",
+              "gloss": "is it"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-14",
+      "say": "English shuffles the words here. Persian doesn’t: just put the question after it. Nemīdūnam kojāst. I don’t know where it is. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l12-15",
+      "en": "I don’t know what it is",
+      "fa": "نمی‌دونم چیه",
+      "fin": "nemīdūnam chīyeh",
+      "words": [
+        {
+          "fa": "نمی‌دونم",
+          "fin": "nemīdūnam",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "dūn",
+              "role": "stem",
+              "gloss": "know"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "چیه",
+          "fin": "chīyeh",
+          "parts": [
+            {
+              "fin": "chī",
+              "role": "stem",
+              "gloss": "what"
+            },
+            {
+              "fin": "yeh",
+              "role": "ending",
+              "gloss": "is it"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-15"
+    },
+    {
+      "type": "prompt",
+      "id": "l12-16",
+      "en": "I don’t know when he’s coming",
+      "fa": "نمی‌دونم کی میاد",
+      "fin": "nemīdūnam key miyād",
+      "words": [
+        {
+          "fa": "نمی‌دونم",
+          "fin": "nemīdūnam",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "dūn",
+              "role": "stem",
+              "gloss": "know"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "کی",
+          "fin": "key",
+          "parts": []
+        },
+        {
+          "fa": "میاد",
+          "fin": "miyād",
+          "parts": [
+            {
+              "fin": "mi",
+              "role": "prefix",
+              "gloss": "present (replaces be-)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "d",
+              "role": "ending",
+              "gloss": "he / she"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-16"
+    },
+    {
+      "type": "prompt",
+      "id": "l12-17",
+      "en": "Do you know where he’s going?",
+      "fa": "می‌دونی کجا می‌ره؟",
+      "fin": "mīdūnī kojā mīreh?",
+      "words": [
+        {
+          "fa": "می‌دونی",
+          "fin": "mīdūnī",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "dūn",
+              "role": "stem",
+              "gloss": "know"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        },
+        {
+          "fa": "کجا",
+          "fin": "kojā",
+          "parts": []
+        },
+        {
+          "fa": "می‌ره",
+          "fin": "mīreh",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "r",
+              "role": "stem",
+              "gloss": "go"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "he / she"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-17"
+    },
+    {
+      "type": "teach",
+      "id": "l12-18",
+      "en": "I know that you’re busy",
+      "fa": "می‌دونم که کار داری",
+      "fin": "mīdūnam keh kār dārī",
+      "words": [
+        {
+          "fa": "می‌دونم",
+          "fin": "mīdūnam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "dūn",
+              "role": "stem",
+              "gloss": "know"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "که",
+          "fin": "keh",
+          "parts": []
+        },
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "داری",
+          "fin": "dārī",
+          "parts": [
+            {
+              "fin": "dār",
+              "role": "stem",
+              "gloss": "have"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-18",
+      "say": "That, joining two thoughts, is keh. Mīdūnam keh kār dārī. I know that you’re busy. Say it.",
+      "note": "You can leave keh out, just as you can leave out “that”."
+    },
+    {
+      "type": "prompt",
+      "id": "l12-19",
+      "en": "I know that it’s hard",
+      "fa": "می‌دونم که سخته",
+      "fin": "mīdūnam keh sakhteh",
+      "words": [
+        {
+          "fa": "می‌دونم",
+          "fin": "mīdūnam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "dūn",
+              "role": "stem",
+              "gloss": "know"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "که",
+          "fin": "keh",
+          "parts": []
+        },
+        {
+          "fa": "سخته",
+          "fin": "sakhteh",
+          "parts": [
+            {
+              "fin": "sakht",
+              "role": "stem",
+              "gloss": "hard"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-19"
+    },
+    {
+      "type": "teach",
+      "id": "l12-20",
+      "en": "He said he’s coming",
+      "fa": "گفت که میاد",
+      "fin": "goft keh miyād",
+      "words": [
+        {
+          "fa": "گفت",
+          "fin": "goft",
+          "parts": [
+            {
+              "fin": "goft",
+              "role": "stem",
+              "gloss": "said"
+            }
+          ]
+        },
+        {
+          "fa": "که",
+          "fin": "keh",
+          "parts": []
+        },
+        {
+          "fa": "میاد",
+          "fin": "miyād",
+          "parts": [
+            {
+              "fin": "mi",
+              "role": "prefix",
+              "gloss": "present (replaces be-)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "d",
+              "role": "ending",
+              "gloss": "he / she"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-20",
+      "say": "He said is goft. Now give his words exactly as he said them, in the present. Goft keh miyād. He said he’s coming. Say it.",
+      "note": "English says “he said he was coming”. Persian keeps the tense he used."
+    },
+    {
+      "type": "prompt",
+      "id": "l12-21",
+      "en": "She said she can’t come",
+      "fa": "گفت که نمی‌تونه بیاد",
+      "fin": "goft keh nemītūneh biyād",
+      "words": [
+        {
+          "fa": "گفت",
+          "fin": "goft",
+          "parts": [
+            {
+              "fin": "goft",
+              "role": "stem",
+              "gloss": "said"
+            }
+          ]
+        },
+        {
+          "fa": "که",
+          "fin": "keh",
+          "parts": []
+        },
+        {
+          "fa": "نمی‌تونه",
+          "fin": "nemītūneh",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "tūn",
+              "role": "stem",
+              "gloss": "can"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "he/she"
+            }
+          ]
+        },
+        {
+          "fa": "بیاد",
+          "fin": "biyād",
+          "parts": [
+            {
+              "fin": "bi",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "d",
+              "role": "ending",
+              "gloss": "he/she"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-21"
+    },
+    {
+      "type": "prompt",
+      "id": "l12-22",
+      "en": "I said I don’t want it",
+      "fa": "گفتم که نمی‌خوامش",
+      "fin": "goftam keh nemīkhāmesh",
+      "words": [
+        {
+          "fa": "گفتم",
+          "fin": "goftam",
+          "parts": [
+            {
+              "fin": "goft",
+              "role": "stem",
+              "gloss": "said"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "که",
+          "fin": "keh",
+          "parts": []
+        },
+        {
+          "fa": "نمی‌خوامش",
+          "fin": "nemīkhāmesh",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            },
+            {
+              "fin": "esh",
+              "role": "ending",
+              "gloss": "it"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-22"
+    },
+    {
+      "type": "teach",
+      "id": "l12-23",
+      "en": "I want to say something",
+      "fa": "می‌خوام یه چیزی بگم",
+      "fin": "mīkhām yeh chīzī begam",
+      "words": [
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "یه",
+          "fin": "yeh",
+          "parts": []
+        },
+        {
+          "fa": "چیزی",
+          "fin": "chīzī",
+          "parts": []
+        },
+        {
+          "fa": "بگم",
+          "fin": "begam",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "g",
+              "role": "stem",
+              "gloss": "say"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-23",
+      "say": "To say: begam. Mīkhām yeh chīzī begam. I want to say something. Say it."
+    },
+    {
+      "type": "teach",
+      "id": "l12-24",
+      "en": "The book I bought was good",
+      "fa": "کتابی که خریدم خوب بود",
+      "fin": "ketābī keh kharīdam khūb būd",
+      "words": [
+        {
+          "fa": "کتابی",
+          "fin": "ketābī",
+          "parts": [
+            {
+              "fin": "ketāb",
+              "role": "stem",
+              "gloss": "book"
+            },
+            {
+              "fin": "ī",
+              "role": "link",
+              "gloss": "the one"
+            }
+          ]
+        },
+        {
+          "fa": "که",
+          "fin": "keh",
+          "parts": []
+        },
+        {
+          "fa": "خریدم",
+          "fin": "kharīdam",
+          "parts": [
+            {
+              "fin": "kharīd",
+              "role": "stem",
+              "gloss": "bought"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "خوب",
+          "fin": "khūb",
+          "parts": []
+        },
+        {
+          "fa": "بود",
+          "fin": "būd",
+          "parts": [
+            {
+              "fin": "būd",
+              "role": "stem",
+              "gloss": "was"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-24",
+      "say": "Last piece. The same keh can hang a whole sentence on a thing. Add -ī to the thing first. Ketābī keh kharīdam, khūb būd. The book that I bought was good. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l12-25",
+      "en": "The book you bought was very good",
+      "fa": "کتابی که خریدی خیلی خوب بود",
+      "fin": "ketābī keh kharīdī kheylī khūb būd",
+      "words": [
+        {
+          "fa": "کتابی",
+          "fin": "ketābī",
+          "parts": [
+            {
+              "fin": "ketāb",
+              "role": "stem",
+              "gloss": "book"
+            },
+            {
+              "fin": "ī",
+              "role": "link",
+              "gloss": "the one"
+            }
+          ]
+        },
+        {
+          "fa": "که",
+          "fin": "keh",
+          "parts": []
+        },
+        {
+          "fa": "خریدی",
+          "fin": "kharīdī",
+          "parts": [
+            {
+              "fin": "kharīd",
+              "role": "stem",
+              "gloss": "bought"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        },
+        {
+          "fa": "خیلی",
+          "fin": "kheylī",
+          "parts": []
+        },
+        {
+          "fa": "خوب",
+          "fin": "khūb",
+          "parts": []
+        },
+        {
+          "fa": "بود",
+          "fin": "būd",
+          "parts": [
+            {
+              "fin": "būd",
+              "role": "stem",
+              "gloss": "was"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-25"
+    },
+    {
+      "type": "teach",
+      "id": "l12-26",
+      "en": "I didn’t know",
+      "fa": "نمی‌دونستم",
+      "fin": "nemīdūnestam",
+      "words": [
+        {
+          "fa": "نمی‌دونستم",
+          "fin": "nemīdūnestam",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "dūnest",
+              "role": "stem",
+              "gloss": "knew"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l12-26",
+      "say": "And the past of know follows can: tūnest, dūnest. Nemīdūnestam. I didn’t know. Say it."
+    },
+    {
+      "type": "review",
+      "id": "l12-27",
+      "say": "You have the whole skeleton now. These are as long as real speech gets.",
+      "items": [
+        {
+          "type": "prompt",
+          "id": "l12-28",
+          "en": "If you want, I can come to your house tomorrow",
+          "fa": "اگه می‌خوای می‌تونم فردا بیام خونه‌ی تو",
+          "fin": "ageh mīkhāy mītūnam fardā biyām khūneh-ye to",
+          "words": [
+            {
+              "fa": "اگه",
+              "fin": "ageh",
+              "parts": []
+            },
+            {
+              "fa": "می‌خوای",
+              "fin": "mīkhāy",
+              "pause": true,
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "khā",
+                  "role": "stem",
+                  "gloss": "want"
+                },
+                {
+                  "fin": "y",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            },
+            {
+              "fa": "می‌تونم",
+              "fin": "mītūnam",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "tūn",
+                  "role": "stem",
+                  "gloss": "can"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "فردا",
+              "fin": "fardā",
+              "parts": []
+            },
+            {
+              "fa": "بیام",
+              "fin": "biyām",
+              "parts": [
+                {
+                  "fin": "bi",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "yā",
+                  "role": "stem",
+                  "gloss": "come"
+                },
+                {
+                  "fin": "m",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "خونه‌ی",
+              "fin": "khūneh-ye",
+              "parts": [
+                {
+                  "fin": "khūneh",
+                  "role": "stem",
+                  "gloss": "house"
+                },
+                {
+                  "fin": "-ye",
+                  "role": "link",
+                  "gloss": "joins"
+                }
+              ]
+            },
+            {
+              "fa": "تو",
+              "fin": "to",
+              "parts": []
+            }
+          ],
+          "audio": "l12-28",
+          "orders": [
+            [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l12-29",
+          "en": "My friend said he can’t come because he’s busy",
+          "fa": "دوستم گفت که نمی‌تونه بیاد چون کار داره",
+          "fin": "dūstam goft keh nemītūneh biyād chon kār dāreh",
+          "words": [
+            {
+              "fa": "دوستم",
+              "fin": "dūstam",
+              "parts": [
+                {
+                  "fin": "dūst",
+                  "role": "stem",
+                  "gloss": "friend"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "my"
+                }
+              ]
+            },
+            {
+              "fa": "گفت",
+              "fin": "goft",
+              "parts": [
+                {
+                  "fin": "goft",
+                  "role": "stem",
+                  "gloss": "said"
+                }
+              ]
+            },
+            {
+              "fa": "که",
+              "fin": "keh",
+              "parts": []
+            },
+            {
+              "fa": "نمی‌تونه",
+              "fin": "nemītūneh",
+              "parts": [
+                {
+                  "fin": "ne",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "tūn",
+                  "role": "stem",
+                  "gloss": "can"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "he/she"
+                }
+              ]
+            },
+            {
+              "fa": "بیاد",
+              "fin": "biyād",
+              "parts": [
+                {
+                  "fin": "bi",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "yā",
+                  "role": "stem",
+                  "gloss": "come"
+                },
+                {
+                  "fin": "d",
+                  "role": "ending",
+                  "gloss": "he/she"
+                }
+              ]
+            },
+            {
+              "fa": "چون",
+              "fin": "chon",
+              "parts": []
+            },
+            {
+              "fa": "کار",
+              "fin": "kār",
+              "parts": []
+            },
+            {
+              "fa": "داره",
+              "fin": "dāreh",
+              "parts": [
+                {
+                  "fin": "dār",
+                  "role": "stem",
+                  "gloss": "have"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "he/she"
+                }
+              ]
+            }
+          ],
+          "audio": "l12-29"
+        },
+        {
+          "type": "prompt",
+          "id": "l12-30",
+          "en": "When I saw you yesterday I wanted to speak with you but I didn’t have time",
+          "fa": "وقتی دیروز دیدمت می‌خواستم با تو حرف بزنم ولی وقت نداشتم",
+          "fin": "vaghtī dīrūz dīdamet mīkhāstam bā to harf bezanam valī vaght nadāshtam",
+          "words": [
+            {
+              "fa": "وقتی",
+              "fin": "vaghtī",
+              "parts": []
+            },
+            {
+              "fa": "دیروز",
+              "fin": "dīrūz",
+              "parts": []
+            },
+            {
+              "fa": "دیدمت",
+              "fin": "dīdamet",
+              "pause": true,
+              "parts": [
+                {
+                  "fin": "dīd",
+                  "role": "stem",
+                  "gloss": "saw"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                },
+                {
+                  "fin": "et",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            },
+            {
+              "fa": "می‌خواستم",
+              "fin": "mīkhāstam",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing"
+                },
+                {
+                  "fin": "khāst",
+                  "role": "stem",
+                  "gloss": "wanted (past stem)"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "با",
+              "fin": "bā",
+              "parts": []
+            },
+            {
+              "fa": "تو",
+              "fin": "to",
+              "parts": []
+            },
+            {
+              "fa": "حرف",
+              "fin": "harf",
+              "parts": []
+            },
+            {
+              "fa": "بزنم",
+              "fin": "bezanam",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "zan",
+                  "role": "stem",
+                  "gloss": "hit / do"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "ولی",
+              "fin": "valī",
+              "parts": []
+            },
+            {
+              "fa": "وقت",
+              "fin": "vaght",
+              "parts": []
+            },
+            {
+              "fa": "نداشتم",
+              "fin": "nadāshtam",
+              "parts": [
+                {
+                  "fin": "na",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "dāsht",
+                  "role": "stem",
+                  "gloss": "had"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l12-30",
+          "orders": [
+            [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l12-31",
+          "en": "I don’t know where I bought it",
+          "fa": "نمی‌دونم کجا خریدمش",
+          "fin": "nemīdūnam kojā kharīdamesh",
+          "words": [
+            {
+              "fa": "نمی‌دونم",
+              "fin": "nemīdūnam",
+              "parts": [
+                {
+                  "fin": "ne",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "dūn",
+                  "role": "stem",
+                  "gloss": "know"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "کجا",
+              "fin": "kojā",
+              "parts": []
+            },
+            {
+              "fa": "خریدمش",
+              "fin": "kharīdamesh",
+              "parts": [
+                {
+                  "fin": "kharīd",
+                  "role": "stem",
+                  "gloss": "bought"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                },
+                {
+                  "fin": "esh",
+                  "role": "ending",
+                  "gloss": "it"
+                }
+              ]
+            }
+          ],
+          "audio": "l12-31"
+        },
+        {
+          "type": "prompt",
+          "id": "l12-32",
+          "en": "If I can’t come, I’ll call tonight",
+          "fa": "اگه نتونم بیام امشب زنگ می‌زنم",
+          "fin": "ageh natūnam biyām emshab zang mīzanam",
+          "words": [
+            {
+              "fa": "اگه",
+              "fin": "ageh",
+              "parts": []
+            },
+            {
+              "fa": "نتونم",
+              "fin": "natūnam",
+              "parts": [
+                {
+                  "fin": "na",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "tūn",
+                  "role": "stem",
+                  "gloss": "can"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "بیام",
+              "fin": "biyām",
+              "pause": true,
+              "parts": [
+                {
+                  "fin": "bi",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "yā",
+                  "role": "stem",
+                  "gloss": "come"
+                },
+                {
+                  "fin": "m",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "امشب",
+              "fin": "emshab",
+              "parts": []
+            },
+            {
+              "fa": "زنگ",
+              "fin": "zang",
+              "parts": []
+            },
+            {
+              "fa": "می‌زنم",
+              "fin": "mīzanam",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "zan",
+                  "role": "stem",
+                  "gloss": "hit / do"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l12-32"
+        },
+        {
+          "type": "prompt",
+          "id": "l12-33",
+          "en": "I know that it’s hard but you can",
+          "fa": "می‌دونم که سخته ولی می‌تونی",
+          "fin": "mīdūnam keh sakhteh valī mītūnī",
+          "words": [
+            {
+              "fa": "می‌دونم",
+              "fin": "mīdūnam",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "dūn",
+                  "role": "stem",
+                  "gloss": "know"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "که",
+              "fin": "keh",
+              "parts": []
+            },
+            {
+              "fa": "سخته",
+              "fin": "sakhteh",
+              "parts": [
+                {
+                  "fin": "sakht",
+                  "role": "stem",
+                  "gloss": "hard"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "it is"
+                }
+              ]
+            },
+            {
+              "fa": "ولی",
+              "fin": "valī",
+              "parts": []
+            },
+            {
+              "fa": "می‌تونی",
+              "fin": "mītūnī",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "tūn",
+                  "role": "stem",
+                  "gloss": "can"
+                },
+                {
+                  "fin": "ī",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            }
+          ],
+          "audio": "l12-33"
+        },
+        {
+          "type": "prompt",
+          "id": "l12-34",
+          "en": "I want to speak Persian because my friend speaks Persian",
+          "fa": "می‌خوام فارسی حرف بزنم چون دوستم فارسی حرف می‌زنه",
+          "fin": "mīkhām fārsī harf bezanam chon dūstam fārsī harf mīzaneh",
+          "words": [
+            {
+              "fa": "می‌خوام",
+              "fin": "mīkhām",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "khā",
+                  "role": "stem",
+                  "gloss": "want"
+                },
+                {
+                  "fin": "m",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "فارسی",
+              "fin": "fārsī",
+              "parts": []
+            },
+            {
+              "fa": "حرف",
+              "fin": "harf",
+              "parts": []
+            },
+            {
+              "fa": "بزنم",
+              "fin": "bezanam",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "zan",
+                  "role": "stem",
+                  "gloss": "hit / do"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "چون",
+              "fin": "chon",
+              "parts": []
+            },
+            {
+              "fa": "دوستم",
+              "fin": "dūstam",
+              "parts": [
+                {
+                  "fin": "dūst",
+                  "role": "stem",
+                  "gloss": "friend"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "my"
+                }
+              ]
+            },
+            {
+              "fa": "فارسی",
+              "fin": "fārsī",
+              "parts": []
+            },
+            {
+              "fa": "حرف",
+              "fin": "harf",
+              "parts": []
+            },
+            {
+              "fa": "می‌زنه",
+              "fin": "mīzaneh",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "zan",
+                  "role": "stem",
+                  "gloss": "hit / do"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "he/she"
+                }
+              ]
+            }
+          ],
+          "audio": "l12-34"
+        },
+        {
+          "type": "prompt",
+          "id": "l12-35",
+          "en": "I didn’t know that you speak Persian!",
+          "fa": "نمی‌دونستم که فارسی حرف می‌زنی",
+          "fin": "nemīdūnestam keh fārsī harf mīzanī",
+          "words": [
+            {
+              "fa": "نمی‌دونستم",
+              "fin": "nemīdūnestam",
+              "parts": [
+                {
+                  "fin": "ne",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "dūnest",
+                  "role": "stem",
+                  "gloss": "knew"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "که",
+              "fin": "keh",
+              "parts": []
+            },
+            {
+              "fa": "فارسی",
+              "fin": "fārsī",
+              "parts": []
+            },
+            {
+              "fa": "حرف",
+              "fin": "harf",
+              "parts": []
+            },
+            {
+              "fa": "می‌زنی",
+              "fin": "mīzanī",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "zan",
+                  "role": "stem",
+                  "gloss": "hit / do"
+                },
+                {
+                  "fin": "ī",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            }
+          ],
+          "audio": "l12-35"
+        }
+      ]
+    }
+  ]
+}

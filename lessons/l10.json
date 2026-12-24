@@ -1,0 +1,1977 @@
+{
+  "id": "l10",
+  "title": "Speak, work, think, call",
+  "goal": "Two helper verbs turn ordinary words into dozens of new actions.",
+  "steps": [
+    {
+      "type": "teach",
+      "id": "l10-01",
+      "en": "I speak",
+      "fa": "حرف می‌زنم",
+      "fin": "harf mīzanam",
+      "words": [
+        {
+          "fa": "حرف",
+          "fin": "harf",
+          "parts": []
+        },
+        {
+          "fa": "می‌زنم",
+          "fin": "mīzanam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-01",
+      "say": "This is the name of the course. Harf is talk, and zan is the helper that makes you do it. Harf mīzanam. I speak. Say it.",
+      "note": "On its own zan means hit. Here it has stopped meaning anything but “do”."
+    },
+    {
+      "type": "teach",
+      "id": "l10-02",
+      "en": "I speak Persian",
+      "fa": "فارسی حرف می‌زنم",
+      "fin": "fārsī harf mīzanam",
+      "words": [
+        {
+          "fa": "فارسی",
+          "fin": "fārsī",
+          "parts": []
+        },
+        {
+          "fa": "حرف",
+          "fin": "harf",
+          "parts": []
+        },
+        {
+          "fa": "می‌زنم",
+          "fin": "mīzanam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-02",
+      "say": "Put the language in front. Fārsī harf mīzanam. I speak Persian. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l10-03",
+      "en": "I speak Persian",
+      "fa": "فارسی حرف می‌زنم",
+      "fin": "fārsī harf mīzanam",
+      "words": [
+        {
+          "fa": "فارسی",
+          "fin": "fārsī",
+          "parts": []
+        },
+        {
+          "fa": "حرف",
+          "fin": "harf",
+          "parts": []
+        },
+        {
+          "fa": "می‌زنم",
+          "fin": "mīzanam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-03"
+    },
+    {
+      "type": "teach",
+      "id": "l10-04",
+      "en": "I don’t speak Persian",
+      "fa": "فارسی حرف نمی‌زنم",
+      "fin": "fārsī harf nemīzanam",
+      "words": [
+        {
+          "fa": "فارسی",
+          "fin": "fārsī",
+          "parts": []
+        },
+        {
+          "fa": "حرف",
+          "fin": "harf",
+          "parts": []
+        },
+        {
+          "fa": "نمی‌زنم",
+          "fin": "nemīzanam",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-04",
+      "say": "Not still goes where it always goes, on the verb. Harf doesn’t change. Fārsī harf nemīzanam. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l10-05",
+      "en": "Do you speak Persian?",
+      "fa": "فارسی حرف می‌زنی؟",
+      "fin": "fārsī harf mīzanī?",
+      "words": [
+        {
+          "fa": "فارسی",
+          "fin": "fārsī",
+          "parts": []
+        },
+        {
+          "fa": "حرف",
+          "fin": "harf",
+          "parts": []
+        },
+        {
+          "fa": "می‌زنی",
+          "fin": "mīzanī",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-05"
+    },
+    {
+      "type": "teach",
+      "id": "l10-06",
+      "en": "Do you speak English?",
+      "fa": "انگلیسی حرف می‌زنی؟",
+      "fin": "engelīsī harf mīzanī?",
+      "words": [
+        {
+          "fa": "انگلیسی",
+          "fin": "engelīsī",
+          "parts": []
+        },
+        {
+          "fa": "حرف",
+          "fin": "harf",
+          "parts": []
+        },
+        {
+          "fa": "می‌زنی",
+          "fin": "mīzanī",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-06",
+      "say": "English is engelīsī. You can guess the rest. Engelīsī harf mīzanī? Say it."
+    },
+    {
+      "type": "teach",
+      "id": "l10-07",
+      "en": "I want to speak Persian",
+      "fa": "می‌خوام فارسی حرف بزنم",
+      "fin": "mīkhām fārsī harf bezanam",
+      "words": [
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "فارسی",
+          "fin": "fārsī",
+          "parts": []
+        },
+        {
+          "fa": "حرف",
+          "fin": "harf",
+          "parts": []
+        },
+        {
+          "fa": "بزنم",
+          "fin": "bezanam",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-07",
+      "say": "After want, mī- becomes be-, as it has since lesson one. Mīkhām fārsī harf bezanam. I want to speak Persian. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l10-08",
+      "en": "I can’t speak English",
+      "fa": "نمی‌تونم انگلیسی حرف بزنم",
+      "fin": "nemītūnam engelīsī harf bezanam",
+      "words": [
+        {
+          "fa": "نمی‌تونم",
+          "fin": "nemītūnam",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "tūn",
+              "role": "stem",
+              "gloss": "can"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "انگلیسی",
+          "fin": "engelīsī",
+          "parts": []
+        },
+        {
+          "fa": "حرف",
+          "fin": "harf",
+          "parts": []
+        },
+        {
+          "fa": "بزنم",
+          "fin": "bezanam",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-08"
+    },
+    {
+      "type": "prompt",
+      "id": "l10-09",
+      "en": "You have to speak Persian",
+      "fa": "باید فارسی حرف بزنی",
+      "fin": "bāyad fārsī harf bezanī",
+      "words": [
+        {
+          "fa": "باید",
+          "fin": "bāyad",
+          "parts": [
+            {
+              "fin": "bāyad",
+              "role": "stem",
+              "gloss": "must / have to"
+            }
+          ]
+        },
+        {
+          "fa": "فارسی",
+          "fin": "fārsī",
+          "parts": []
+        },
+        {
+          "fa": "حرف",
+          "fin": "harf",
+          "parts": []
+        },
+        {
+          "fa": "بزنی",
+          "fin": "bezanī",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-09"
+    },
+    {
+      "type": "teach",
+      "id": "l10-10",
+      "en": "I work",
+      "fa": "کار می‌کنم",
+      "fin": "kār mīkonam",
+      "words": [
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "می‌کنم",
+          "fin": "mīkonam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "kon",
+              "role": "stem",
+              "gloss": "do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-10",
+      "say": "The other helper is kon, do. Kār is work. Kār mīkonam. I work. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l10-11",
+      "en": "I work here",
+      "fa": "اینجا کار می‌کنم",
+      "fin": "īnjā kār mīkonam",
+      "words": [
+        {
+          "fa": "اینجا",
+          "fin": "īnjā",
+          "parts": []
+        },
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "می‌کنم",
+          "fin": "mīkonam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "kon",
+              "role": "stem",
+              "gloss": "do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-11"
+    },
+    {
+      "type": "prompt",
+      "id": "l10-12",
+      "en": "Where do you work?",
+      "fa": "کجا کار می‌کنی؟",
+      "fin": "kojā kār mīkonī?",
+      "words": [
+        {
+          "fa": "کجا",
+          "fin": "kojā",
+          "parts": []
+        },
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "می‌کنی",
+          "fin": "mīkonī",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "kon",
+              "role": "stem",
+              "gloss": "do"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-12"
+    },
+    {
+      "type": "prompt",
+      "id": "l10-13",
+      "en": "I don’t work there",
+      "fa": "اونجا کار نمی‌کنم",
+      "fin": "ūnjā kār nemīkonam",
+      "words": [
+        {
+          "fa": "اونجا",
+          "fin": "ūnjā",
+          "parts": []
+        },
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "نمی‌کنم",
+          "fin": "nemīkonam",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "kon",
+              "role": "stem",
+              "gloss": "do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-13"
+    },
+    {
+      "type": "teach",
+      "id": "l10-14",
+      "en": "I have to work",
+      "fa": "باید کار کنم",
+      "fin": "bāyad kār konam",
+      "words": [
+        {
+          "fa": "باید",
+          "fin": "bāyad",
+          "parts": [
+            {
+              "fin": "bāyad",
+              "role": "stem",
+              "gloss": "must / have to"
+            }
+          ]
+        },
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "کنم",
+          "fin": "konam",
+          "parts": [
+            {
+              "fin": "kon",
+              "role": "stem",
+              "gloss": "do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-14",
+      "say": "With kon, the be- usually drops away. Bāyad kār konam. I have to work. Say it.",
+      "note": "You’ll sometimes hear bokonam. Both are right."
+    },
+    {
+      "type": "prompt",
+      "id": "l10-15",
+      "en": "I don’t want to work today",
+      "fa": "امروز نمی‌خوام کار کنم",
+      "fin": "emrūz nemīkhām kār konam",
+      "words": [
+        {
+          "fa": "امروز",
+          "fin": "emrūz",
+          "parts": []
+        },
+        {
+          "fa": "نمی‌خوام",
+          "fin": "nemīkhām",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "کنم",
+          "fin": "konam",
+          "parts": [
+            {
+              "fin": "kon",
+              "role": "stem",
+              "gloss": "do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-15",
+      "orders": [
+        [
+          1,
+          0,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "type": "teach",
+      "id": "l10-16",
+      "en": "I worked",
+      "fa": "کار کردم",
+      "fin": "kār kardam",
+      "words": [
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "کردم",
+          "fin": "kardam",
+          "parts": [
+            {
+              "fin": "kard",
+              "role": "stem",
+              "gloss": "did"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-16",
+      "say": "In the past, kon becomes kard. Kār kardam. I worked. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l10-17",
+      "en": "I didn’t work yesterday",
+      "fa": "دیروز کار نکردم",
+      "fin": "dīrūz kār nakardam",
+      "words": [
+        {
+          "fa": "دیروز",
+          "fin": "dīrūz",
+          "parts": []
+        },
+        {
+          "fa": "کار",
+          "fin": "kār",
+          "parts": []
+        },
+        {
+          "fa": "نکردم",
+          "fin": "nakardam",
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "kard",
+              "role": "stem",
+              "gloss": "did"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-17"
+    },
+    {
+      "type": "teach",
+      "id": "l10-18",
+      "en": "We spoke last night",
+      "fa": "دیشب حرف زدیم",
+      "fin": "dīshab harf zadīm",
+      "words": [
+        {
+          "fa": "دیشب",
+          "fin": "dīshab",
+          "parts": []
+        },
+        {
+          "fa": "حرف",
+          "fin": "harf",
+          "parts": []
+        },
+        {
+          "fa": "زدیم",
+          "fin": "zadīm",
+          "parts": [
+            {
+              "fin": "zad",
+              "role": "stem",
+              "gloss": "did"
+            },
+            {
+              "fin": "īm",
+              "role": "ending",
+              "gloss": "we"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-18",
+      "say": "And zan becomes zad. Dīshab harf zadīm. We spoke last night. Say it."
+    },
+    {
+      "type": "teach",
+      "id": "l10-19",
+      "en": "I want to speak with you",
+      "fa": "می‌خوام با تو حرف بزنم",
+      "fin": "mīkhām bā to harf bezanam",
+      "words": [
+        {
+          "fa": "می‌خوام",
+          "fin": "mīkhām",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "با",
+          "fin": "bā",
+          "parts": []
+        },
+        {
+          "fa": "تو",
+          "fin": "to",
+          "parts": []
+        },
+        {
+          "fa": "حرف",
+          "fin": "harf",
+          "parts": []
+        },
+        {
+          "fa": "بزنم",
+          "fin": "bezanam",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-19",
+      "say": "With is bā. Bā to, with you. Mīkhām bā to harf bezanam. Say it.",
+      "note": "Use bā shomā with someone older, or someone you don’t know."
+    },
+    {
+      "type": "prompt",
+      "id": "l10-20",
+      "en": "Can I speak with you?",
+      "fa": "میشه با تو حرف بزنم؟",
+      "fin": "mīsheh bā to harf bezanam?",
+      "words": [
+        {
+          "fa": "میشه",
+          "fin": "mīsheh",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "sh",
+              "role": "stem",
+              "gloss": "become"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it"
+            }
+          ]
+        },
+        {
+          "fa": "با",
+          "fin": "bā",
+          "parts": []
+        },
+        {
+          "fa": "تو",
+          "fin": "to",
+          "parts": []
+        },
+        {
+          "fa": "حرف",
+          "fin": "harf",
+          "parts": []
+        },
+        {
+          "fa": "بزنم",
+          "fin": "bezanam",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-20"
+    },
+    {
+      "type": "teach",
+      "id": "l10-21",
+      "en": "I think he’s coming",
+      "fa": "فکر می‌کنم میاد",
+      "fin": "fekr mīkonam miyād",
+      "words": [
+        {
+          "fa": "فکر",
+          "fin": "fekr",
+          "parts": []
+        },
+        {
+          "fa": "می‌کنم",
+          "fin": "mīkonam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "kon",
+              "role": "stem",
+              "gloss": "do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "میاد",
+          "fin": "miyād",
+          "parts": [
+            {
+              "fin": "mi",
+              "role": "prefix",
+              "gloss": "present (replaces be-)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "d",
+              "role": "ending",
+              "gloss": "he / she"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-21",
+      "say": "Fekr is thought. Fekr mīkonam, I think. Now put any sentence after it. Fekr mīkonam miyād. I think he’s coming. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l10-22",
+      "en": "I think it’s good",
+      "fa": "فکر می‌کنم خوبه",
+      "fin": "fekr mīkonam khūbeh",
+      "words": [
+        {
+          "fa": "فکر",
+          "fin": "fekr",
+          "parts": []
+        },
+        {
+          "fa": "می‌کنم",
+          "fin": "mīkonam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "kon",
+              "role": "stem",
+              "gloss": "do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "خوبه",
+          "fin": "khūbeh",
+          "parts": [
+            {
+              "fin": "khūb",
+              "role": "stem",
+              "gloss": "good"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-22"
+    },
+    {
+      "type": "prompt",
+      "id": "l10-23",
+      "en": "What do you think?",
+      "fa": "چی فکر می‌کنی؟",
+      "fin": "chī fekr mīkonī?",
+      "words": [
+        {
+          "fa": "چی",
+          "fin": "chī",
+          "parts": []
+        },
+        {
+          "fa": "فکر",
+          "fin": "fekr",
+          "parts": []
+        },
+        {
+          "fa": "می‌کنی",
+          "fin": "mīkonī",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "kon",
+              "role": "stem",
+              "gloss": "do"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-23"
+    },
+    {
+      "type": "teach",
+      "id": "l10-24",
+      "en": "I don’t think he’s coming",
+      "fa": "فکر نمی‌کنم بیاد",
+      "fin": "fekr nemīkonam biyād",
+      "words": [
+        {
+          "fa": "فکر",
+          "fin": "fekr",
+          "parts": []
+        },
+        {
+          "fa": "نمی‌کنم",
+          "fin": "nemīkonam",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "kon",
+              "role": "stem",
+              "gloss": "do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "بیاد",
+          "fin": "biyād",
+          "parts": [
+            {
+              "fin": "bi",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "d",
+              "role": "ending",
+              "gloss": "he/she"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-24",
+      "say": "When you don’t think so, it isn’t a fact any more, and be- comes back. Fekr nemīkonam biyād. Say it."
+    },
+    {
+      "type": "teach",
+      "id": "l10-25",
+      "en": "Wait!",
+      "fa": "صبر کن",
+      "fin": "sabr kon",
+      "words": [
+        {
+          "fa": "صبر",
+          "fin": "sabr",
+          "parts": []
+        },
+        {
+          "fa": "کن",
+          "fin": "kon",
+          "parts": [
+            {
+              "fin": "kon",
+              "role": "stem",
+              "gloss": "do"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-25",
+      "say": "Take the ending off kon and you have an order. Sabr is patience. Sabr kon! Wait! Say it."
+    },
+    {
+      "type": "teach",
+      "id": "l10-26",
+      "en": "Help!",
+      "fa": "کمک کن",
+      "fin": "komak kon",
+      "words": [
+        {
+          "fa": "کمک",
+          "fin": "komak",
+          "parts": []
+        },
+        {
+          "fa": "کن",
+          "fin": "kon",
+          "parts": [
+            {
+              "fin": "kon",
+              "role": "stem",
+              "gloss": "do"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-26",
+      "say": "Komak is help. Komak kon! Say it."
+    },
+    {
+      "type": "teach",
+      "id": "l10-27",
+      "en": "I’ll call tomorrow",
+      "fa": "فردا زنگ می‌زنم",
+      "fin": "fardā zang mīzanam",
+      "words": [
+        {
+          "fa": "فردا",
+          "fin": "fardā",
+          "parts": []
+        },
+        {
+          "fa": "زنگ",
+          "fin": "zang",
+          "parts": []
+        },
+        {
+          "fa": "می‌زنم",
+          "fin": "mīzanam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-27",
+      "say": "Zang is a bell. Zang mīzanam: I ring, I call. Fardā zang mīzanam. I’ll call tomorrow. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l10-28",
+      "en": "Can you call tonight?",
+      "fa": "می‌تونی امشب زنگ بزنی؟",
+      "fin": "mītūnī emshab zang bezanī?",
+      "words": [
+        {
+          "fa": "می‌تونی",
+          "fin": "mītūnī",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "tūn",
+              "role": "stem",
+              "gloss": "can"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        },
+        {
+          "fa": "امشب",
+          "fin": "emshab",
+          "parts": []
+        },
+        {
+          "fa": "زنگ",
+          "fin": "zang",
+          "parts": []
+        },
+        {
+          "fa": "بزنی",
+          "fin": "bezanī",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "zan",
+              "role": "stem",
+              "gloss": "hit / do"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you"
+            }
+          ]
+        }
+      ],
+      "audio": "l10-28",
+      "orders": [
+        [
+          1,
+          0,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "type": "review",
+      "id": "l10-29",
+      "say": "Everything so far, in one breath each.",
+      "items": [
+        {
+          "type": "prompt",
+          "id": "l10-30",
+          "en": "I speak Persian but it’s hard",
+          "fa": "فارسی حرف می‌زنم ولی سخته",
+          "fin": "fārsī harf mīzanam valī sakhteh",
+          "words": [
+            {
+              "fa": "فارسی",
+              "fin": "fārsī",
+              "parts": []
+            },
+            {
+              "fa": "حرف",
+              "fin": "harf",
+              "parts": []
+            },
+            {
+              "fa": "می‌زنم",
+              "fin": "mīzanam",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "zan",
+                  "role": "stem",
+                  "gloss": "hit / do"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "ولی",
+              "fin": "valī",
+              "parts": []
+            },
+            {
+              "fa": "سخته",
+              "fin": "sakhteh",
+              "parts": [
+                {
+                  "fin": "sakht",
+                  "role": "stem",
+                  "gloss": "hard"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "it is"
+                }
+              ]
+            }
+          ],
+          "audio": "l10-30"
+        },
+        {
+          "type": "prompt",
+          "id": "l10-31",
+          "en": "I want to speak Persian with you",
+          "fa": "می‌خوام با تو فارسی حرف بزنم",
+          "fin": "mīkhām bā to fārsī harf bezanam",
+          "words": [
+            {
+              "fa": "می‌خوام",
+              "fin": "mīkhām",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "khā",
+                  "role": "stem",
+                  "gloss": "want"
+                },
+                {
+                  "fin": "m",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "با",
+              "fin": "bā",
+              "parts": []
+            },
+            {
+              "fa": "تو",
+              "fin": "to",
+              "parts": []
+            },
+            {
+              "fa": "فارسی",
+              "fin": "fārsī",
+              "parts": []
+            },
+            {
+              "fa": "حرف",
+              "fin": "harf",
+              "parts": []
+            },
+            {
+              "fa": "بزنم",
+              "fin": "bezanam",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "zan",
+                  "role": "stem",
+                  "gloss": "hit / do"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l10-31",
+          "orders": [
+            [
+              0,
+              3,
+              1,
+              2,
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l10-32",
+          "en": "I can’t speak now because I’m working",
+          "fa": "الان نمی‌تونم حرف بزنم چون دارم کار می‌کنم",
+          "fin": "alān nemītūnam harf bezanam chon dāram kār mīkonam",
+          "words": [
+            {
+              "fa": "الان",
+              "fin": "alān",
+              "parts": []
+            },
+            {
+              "fa": "نمی‌تونم",
+              "fin": "nemītūnam",
+              "parts": [
+                {
+                  "fin": "ne",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "tūn",
+                  "role": "stem",
+                  "gloss": "can"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "حرف",
+              "fin": "harf",
+              "parts": []
+            },
+            {
+              "fa": "بزنم",
+              "fin": "bezanam",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "zan",
+                  "role": "stem",
+                  "gloss": "hit / do"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "چون",
+              "fin": "chon",
+              "parts": []
+            },
+            {
+              "fa": "دارم",
+              "fin": "dāram",
+              "parts": [
+                {
+                  "fin": "dār",
+                  "role": "stem",
+                  "gloss": "have"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "کار",
+              "fin": "kār",
+              "parts": []
+            },
+            {
+              "fa": "می‌کنم",
+              "fin": "mīkonam",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "kon",
+                  "role": "stem",
+                  "gloss": "do"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l10-32",
+          "orders": [
+            [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l10-33",
+          "en": "I think we have to go",
+          "fa": "فکر می‌کنم باید بریم",
+          "fin": "fekr mīkonam bāyad berīm",
+          "words": [
+            {
+              "fa": "فکر",
+              "fin": "fekr",
+              "parts": []
+            },
+            {
+              "fa": "می‌کنم",
+              "fin": "mīkonam",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "kon",
+                  "role": "stem",
+                  "gloss": "do"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "باید",
+              "fin": "bāyad",
+              "parts": [
+                {
+                  "fin": "bāyad",
+                  "role": "stem",
+                  "gloss": "must / have to"
+                }
+              ]
+            },
+            {
+              "fa": "بریم",
+              "fin": "berīm",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "r",
+                  "role": "stem",
+                  "gloss": "go"
+                },
+                {
+                  "fin": "īm",
+                  "role": "ending",
+                  "gloss": "we"
+                }
+              ]
+            }
+          ],
+          "audio": "l10-33"
+        },
+        {
+          "type": "prompt",
+          "id": "l10-34",
+          "en": "Why aren’t you working today?",
+          "fa": "چرا امروز کار نمی‌کنی؟",
+          "fin": "cherā emrūz kār nemīkonī?",
+          "words": [
+            {
+              "fa": "چرا",
+              "fin": "cherā",
+              "parts": []
+            },
+            {
+              "fa": "امروز",
+              "fin": "emrūz",
+              "parts": []
+            },
+            {
+              "fa": "کار",
+              "fin": "kār",
+              "parts": []
+            },
+            {
+              "fa": "نمی‌کنی",
+              "fin": "nemīkonī",
+              "parts": [
+                {
+                  "fin": "ne",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "kon",
+                  "role": "stem",
+                  "gloss": "do"
+                },
+                {
+                  "fin": "ī",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            }
+          ],
+          "audio": "l10-34",
+          "orders": [
+            [
+              1,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l10-35",
+          "en": "I called yesterday but you weren’t there",
+          "fa": "دیروز زنگ زدم ولی نبودی",
+          "fin": "dīrūz zang zadam valī nabūdī",
+          "words": [
+            {
+              "fa": "دیروز",
+              "fin": "dīrūz",
+              "parts": []
+            },
+            {
+              "fa": "زنگ",
+              "fin": "zang",
+              "parts": []
+            },
+            {
+              "fa": "زدم",
+              "fin": "zadam",
+              "parts": [
+                {
+                  "fin": "zad",
+                  "role": "stem",
+                  "gloss": "did"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "ولی",
+              "fin": "valī",
+              "parts": []
+            },
+            {
+              "fa": "نبودی",
+              "fin": "nabūdī",
+              "parts": [
+                {
+                  "fin": "na",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "būd",
+                  "role": "stem",
+                  "gloss": "was"
+                },
+                {
+                  "fin": "ī",
+                  "role": "ending",
+                  "gloss": "you"
+                }
+              ]
+            }
+          ],
+          "audio": "l10-35"
+        },
+        {
+          "type": "prompt",
+          "id": "l10-36",
+          "en": "I think I can come tomorrow",
+          "fa": "فکر می‌کنم فردا می‌تونم بیام",
+          "fin": "fekr mīkonam fardā mītūnam biyām",
+          "words": [
+            {
+              "fa": "فکر",
+              "fin": "fekr",
+              "parts": []
+            },
+            {
+              "fa": "می‌کنم",
+              "fin": "mīkonam",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "kon",
+                  "role": "stem",
+                  "gloss": "do"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "فردا",
+              "fin": "fardā",
+              "parts": []
+            },
+            {
+              "fa": "می‌تونم",
+              "fin": "mītūnam",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "tūn",
+                  "role": "stem",
+                  "gloss": "can"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "بیام",
+              "fin": "biyām",
+              "parts": [
+                {
+                  "fin": "bi",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "yā",
+                  "role": "stem",
+                  "gloss": "come"
+                },
+                {
+                  "fin": "m",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l10-36",
+          "orders": [
+            [
+              0,
+              1,
+              3,
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l10-37",
+          "en": "Wait, I want to see it",
+          "fa": "صبر کن می‌خوام ببینمش",
+          "fin": "sabr kon mīkhām bebīnamesh",
+          "words": [
+            {
+              "fa": "صبر",
+              "fin": "sabr",
+              "parts": []
+            },
+            {
+              "fa": "کن",
+              "fin": "kon",
+              "pause": true,
+              "parts": [
+                {
+                  "fin": "kon",
+                  "role": "stem",
+                  "gloss": "do"
+                }
+              ]
+            },
+            {
+              "fa": "می‌خوام",
+              "fin": "mīkhām",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "khā",
+                  "role": "stem",
+                  "gloss": "want"
+                },
+                {
+                  "fin": "m",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "ببینمش",
+              "fin": "bebīnamesh",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "bīn",
+                  "role": "stem",
+                  "gloss": "see"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                },
+                {
+                  "fin": "esh",
+                  "role": "ending",
+                  "gloss": "it / him / her"
+                }
+              ]
+            }
+          ],
+          "audio": "l10-37"
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "id": "l01",
  "title": "I want to…",
- "goal": "Say what you want, don't want and can't do, with go / come / eat, here and there. No pronoun or 'to' needed.",
+ "goal": "Say what you want and what you can do: go, come and eat, here and there.",
  "steps": [
   {
    "type": "teach",
@@ -10,14 +10,14 @@
    "say": "Persian doesn't need a separate word for 'I'. It's built into the end of the verb: the -m on the end means 'I'. Listen, then say it out loud.",
    "en": "I want",
    "fa": "می‌خوام",
-   "fin": "mikhām",
+   "fin": "mīkhām",
    "words": [
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -34,21 +34,21 @@
      ]
     }
    ],
-   "note": "mi- + khā + -m: 'ongoing' + 'want' + 'I'."
+   "note": "mī- + khā + -m: 'ongoing' + 'want' + 'I'."
   },
   {
    "type": "prompt",
    "id": "l01-02",
    "en": "Say: I want",
    "fa": "می‌خوام",
-   "fin": "mikhām",
+   "fin": "mīkhām",
    "words": [
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -107,14 +107,14 @@
    "say": "Put them side by side. There's no word for 'to'. Just 'I want, I go'. Say it before you tap.",
    "en": "I want to go",
    "fa": "می‌خوام برم",
-   "fin": "mikhām beram",
+   "fin": "mīkhām beram",
    "words": [
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -159,14 +159,14 @@
    "id": "l01-05",
    "en": "How do you say: I want to go?",
    "fa": "می‌خوام برم",
-   "fin": "mikhām beram",
+   "fin": "mīkhām beram",
    "words": [
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -213,11 +213,11 @@
    "say": "To make a verb negative, put ne- in front. That's all.",
    "en": "I don't want",
    "fa": "نمی‌خوام",
-   "fin": "nemikhām",
+   "fin": "nemīkhām",
    "words": [
     {
      "fa": "نمی‌خوام",
-     "fin": "nemikhām",
+     "fin": "nemīkhām",
      "parts": [
       {
        "fin": "ne",
@@ -225,7 +225,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -242,18 +242,18 @@
      ]
     }
    ],
-   "note": "ne- + mi- + khā + -m"
+   "note": "ne- + mī- + khā + -m"
   },
   {
    "type": "prompt",
    "id": "l01-07",
    "en": "How do you say: I don't want?",
    "fa": "نمی‌خوام",
-   "fin": "nemikhām",
+   "fin": "nemīkhām",
    "words": [
     {
      "fa": "نمی‌خوام",
-     "fin": "nemikhām",
+     "fin": "nemīkhām",
      "parts": [
       {
        "fin": "ne",
@@ -261,7 +261,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -285,11 +285,11 @@
    "id": "l01-08",
    "en": "How do you say: I don't want to go?",
    "fa": "نمی‌خوام برم",
-   "fin": "nemikhām beram",
+   "fin": "nemīkhām beram",
    "words": [
     {
      "fa": "نمی‌خوام",
-     "fin": "nemikhām",
+     "fin": "nemīkhām",
      "parts": [
       {
        "fin": "ne",
@@ -297,7 +297,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -376,14 +376,14 @@
    "id": "l01-10",
    "en": "How do you say: I want to come?",
    "fa": "می‌خوام بیام",
-   "fin": "mikhām biyām",
+   "fin": "mīkhām biyām",
    "words": [
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -428,11 +428,11 @@
    "id": "l01-11",
    "en": "How do you say: I don't want to come?",
    "fa": "نمی‌خوام بیام",
-   "fin": "nemikhām biyām",
+   "fin": "nemīkhām biyām",
    "words": [
     {
      "fa": "نمی‌خوام",
-     "fin": "nemikhām",
+     "fin": "nemīkhām",
      "parts": [
       {
        "fin": "ne",
@@ -440,7 +440,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -518,14 +518,14 @@
    "id": "l01-13",
    "en": "How do you say: I want to eat?",
    "fa": "می‌خوام بخورم",
-   "fin": "mikhām bokhoram",
+   "fin": "mīkhām bokhoram",
    "words": [
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -570,11 +570,11 @@
    "id": "l01-14",
    "en": "How do you say: I don't want to eat?",
    "fa": "نمی‌خوام بخورم",
-   "fin": "nemikhām bokhoram",
+   "fin": "nemīkhām bokhoram",
    "words": [
     {
      "fa": "نمی‌خوام",
-     "fin": "nemikhām",
+     "fin": "nemīkhām",
      "parts": [
       {
        "fin": "ne",
@@ -582,7 +582,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -626,14 +626,14 @@
    "type": "teach",
    "id": "l01-15",
    "audio": "l01-15",
-   "say": "Two small words. Persian puts them before the verb.",
+   "say": "Two small words. You'll hear them before the verb and after it. With go and come, after is very common.",
    "en": "here",
    "fa": "اینجا",
-   "fin": "injā",
+   "fin": "īnjā",
    "words": [
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     }
    ]
@@ -645,11 +645,11 @@
    "say": null,
    "en": "there",
    "fa": "اونجا",
-   "fin": "unjā",
+   "fin": "ūnjā",
    "words": [
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     }
    ]
@@ -659,14 +659,14 @@
    "id": "l01-17",
    "en": "How do you say: I want to come here?",
    "fa": "می‌خوام بیام اینجا",
-   "fin": "mikhām biyām injā",
+   "fin": "mīkhām biyām īnjā",
    "words": [
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -705,22 +705,23 @@
     },
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     }
    ],
-   "audio": "l01-17"
+   "audio": "l01-17",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "prompt",
    "id": "l01-18",
    "en": "How do you say: I don't want to go there?",
    "fa": "نمی‌خوام برم اونجا",
-   "fin": "nemikhām beram unjā",
+   "fin": "nemīkhām beram ūnjā",
    "words": [
     {
      "fa": "نمی‌خوام",
-     "fin": "nemikhām",
+     "fin": "nemīkhām",
      "parts": [
       {
        "fin": "ne",
@@ -728,7 +729,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -767,11 +768,12 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     }
    ],
-   "audio": "l01-18"
+   "audio": "l01-18",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
@@ -780,14 +782,14 @@
    "say": "Here's the payoff. Swap 'want' for 'can' and everything else stays exactly the same.",
    "en": "I can",
    "fa": "می‌تونم",
-   "fin": "mitūnam",
+   "fin": "mītūnam",
    "words": [
     {
      "fa": "می‌تونم",
-     "fin": "mitūnam",
+     "fin": "mītūnam",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -804,21 +806,21 @@
      ]
     }
    ],
-   "note": "mi- + tūn + -am. Same pattern as mikhām."
+   "note": "mī- + tūn + -am. Same pattern as mīkhām."
   },
   {
    "type": "prompt",
    "id": "l01-20",
    "en": "How do you say: I can go?",
    "fa": "می‌تونم برم",
-   "fin": "mitūnam beram",
+   "fin": "mītūnam beram",
    "words": [
     {
      "fa": "می‌تونم",
-     "fin": "mitūnam",
+     "fin": "mītūnam",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -863,11 +865,11 @@
    "id": "l01-21",
    "en": "How do you say: I can't come?",
    "fa": "نمی‌تونم بیام",
-   "fin": "nemitūnam biyām",
+   "fin": "nemītūnam biyām",
    "words": [
     {
      "fa": "نمی‌تونم",
-     "fin": "nemitūnam",
+     "fin": "nemītūnam",
      "parts": [
       {
        "fin": "ne",
@@ -875,7 +877,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -920,11 +922,11 @@
    "id": "l01-22",
    "en": "How do you say: I can't eat here?",
    "fa": "نمی‌تونم اینجا بخورم",
-   "fin": "nemitūnam injā bokhoram",
+   "fin": "nemītūnam īnjā bokhoram",
    "words": [
     {
      "fa": "نمی‌تونم",
-     "fin": "nemitūnam",
+     "fin": "nemītūnam",
      "parts": [
       {
        "fin": "ne",
@@ -932,7 +934,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -950,7 +952,7 @@
     },
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     },
     {
@@ -976,7 +978,7 @@
     }
    ],
    "audio": "l01-22",
-   "hint": "Place words go before the verb that follows."
+   "hint": "The place word goes between 'can't' and 'eat'."
   },
   {
    "type": "review",
@@ -988,11 +990,11 @@
      "id": "l01-23",
      "en": "I don't want to go there",
      "fa": "نمی‌خوام اونجا برم",
-     "fin": "nemikhām unjā beram",
+     "fin": "nemīkhām ūnjā beram",
      "words": [
       {
        "fa": "نمی‌خوام",
-       "fin": "nemikhām",
+       "fin": "nemīkhām",
        "parts": [
         {
          "fin": "ne",
@@ -1000,7 +1002,7 @@
          "gloss": "not"
         },
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing / present"
         },
@@ -1018,7 +1020,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "ūnjā",
        "parts": []
       },
       {
@@ -1043,21 +1045,22 @@
        ]
       }
      ],
-     "audio": "l01-23"
+     "audio": "l01-23",
+     "orders": [[0, 2, 1]]
     },
     {
      "type": "prompt",
      "id": "l01-24",
      "en": "I can eat here",
      "fa": "می‌تونم اینجا بخورم",
-     "fin": "mitūnam injā bokhoram",
+     "fin": "mītūnam īnjā bokhoram",
      "words": [
       {
        "fa": "می‌تونم",
-       "fin": "mitūnam",
+       "fin": "mītūnam",
        "parts": [
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing / present"
         },
@@ -1075,7 +1078,7 @@
       },
       {
        "fa": "اینجا",
-       "fin": "injā",
+       "fin": "īnjā",
        "parts": []
       },
       {
@@ -1107,14 +1110,14 @@
      "id": "l01-25",
      "en": "I want to come there",
      "fa": "می‌خوام اونجا بیام",
-     "fin": "mikhām unjā biyām",
+     "fin": "mīkhām ūnjā biyām",
      "words": [
       {
        "fa": "می‌خوام",
-       "fin": "mikhām",
+       "fin": "mīkhām",
        "parts": [
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing / present"
         },
@@ -1132,7 +1135,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "ūnjā",
        "parts": []
       },
       {
@@ -1157,18 +1160,19 @@
        ]
       }
      ],
-     "audio": "l01-25"
+     "audio": "l01-25",
+     "orders": [[0, 2, 1]]
     },
     {
      "type": "prompt",
      "id": "l01-26",
      "en": "I can't go",
      "fa": "نمی‌تونم برم",
-     "fin": "nemitūnam beram",
+     "fin": "nemītūnam beram",
      "words": [
       {
        "fa": "نمی‌تونم",
-       "fin": "nemitūnam",
+       "fin": "nemītūnam",
        "parts": [
         {
          "fin": "ne",
@@ -1176,7 +1180,7 @@
          "gloss": "not"
         },
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing / present"
         },

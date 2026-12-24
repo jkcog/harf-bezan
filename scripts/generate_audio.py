@@ -40,8 +40,8 @@ async def sample():
     phrases = [
         ("mikhām beram", "می" + Z + "خوام برم"),
         ("nemikhām biyām", "نمی" + Z + "خوام بیام"),
-        ("nemitūnam injā bokhoram", "نمی" + Z + "تونم اینجا بخورم"),
-        ("mitūnam beram", "می" + Z + "تونم برم"),
+        ("nemītūnam īnjā bokhoram", "نمی" + Z + "تونم اینجا بخورم"),
+        ("mītūnam beram", "می" + Z + "تونم برم"),
     ]
     out = os.path.join(ROOT, "samples")
     os.makedirs(out, exist_ok=True)

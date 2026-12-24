@@ -1,0 +1,1663 @@
+{
+  "id": "l07",
+  "title": "It is, it isn’t, it was",
+  "goal": "Say what things are like: ‘it’s very cold here’, ‘it wasn’t good’.",
+  "steps": [
+    {
+      "type": "teach",
+      "id": "l07-01",
+      "en": "good",
+      "fa": "خوب",
+      "fin": "khūb",
+      "words": [
+        {
+          "fa": "خوب",
+          "fin": "khūb",
+          "parts": []
+        }
+      ],
+      "audio": "l07-01",
+      "say": "A fresh start, with one small word. Good is khūb. Say it: khūb."
+    },
+    {
+      "type": "teach",
+      "id": "l07-02",
+      "en": "it’s good",
+      "fa": "خوبه",
+      "fin": "khūbeh",
+      "words": [
+        {
+          "fa": "خوبه",
+          "fin": "khūbeh",
+          "parts": [
+            {
+              "fin": "khūb",
+              "role": "stem",
+              "gloss": "good"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-02",
+      "say": "Persian has no separate word for “it is”. You put -eh on the end and it’s done. Khūb, good. Khūbeh, it’s good. Say it.",
+      "note": "You know -eh already: it was he or she in bereh. Here it means “is”."
+    },
+    {
+      "type": "prompt",
+      "id": "l07-03",
+      "en": "It’s good",
+      "fa": "خوبه",
+      "fin": "khūbeh",
+      "words": [
+        {
+          "fa": "خوبه",
+          "fin": "khūbeh",
+          "parts": [
+            {
+              "fin": "khūb",
+              "role": "stem",
+              "gloss": "good"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-03"
+    },
+    {
+      "type": "teach",
+      "id": "l07-04",
+      "en": "it’s hard",
+      "fa": "سخته",
+      "fin": "sakhteh",
+      "words": [
+        {
+          "fa": "سخته",
+          "fin": "sakhteh",
+          "parts": [
+            {
+              "fin": "sakht",
+              "role": "stem",
+              "gloss": "hard"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-04",
+      "say": "Hard, as in difficult, is sakht. So how would you say it’s hard? Try it before you listen: sakhteh."
+    },
+    {
+      "type": "prompt",
+      "id": "l07-05",
+      "en": "It’s hard",
+      "fa": "سخته",
+      "fin": "sakhteh",
+      "words": [
+        {
+          "fa": "سخته",
+          "fin": "sakhteh",
+          "parts": [
+            {
+              "fin": "sakht",
+              "role": "stem",
+              "gloss": "hard"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-05"
+    },
+    {
+      "type": "prompt",
+      "id": "l07-06",
+      "en": "Is it good?",
+      "fa": "خوبه؟",
+      "fin": "khūbeh?",
+      "words": [
+        {
+          "fa": "خوبه",
+          "fin": "khūbeh",
+          "parts": [
+            {
+              "fin": "khūb",
+              "role": "stem",
+              "gloss": "good"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-06"
+    },
+    {
+      "type": "prompt",
+      "id": "l07-07",
+      "en": "Is it hard?",
+      "fa": "سخته؟",
+      "fin": "sakhteh?",
+      "words": [
+        {
+          "fa": "سخته",
+          "fin": "sakhteh",
+          "parts": [
+            {
+              "fin": "sakht",
+              "role": "stem",
+              "gloss": "hard"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-07"
+    },
+    {
+      "type": "teach",
+      "id": "l07-08",
+      "en": "It’s good here",
+      "fa": "اینجا خوبه",
+      "fin": "īnjā khūbeh",
+      "words": [
+        {
+          "fa": "اینجا",
+          "fin": "īnjā",
+          "parts": []
+        },
+        {
+          "fa": "خوبه",
+          "fin": "khūbeh",
+          "parts": [
+            {
+              "fin": "khūb",
+              "role": "stem",
+              "gloss": "good"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-08",
+      "say": "Now bring back here. Īnjā khūbeh. It’s good here. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l07-09",
+      "en": "It’s good there",
+      "fa": "اونجا خوبه",
+      "fin": "ūnjā khūbeh",
+      "words": [
+        {
+          "fa": "اونجا",
+          "fin": "ūnjā",
+          "parts": []
+        },
+        {
+          "fa": "خوبه",
+          "fin": "khūbeh",
+          "parts": [
+            {
+              "fin": "khūb",
+              "role": "stem",
+              "gloss": "good"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-09"
+    },
+    {
+      "type": "teach",
+      "id": "l07-10",
+      "en": "it’s cold",
+      "fa": "سرده",
+      "fin": "sardeh",
+      "words": [
+        {
+          "fa": "سرده",
+          "fin": "sardeh",
+          "parts": [
+            {
+              "fin": "sard",
+              "role": "stem",
+              "gloss": "cold"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-10",
+      "say": "Cold is sard. So it’s cold is sardeh. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l07-11",
+      "en": "It’s cold here",
+      "fa": "اینجا سرده",
+      "fin": "īnjā sardeh",
+      "words": [
+        {
+          "fa": "اینجا",
+          "fin": "īnjā",
+          "parts": []
+        },
+        {
+          "fa": "سرده",
+          "fin": "sardeh",
+          "parts": [
+            {
+              "fin": "sard",
+              "role": "stem",
+              "gloss": "cold"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-11"
+    },
+    {
+      "type": "prompt",
+      "id": "l07-12",
+      "en": "I don’t want to go there because it’s cold",
+      "fa": "نمی‌خوام اونجا برم چون سرده",
+      "fin": "nemīkhām ūnjā beram chon sardeh",
+      "words": [
+        {
+          "fa": "نمی‌خوام",
+          "fin": "nemīkhām",
+          "parts": [
+            {
+              "fin": "ne",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing / present"
+            },
+            {
+              "fin": "khā",
+              "role": "stem",
+              "gloss": "want"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "اونجا",
+          "fin": "ūnjā",
+          "parts": []
+        },
+        {
+          "fa": "برم",
+          "fin": "beram",
+          "parts": [
+            {
+              "fin": "be",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "r",
+              "role": "stem",
+              "gloss": "go"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "چون",
+          "fin": "chon",
+          "parts": []
+        },
+        {
+          "fa": "سرده",
+          "fin": "sardeh",
+          "parts": [
+            {
+              "fin": "sard",
+              "role": "stem",
+              "gloss": "cold"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-12",
+      "orders": [
+        [
+          0,
+          2,
+          1,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "type": "teach",
+      "id": "l07-13",
+      "en": "It’s very cold",
+      "fa": "خیلی سرده",
+      "fin": "kheylī sardeh",
+      "words": [
+        {
+          "fa": "خیلی",
+          "fin": "kheylī",
+          "parts": []
+        },
+        {
+          "fa": "سرده",
+          "fin": "sardeh",
+          "parts": [
+            {
+              "fin": "sard",
+              "role": "stem",
+              "gloss": "cold"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-13",
+      "say": "Very is kheylī, and it goes in front, as in English. Kheylī sardeh. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l07-14",
+      "en": "It’s very good",
+      "fa": "خیلی خوبه",
+      "fin": "kheylī khūbeh",
+      "words": [
+        {
+          "fa": "خیلی",
+          "fin": "kheylī",
+          "parts": []
+        },
+        {
+          "fa": "خوبه",
+          "fin": "khūbeh",
+          "parts": [
+            {
+              "fin": "khūb",
+              "role": "stem",
+              "gloss": "good"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-14"
+    },
+    {
+      "type": "teach",
+      "id": "l07-15",
+      "en": "It’s not good",
+      "fa": "خوب نیست",
+      "fin": "khūb nīst",
+      "words": [
+        {
+          "fa": "خوب",
+          "fin": "khūb",
+          "parts": []
+        },
+        {
+          "fa": "نیست",
+          "fin": "nīst",
+          "parts": [
+            {
+              "fin": "nīst",
+              "role": "stem",
+              "gloss": "isn’t"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-15",
+      "say": "For it’s not, take -eh off and say nīst instead. Khūb nīst. It’s not good. Say it.",
+      "note": "nīst is the ne- you know, already joined to “is”."
+    },
+    {
+      "type": "prompt",
+      "id": "l07-16",
+      "en": "It’s not cold",
+      "fa": "سرد نیست",
+      "fin": "sard nīst",
+      "words": [
+        {
+          "fa": "سرد",
+          "fin": "sard",
+          "parts": []
+        },
+        {
+          "fa": "نیست",
+          "fin": "nīst",
+          "parts": [
+            {
+              "fin": "nīst",
+              "role": "stem",
+              "gloss": "isn’t"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-16"
+    },
+    {
+      "type": "prompt",
+      "id": "l07-17",
+      "en": "It’s not hard",
+      "fa": "سخت نیست",
+      "fin": "sakht nīst",
+      "words": [
+        {
+          "fa": "سخت",
+          "fin": "sakht",
+          "parts": []
+        },
+        {
+          "fa": "نیست",
+          "fin": "nīst",
+          "parts": [
+            {
+              "fin": "nīst",
+              "role": "stem",
+              "gloss": "isn’t"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-17"
+    },
+    {
+      "type": "prompt",
+      "id": "l07-18",
+      "en": "It’s not very cold here",
+      "fa": "اینجا خیلی سرد نیست",
+      "fin": "īnjā kheylī sard nīst",
+      "words": [
+        {
+          "fa": "اینجا",
+          "fin": "īnjā",
+          "parts": []
+        },
+        {
+          "fa": "خیلی",
+          "fin": "kheylī",
+          "parts": []
+        },
+        {
+          "fa": "سرد",
+          "fin": "sard",
+          "parts": []
+        },
+        {
+          "fa": "نیست",
+          "fin": "nīst",
+          "parts": [
+            {
+              "fin": "nīst",
+              "role": "stem",
+              "gloss": "isn’t"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-18"
+    },
+    {
+      "type": "teach",
+      "id": "l07-19",
+      "en": "This is good",
+      "fa": "این خوبه",
+      "fin": "īn khūbeh",
+      "words": [
+        {
+          "fa": "این",
+          "fin": "īn",
+          "parts": []
+        },
+        {
+          "fa": "خوبه",
+          "fin": "khūbeh",
+          "parts": [
+            {
+              "fin": "khūb",
+              "role": "stem",
+              "gloss": "good"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-19",
+      "say": "This is īn, the front half of īnjā. That is ūn, the front half of ūnjā. Īn khūbeh. This is good. Say it.",
+      "note": "īnjā is “this place” and ūnjā is “that place”."
+    },
+    {
+      "type": "prompt",
+      "id": "l07-20",
+      "en": "That’s good",
+      "fa": "اون خوبه",
+      "fin": "ūn khūbeh",
+      "words": [
+        {
+          "fa": "اون",
+          "fin": "ūn",
+          "parts": []
+        },
+        {
+          "fa": "خوبه",
+          "fin": "khūbeh",
+          "parts": [
+            {
+              "fin": "khūb",
+              "role": "stem",
+              "gloss": "good"
+            },
+            {
+              "fin": "eh",
+              "role": "ending",
+              "gloss": "it is"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-20"
+    },
+    {
+      "type": "prompt",
+      "id": "l07-21",
+      "en": "This isn’t good",
+      "fa": "این خوب نیست",
+      "fin": "īn khūb nīst",
+      "words": [
+        {
+          "fa": "این",
+          "fin": "īn",
+          "parts": []
+        },
+        {
+          "fa": "خوب",
+          "fin": "khūb",
+          "parts": []
+        },
+        {
+          "fa": "نیست",
+          "fin": "nīst",
+          "parts": [
+            {
+              "fin": "nīst",
+              "role": "stem",
+              "gloss": "isn’t"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-21"
+    },
+    {
+      "type": "teach",
+      "id": "l07-22",
+      "en": "What is it?",
+      "fa": "چیه؟",
+      "fin": "chīyeh?",
+      "words": [
+        {
+          "fa": "چیه",
+          "fin": "chīyeh",
+          "parts": [
+            {
+              "fin": "chī",
+              "role": "stem",
+              "gloss": "what"
+            },
+            {
+              "fin": "yeh",
+              "role": "ending",
+              "gloss": "is it"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-22",
+      "say": "What was chī. Put “is” on the end, with a y so the two vowels don’t bump: chīyeh? What is it? Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l07-23",
+      "en": "What is this?",
+      "fa": "این چیه؟",
+      "fin": "īn chīyeh?",
+      "words": [
+        {
+          "fa": "این",
+          "fin": "īn",
+          "parts": []
+        },
+        {
+          "fa": "چیه",
+          "fin": "chīyeh",
+          "parts": [
+            {
+              "fin": "chī",
+              "role": "stem",
+              "gloss": "what"
+            },
+            {
+              "fin": "yeh",
+              "role": "ending",
+              "gloss": "is it"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-23"
+    },
+    {
+      "type": "teach",
+      "id": "l07-24",
+      "en": "Where is it?",
+      "fa": "کجاست؟",
+      "fin": "kojāst?",
+      "words": [
+        {
+          "fa": "کجاست",
+          "fin": "kojāst",
+          "parts": [
+            {
+              "fin": "kojā",
+              "role": "stem",
+              "gloss": "where"
+            },
+            {
+              "fin": "st",
+              "role": "ending",
+              "gloss": "is it"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-24",
+      "say": "After ā, “is” becomes st. Kojā, where. Kojāst? Where is it? Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l07-25",
+      "en": "Where is that?",
+      "fa": "اون کجاست؟",
+      "fin": "ūn kojāst?",
+      "words": [
+        {
+          "fa": "اون",
+          "fin": "ūn",
+          "parts": []
+        },
+        {
+          "fa": "کجاست",
+          "fin": "kojāst",
+          "parts": [
+            {
+              "fin": "kojā",
+              "role": "stem",
+              "gloss": "where"
+            },
+            {
+              "fin": "st",
+              "role": "ending",
+              "gloss": "is it"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-25"
+    },
+    {
+      "type": "teach",
+      "id": "l07-26",
+      "en": "It was good",
+      "fa": "خوب بود",
+      "fin": "khūb būd",
+      "words": [
+        {
+          "fa": "خوب",
+          "fin": "khūb",
+          "parts": []
+        },
+        {
+          "fa": "بود",
+          "fin": "būd",
+          "parts": [
+            {
+              "fin": "būd",
+              "role": "stem",
+              "gloss": "was"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-26",
+      "say": "It was is būd. Khūb būd. It was good. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l07-27",
+      "en": "It was cold yesterday",
+      "fa": "دیروز سرد بود",
+      "fin": "dīrūz sard būd",
+      "words": [
+        {
+          "fa": "دیروز",
+          "fin": "dīrūz",
+          "parts": []
+        },
+        {
+          "fa": "سرد",
+          "fin": "sard",
+          "parts": []
+        },
+        {
+          "fa": "بود",
+          "fin": "būd",
+          "parts": [
+            {
+              "fin": "būd",
+              "role": "stem",
+              "gloss": "was"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-27"
+    },
+    {
+      "type": "prompt",
+      "id": "l07-28",
+      "en": "It was very hard",
+      "fa": "خیلی سخت بود",
+      "fin": "kheylī sakht būd",
+      "words": [
+        {
+          "fa": "خیلی",
+          "fin": "kheylī",
+          "parts": []
+        },
+        {
+          "fa": "سخت",
+          "fin": "sakht",
+          "parts": []
+        },
+        {
+          "fa": "بود",
+          "fin": "būd",
+          "parts": [
+            {
+              "fin": "būd",
+              "role": "stem",
+              "gloss": "was"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-28"
+    },
+    {
+      "type": "teach",
+      "id": "l07-29",
+      "en": "It wasn’t good",
+      "fa": "خوب نبود",
+      "fin": "khūb nabūd",
+      "words": [
+        {
+          "fa": "خوب",
+          "fin": "khūb",
+          "parts": []
+        },
+        {
+          "fa": "نبود",
+          "fin": "nabūd",
+          "parts": [
+            {
+              "fin": "na",
+              "role": "neg",
+              "gloss": "not"
+            },
+            {
+              "fin": "būd",
+              "role": "stem",
+              "gloss": "was"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-29",
+      "say": "And it wasn’t? You know how the past says no: na-. Khūb nabūd. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l07-30",
+      "en": "Was it cold there?",
+      "fa": "اونجا سرد بود؟",
+      "fin": "ūnjā sard būd?",
+      "words": [
+        {
+          "fa": "اونجا",
+          "fin": "ūnjā",
+          "parts": []
+        },
+        {
+          "fa": "سرد",
+          "fin": "sard",
+          "parts": []
+        },
+        {
+          "fa": "بود",
+          "fin": "būd",
+          "parts": [
+            {
+              "fin": "būd",
+              "role": "stem",
+              "gloss": "was"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-30"
+    },
+    {
+      "type": "teach",
+      "id": "l07-31",
+      "en": "I’m well",
+      "fa": "خوبم",
+      "fin": "khūbam",
+      "words": [
+        {
+          "fa": "خوبم",
+          "fin": "khūbam",
+          "parts": [
+            {
+              "fin": "khūb",
+              "role": "stem",
+              "gloss": "good"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I am"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-31",
+      "say": "Now people. The endings you know do the work: -am is I. Khūbam. I’m good, I’m well. Say it."
+    },
+    {
+      "type": "teach",
+      "id": "l07-32",
+      "en": "Are you well?",
+      "fa": "خوبی؟",
+      "fin": "khūbī?",
+      "words": [
+        {
+          "fa": "خوبی",
+          "fin": "khūbī",
+          "parts": [
+            {
+              "fin": "khūb",
+              "role": "stem",
+              "gloss": "good"
+            },
+            {
+              "fin": "ī",
+              "role": "ending",
+              "gloss": "you are"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-32",
+      "say": "And -ī is you. Khūbī? This is how friends ask how are you. Say it, and let it rise."
+    },
+    {
+      "type": "teach",
+      "id": "l07-33",
+      "en": "I’m not well",
+      "fa": "خوب نیستم",
+      "fin": "khūb nīstam",
+      "words": [
+        {
+          "fa": "خوب",
+          "fin": "khūb",
+          "parts": []
+        },
+        {
+          "fa": "نیستم",
+          "fin": "nīstam",
+          "parts": [
+            {
+              "fin": "nīst",
+              "role": "stem",
+              "gloss": "not"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I am"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-33",
+      "say": "I’m not is nīstam. Khūb nīstam. Say it."
+    },
+    {
+      "type": "teach",
+      "id": "l07-34",
+      "en": "I was here yesterday",
+      "fa": "دیروز اینجا بودم",
+      "fin": "dīrūz īnjā būdam",
+      "words": [
+        {
+          "fa": "دیروز",
+          "fin": "dīrūz",
+          "parts": []
+        },
+        {
+          "fa": "اینجا",
+          "fin": "īnjā",
+          "parts": []
+        },
+        {
+          "fa": "بودم",
+          "fin": "būdam",
+          "parts": [
+            {
+              "fin": "būd",
+              "role": "stem",
+              "gloss": "was"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-34",
+      "say": "I was: būdam. Dīrūz īnjā būdam. I was here yesterday. Say it."
+    },
+    {
+      "type": "prompt",
+      "id": "l07-35",
+      "en": "I was there last night",
+      "fa": "دیشب اونجا بودم",
+      "fin": "dīshab ūnjā būdam",
+      "words": [
+        {
+          "fa": "دیشب",
+          "fin": "dīshab",
+          "parts": []
+        },
+        {
+          "fa": "اونجا",
+          "fin": "ūnjā",
+          "parts": []
+        },
+        {
+          "fa": "بودم",
+          "fin": "būdam",
+          "parts": [
+            {
+              "fin": "būd",
+              "role": "stem",
+              "gloss": "was"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-35"
+    },
+    {
+      "type": "prompt",
+      "id": "l07-36",
+      "en": "I wanted to come but it was cold",
+      "fa": "می‌خواستم بیام ولی سرد بود",
+      "fin": "mīkhāstam biyām valī sard būd",
+      "words": [
+        {
+          "fa": "می‌خواستم",
+          "fin": "mīkhāstam",
+          "parts": [
+            {
+              "fin": "mī",
+              "role": "prefix",
+              "gloss": "ongoing"
+            },
+            {
+              "fin": "khāst",
+              "role": "stem",
+              "gloss": "wanted (past stem)"
+            },
+            {
+              "fin": "am",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "بیام",
+          "fin": "biyām",
+          "parts": [
+            {
+              "fin": "bi",
+              "role": "prefix",
+              "gloss": "'to' (subjunctive)"
+            },
+            {
+              "fin": "yā",
+              "role": "stem",
+              "gloss": "come"
+            },
+            {
+              "fin": "m",
+              "role": "ending",
+              "gloss": "I"
+            }
+          ]
+        },
+        {
+          "fa": "ولی",
+          "fin": "valī",
+          "parts": []
+        },
+        {
+          "fa": "سرد",
+          "fin": "sard",
+          "parts": []
+        },
+        {
+          "fa": "بود",
+          "fin": "būd",
+          "parts": [
+            {
+              "fin": "būd",
+              "role": "stem",
+              "gloss": "was"
+            }
+          ]
+        }
+      ],
+      "audio": "l07-36"
+    },
+    {
+      "type": "review",
+      "id": "l07-37",
+      "say": "Now longer ones. Take your time, and build each one a piece at a time.",
+      "items": [
+        {
+          "type": "prompt",
+          "id": "l07-38",
+          "en": "It’s very hard but I can",
+          "fa": "خیلی سخته ولی می‌تونم",
+          "fin": "kheylī sakhteh valī mītūnam",
+          "words": [
+            {
+              "fa": "خیلی",
+              "fin": "kheylī",
+              "parts": []
+            },
+            {
+              "fa": "سخته",
+              "fin": "sakhteh",
+              "parts": [
+                {
+                  "fin": "sakht",
+                  "role": "stem",
+                  "gloss": "hard"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "it is"
+                }
+              ]
+            },
+            {
+              "fa": "ولی",
+              "fin": "valī",
+              "parts": []
+            },
+            {
+              "fa": "می‌تونم",
+              "fin": "mītūnam",
+              "parts": [
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "tūn",
+                  "role": "stem",
+                  "gloss": "can"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l07-38"
+        },
+        {
+          "type": "prompt",
+          "id": "l07-39",
+          "en": "I don’t want to go there today because it’s very cold",
+          "fa": "امروز نمی‌خوام اونجا برم چون خیلی سرده",
+          "fin": "emrūz nemīkhām ūnjā beram chon kheylī sardeh",
+          "words": [
+            {
+              "fa": "امروز",
+              "fin": "emrūz",
+              "parts": []
+            },
+            {
+              "fa": "نمی‌خوام",
+              "fin": "nemīkhām",
+              "parts": [
+                {
+                  "fin": "ne",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing / present"
+                },
+                {
+                  "fin": "khā",
+                  "role": "stem",
+                  "gloss": "want"
+                },
+                {
+                  "fin": "m",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "اونجا",
+              "fin": "ūnjā",
+              "parts": []
+            },
+            {
+              "fa": "برم",
+              "fin": "beram",
+              "parts": [
+                {
+                  "fin": "be",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "r",
+                  "role": "stem",
+                  "gloss": "go"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "چون",
+              "fin": "chon",
+              "parts": []
+            },
+            {
+              "fa": "خیلی",
+              "fin": "kheylī",
+              "parts": []
+            },
+            {
+              "fa": "سرده",
+              "fin": "sardeh",
+              "parts": [
+                {
+                  "fin": "sard",
+                  "role": "stem",
+                  "gloss": "cold"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "it is"
+                }
+              ]
+            }
+          ],
+          "audio": "l07-39",
+          "orders": [
+            [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5,
+              6
+            ],
+            [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l07-40",
+          "en": "It was good but it was very hard",
+          "fa": "خوب بود ولی خیلی سخت بود",
+          "fin": "khūb būd valī kheylī sakht būd",
+          "words": [
+            {
+              "fa": "خوب",
+              "fin": "khūb",
+              "parts": []
+            },
+            {
+              "fa": "بود",
+              "fin": "būd",
+              "parts": [
+                {
+                  "fin": "būd",
+                  "role": "stem",
+                  "gloss": "was"
+                }
+              ]
+            },
+            {
+              "fa": "ولی",
+              "fin": "valī",
+              "parts": []
+            },
+            {
+              "fa": "خیلی",
+              "fin": "kheylī",
+              "parts": []
+            },
+            {
+              "fa": "سخت",
+              "fin": "sakht",
+              "parts": []
+            },
+            {
+              "fa": "بود",
+              "fin": "būd",
+              "parts": [
+                {
+                  "fin": "būd",
+                  "role": "stem",
+                  "gloss": "was"
+                }
+              ]
+            }
+          ],
+          "audio": "l07-40"
+        },
+        {
+          "type": "prompt",
+          "id": "l07-41",
+          "en": "What was that?",
+          "fa": "اون چی بود؟",
+          "fin": "ūn chī būd?",
+          "words": [
+            {
+              "fa": "اون",
+              "fin": "ūn",
+              "parts": []
+            },
+            {
+              "fa": "چی",
+              "fin": "chī",
+              "parts": []
+            },
+            {
+              "fa": "بود",
+              "fin": "būd",
+              "parts": [
+                {
+                  "fin": "būd",
+                  "role": "stem",
+                  "gloss": "was"
+                }
+              ]
+            }
+          ],
+          "audio": "l07-41"
+        },
+        {
+          "type": "prompt",
+          "id": "l07-42",
+          "en": "Why is it cold here?",
+          "fa": "چرا اینجا سرده؟",
+          "fin": "cherā īnjā sardeh?",
+          "words": [
+            {
+              "fa": "چرا",
+              "fin": "cherā",
+              "parts": []
+            },
+            {
+              "fa": "اینجا",
+              "fin": "īnjā",
+              "parts": []
+            },
+            {
+              "fa": "سرده",
+              "fin": "sardeh",
+              "parts": [
+                {
+                  "fin": "sard",
+                  "role": "stem",
+                  "gloss": "cold"
+                },
+                {
+                  "fin": "eh",
+                  "role": "ending",
+                  "gloss": "it is"
+                }
+              ]
+            }
+          ],
+          "audio": "l07-42",
+          "orders": [
+            [
+              1,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l07-43",
+          "en": "Yesterday I couldn’t come because I wasn’t well",
+          "fa": "دیروز نمی‌تونستم بیام چون خوب نبودم",
+          "fin": "dīrūz nemītūnestam biyām chon khūb nabūdam",
+          "words": [
+            {
+              "fa": "دیروز",
+              "fin": "dīrūz",
+              "parts": []
+            },
+            {
+              "fa": "نمی‌تونستم",
+              "fin": "nemītūnestam",
+              "parts": [
+                {
+                  "fin": "ne",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "mī",
+                  "role": "prefix",
+                  "gloss": "ongoing"
+                },
+                {
+                  "fin": "tūnest",
+                  "role": "stem",
+                  "gloss": "could (past stem)"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "بیام",
+              "fin": "biyām",
+              "parts": [
+                {
+                  "fin": "bi",
+                  "role": "prefix",
+                  "gloss": "'to' (subjunctive)"
+                },
+                {
+                  "fin": "yā",
+                  "role": "stem",
+                  "gloss": "come"
+                },
+                {
+                  "fin": "m",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "چون",
+              "fin": "chon",
+              "parts": []
+            },
+            {
+              "fa": "خوب",
+              "fin": "khūb",
+              "parts": []
+            },
+            {
+              "fa": "نبودم",
+              "fin": "nabūdam",
+              "parts": [
+                {
+                  "fin": "na",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "būd",
+                  "role": "stem",
+                  "gloss": "was"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            }
+          ],
+          "audio": "l07-43"
+        },
+        {
+          "type": "prompt",
+          "id": "l07-44",
+          "en": "I was here last night but it wasn’t good",
+          "fa": "دیشب اینجا بودم ولی خوب نبود",
+          "fin": "dīshab īnjā būdam valī khūb nabūd",
+          "words": [
+            {
+              "fa": "دیشب",
+              "fin": "dīshab",
+              "parts": []
+            },
+            {
+              "fa": "اینجا",
+              "fin": "īnjā",
+              "parts": []
+            },
+            {
+              "fa": "بودم",
+              "fin": "būdam",
+              "parts": [
+                {
+                  "fin": "būd",
+                  "role": "stem",
+                  "gloss": "was"
+                },
+                {
+                  "fin": "am",
+                  "role": "ending",
+                  "gloss": "I"
+                }
+              ]
+            },
+            {
+              "fa": "ولی",
+              "fin": "valī",
+              "parts": []
+            },
+            {
+              "fa": "خوب",
+              "fin": "khūb",
+              "parts": []
+            },
+            {
+              "fa": "نبود",
+              "fin": "nabūd",
+              "parts": [
+                {
+                  "fin": "na",
+                  "role": "neg",
+                  "gloss": "not"
+                },
+                {
+                  "fin": "būd",
+                  "role": "stem",
+                  "gloss": "was"
+                }
+              ]
+            }
+          ],
+          "audio": "l07-44",
+          "orders": [
+            [
+              1,
+              2,
+              0,
+              3,
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "type": "prompt",
+          "id": "l07-45",
+          "en": "Are you well?",
+          "fa": "خوبی؟",
+          "fin": "khūbī?",
+          "words": [
+            {
+              "fa": "خوبی",
+              "fin": "khūbī",
+              "parts": [
+                {
+                  "fin": "khūb",
+                  "role": "stem",
+                  "gloss": "good"
+                },
+                {
+                  "fin": "ī",
+                  "role": "ending",
+                  "gloss": "you are"
+                }
+              ]
+            }
+          ],
+          "audio": "l07-45"
+        }
+      ]
+    }
+  ]
+}

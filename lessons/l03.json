@@ -1,23 +1,23 @@
 {
  "id": "l03",
  "title": "Now and tomorrow",
- "goal": "Use the present tense for now and tomorrow: miram, miyām, mikhoram and their negatives, with alān, emruz, fardā, emshab, plus dāram for 'right now'.",
+ "goal": "What you’re doing now, and what you’ll do tomorrow.",
  "steps": [
   {
    "type": "teach",
    "id": "l03-01",
    "audio": "l03-01",
-   "say": "Last time you learned beram, 'that I go', which you use after 'want'. Now the real present tense. Take off be- and put mi- instead: mi-r-am, miram. You already know mi- from mikhām and mitūnam. Say it out loud first.",
+   "say": "Last time you learned beram, 'that I go', which you use after 'want'. Now the real present tense. Take off be- and put mī- instead: mī-r-am, mīram. You already know mī- from mīkhām and mītūnam. Say it out loud first.",
    "en": "I go / I'm going",
    "fa": "می‌رم",
-   "fin": "miram",
+   "fin": "mīram",
    "words": [
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -34,21 +34,21 @@
      ]
     }
    ],
-   "note": "be- becomes mi-: be-r-am to mi-r-am."
+   "note": "be- becomes mī-: be-r-am to mī-r-am."
   },
   {
    "type": "prompt",
    "id": "l03-02",
    "en": "How do you say: I go?",
    "fa": "می‌رم",
-   "fin": "miram",
+   "fin": "mīram",
    "words": [
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -98,7 +98,7 @@
      ]
     }
    ],
-   "note": "bi- becomes mi-: bi-yā-m to mi-yā-m."
+   "note": "bi- becomes mi-: bi-yā-m to mi-yā-m. Before a y, mī- is just mi-."
   },
   {
    "type": "prompt",
@@ -135,17 +135,17 @@
    "type": "teach",
    "id": "l03-05",
    "audio": "l03-05",
-   "say": "And 'eat': bokhoram becomes mikhoram. Careful: mikhām is 'I want', mikhoram is 'I eat'. The vowels are different. Say both.",
+   "say": "And 'eat': bokhoram becomes mīkhoram. Careful: mīkhām is 'I want', mīkhoram is 'I eat'. The vowels are different. Say both.",
    "en": "I eat / I'm eating",
    "fa": "می‌خورم",
-   "fin": "mikhoram",
+   "fin": "mīkhoram",
    "words": [
     {
      "fa": "می‌خورم",
-     "fin": "mikhoram",
+     "fin": "mīkhoram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -162,21 +162,21 @@
      ]
     }
    ],
-   "note": "mikhām = I want, mikhoram = I eat."
+   "note": "mīkhām = I want, mīkhoram = I eat."
   },
   {
    "type": "prompt",
    "id": "l03-06",
    "en": "How do you say: I eat?",
    "fa": "می‌خورم",
-   "fin": "mikhoram",
+   "fin": "mīkhoram",
    "words": [
     {
      "fa": "می‌خورم",
-     "fin": "mikhoram",
+     "fin": "mīkhoram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -200,14 +200,14 @@
    "id": "l03-07",
    "en": "How do you say: I want?",
    "fa": "می‌خوام",
-   "fin": "mikhām",
+   "fin": "mīkhām",
    "words": [
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -230,17 +230,17 @@
    "type": "teach",
    "id": "l03-08",
    "audio": "l03-08",
-   "say": "Compare. After 'want' you still need be-: mikhām beram, 'I want to go'. Say it, then say the plain one: miram.",
+   "say": "Compare. After 'want' you still need be-: mīkhām beram, 'I want to go'. Say it, then say the plain one: mīram.",
    "en": "I want to go",
    "fa": "می‌خوام برم",
-   "fin": "mikhām beram",
+   "fin": "mīkhām beram",
    "words": [
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -284,14 +284,14 @@
    "id": "l03-09",
    "en": "How do you say: I go?",
    "fa": "می‌رم",
-   "fin": "miram",
+   "fin": "mīram",
    "words": [
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -315,14 +315,14 @@
    "id": "l03-10",
    "en": "How do you say: I want to come?",
    "fa": "می‌خوام بیام",
-   "fin": "mikhām biyām",
+   "fin": "mīkhām biyām",
    "words": [
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -398,14 +398,14 @@
    "id": "l03-12",
    "en": "How do you say: I want to eat?",
    "fa": "می‌خوام بخورم",
-   "fin": "mikhām bokhoram",
+   "fin": "mīkhām bokhoram",
    "words": [
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -450,14 +450,14 @@
    "id": "l03-13",
    "en": "How do you say: I eat?",
    "fa": "می‌خورم",
-   "fin": "mikhoram",
+   "fin": "mīkhoram",
    "words": [
     {
      "fa": "می‌خورم",
-     "fin": "mikhoram",
+     "fin": "mīkhoram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -480,22 +480,22 @@
    "type": "teach",
    "id": "l03-14",
    "audio": "l03-14",
-   "say": "Place goes before the verb, just like in lesson 1. Say: unjā miram.",
+   "say": "Now add the place: ūnjā mīram. You'll hear mīram ūnjā too, and both are right. Say them both.",
    "en": "I go there",
    "fa": "اونجا می‌رم",
-   "fin": "unjā miram",
+   "fin": "ūnjā mīram",
    "words": [
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     },
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -518,11 +518,11 @@
    "id": "l03-15",
    "en": "How do you say: I come here?",
    "fa": "اینجا میام",
-   "fin": "injā miyām",
+   "fin": "īnjā miyām",
    "words": [
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     },
     {
@@ -547,20 +547,21 @@
      ]
     }
    ],
-   "audio": "l03-15"
+   "audio": "l03-15",
+   "orders": [[1, 0]]
   },
   {
    "type": "teach",
    "id": "l03-16",
    "audio": "l03-16",
-   "say": "Negative: put ne- in front, exactly as in nemikhām. ne-mi-r-am. Say it out loud.",
+   "say": "Negative: put ne- in front, exactly as in nemīkhām. ne-mī-r-am. Say it out loud.",
    "en": "I don't go / I'm not going",
    "fa": "نمی‌رم",
-   "fin": "nemiram",
+   "fin": "nemīram",
    "words": [
     {
      "fa": "نمی‌رم",
-     "fin": "nemiram",
+     "fin": "nemīram",
      "parts": [
       {
        "fin": "ne",
@@ -568,7 +569,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -591,11 +592,11 @@
    "id": "l03-17",
    "en": "How do you say: I'm not going?",
    "fa": "نمی‌رم",
-   "fin": "nemiram",
+   "fin": "nemīram",
    "words": [
     {
      "fa": "نمی‌رم",
-     "fin": "nemiram",
+     "fin": "nemīram",
      "parts": [
       {
        "fin": "ne",
@@ -603,7 +604,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -699,14 +700,14 @@
    "type": "teach",
    "id": "l03-20",
    "audio": "l03-20",
-   "say": "And nemikhoram. Careful again: nemikhām is 'I don't want', nemikhoram is 'I don't eat'.",
+   "say": "And nemīkhoram. Careful again: nemīkhām is 'I don't want', nemīkhoram is 'I don't eat'.",
    "en": "I don't eat / I'm not eating",
    "fa": "نمی‌خورم",
-   "fin": "nemikhoram",
+   "fin": "nemīkhoram",
    "words": [
     {
      "fa": "نمی‌خورم",
-     "fin": "nemikhoram",
+     "fin": "nemīkhoram",
      "parts": [
       {
        "fin": "ne",
@@ -714,7 +715,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -737,11 +738,11 @@
    "id": "l03-21",
    "en": "How do you say: I'm not eating?",
    "fa": "نمی‌خورم",
-   "fin": "nemikhoram",
+   "fin": "nemīkhoram",
    "words": [
     {
      "fa": "نمی‌خورم",
-     "fin": "nemikhoram",
+     "fin": "nemīkhoram",
      "parts": [
       {
        "fin": "ne",
@@ -749,7 +750,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -788,10 +789,10 @@
    "type": "teach",
    "id": "l03-23",
    "audio": "l03-23",
-   "say": "Put the time word first, then the verb: alān miram. Say it.",
+   "say": "Put the time word first, then the verb: alān mīram. Say it.",
    "en": "I'm going now",
    "fa": "الان می‌رم",
-   "fin": "alān miram",
+   "fin": "alān mīram",
    "words": [
     {
      "fa": "الان",
@@ -800,10 +801,10 @@
     },
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -826,7 +827,7 @@
    "id": "l03-24",
    "en": "How do you say: I'm not eating now?",
    "fa": "الان نمی‌خورم",
-   "fin": "alān nemikhoram",
+   "fin": "alān nemīkhoram",
    "words": [
     {
      "fa": "الان",
@@ -835,7 +836,7 @@
     },
     {
      "fa": "نمی‌خورم",
-     "fin": "nemikhoram",
+     "fin": "nemīkhoram",
      "parts": [
       {
        "fin": "ne",
@@ -843,7 +844,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -882,10 +883,10 @@
    "type": "teach",
    "id": "l03-26",
    "audio": "l03-26",
-   "say": "Miram with fardā in front means 'I'm going tomorrow'. Persian simply uses the present for the near future, no extra 'will'. Say it.",
+   "say": "Mīram with fardā in front means 'I'm going tomorrow'. Persian simply uses the present for the near future, no extra 'will'. Say it.",
    "en": "Tomorrow I'm going / I'll go tomorrow",
    "fa": "فردا می‌رم",
-   "fin": "fardā miram",
+   "fin": "fardā mīram",
    "words": [
     {
      "fa": "فردا",
@@ -894,10 +895,10 @@
     },
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -914,14 +915,14 @@
      ]
     }
    ],
-   "note": "Same verb: alān miram = now, fardā miram = tomorrow."
+   "note": "Same verb: alān mīram = now, fardā mīram = tomorrow."
   },
   {
    "type": "prompt",
    "id": "l03-27",
    "en": "How do you say: Tomorrow I'm going?",
    "fa": "فردا می‌رم",
-   "fin": "fardā miram",
+   "fin": "fardā mīram",
    "words": [
     {
      "fa": "فردا",
@@ -930,10 +931,10 @@
     },
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -956,10 +957,10 @@
    "type": "teach",
    "id": "l03-28",
    "audio": "l03-28",
-   "say": "Time first, place before the verb. Fardā unjā miram. Say it out loud.",
+   "say": "Time first, then the place and the verb. Fardā ūnjā mīram. Say it out loud.",
    "en": "Tomorrow I'm going there",
    "fa": "فردا اونجا می‌رم",
-   "fin": "fardā unjā miram",
+   "fin": "fardā ūnjā mīram",
    "words": [
     {
      "fa": "فردا",
@@ -968,15 +969,15 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     },
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -999,7 +1000,7 @@
    "id": "l03-29",
    "en": "How do you say: Tomorrow I'm going there?",
    "fa": "فردا اونجا می‌رم",
-   "fin": "fardā unjā miram",
+   "fin": "fardā ūnjā mīram",
    "words": [
     {
      "fa": "فردا",
@@ -1008,15 +1009,15 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     },
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -1033,20 +1034,21 @@
      ]
     }
    ],
-   "audio": "l03-29"
+   "audio": "l03-29",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
    "id": "l03-30",
    "audio": "l03-30",
-   "say": "Emruz means 'today'. Say it.",
+   "say": "Emrūz means 'today'. Say it.",
    "en": "today",
    "fa": "امروز",
-   "fin": "emruz",
+   "fin": "emrūz",
    "words": [
     {
      "fa": "امروز",
-     "fin": "emruz",
+     "fin": "emrūz",
      "parts": []
     }
    ]
@@ -1056,16 +1058,16 @@
    "id": "l03-31",
    "en": "How do you say: Today I'm not coming here?",
    "fa": "امروز اینجا نمیام",
-   "fin": "emruz injā nemiyām",
+   "fin": "emrūz īnjā nemiyām",
    "words": [
     {
      "fa": "امروز",
-     "fin": "emruz",
+     "fin": "emrūz",
      "parts": []
     },
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     },
     {
@@ -1095,7 +1097,8 @@
      ]
     }
    ],
-   "audio": "l03-31"
+   "audio": "l03-31",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
@@ -1191,7 +1194,7 @@
    "id": "l03-35",
    "en": "How do you say: Tonight we're coming here?",
    "fa": "امشب اینجا میایم",
-   "fin": "emshab injā miyāym",
+   "fin": "emshab īnjā miyāym",
    "words": [
     {
      "fa": "امشب",
@@ -1200,7 +1203,7 @@
     },
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     },
     {
@@ -1226,16 +1229,17 @@
     }
    ],
    "audio": "l03-35",
-   "hint": "'we' ends in -im, and come is miyāym"
+   "hint": "'we' ends in -īm, and come is miyāym",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
    "id": "l03-36",
    "audio": "l03-36",
-   "say": "Now to say 'I'm going right this minute', add dāram before the verb. Dāram is dār plus -am, 'I am in the middle of'. Dāram miram, 'I'm (in the middle of) going'. Say it.",
+   "say": "Now to say 'I'm going right this minute', add dāram before the verb. Dāram is dār plus -am, 'I am in the middle of'. Dāram mīram, 'I'm (in the middle of) going'. Say it.",
    "en": "I'm going (right now)",
    "fa": "دارم می‌رم",
-   "fin": "dāram miram",
+   "fin": "dāram mīram",
    "words": [
     {
      "fa": "دارم",
@@ -1255,10 +1259,10 @@
     },
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -1282,7 +1286,7 @@
    "id": "l03-37",
    "en": "How do you say: I'm going (right now)?",
    "fa": "دارم می‌رم",
-   "fin": "dāram miram",
+   "fin": "dāram mīram",
    "words": [
     {
      "fa": "دارم",
@@ -1302,10 +1306,10 @@
     },
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -1328,10 +1332,10 @@
    "type": "teach",
    "id": "l03-38",
    "audio": "l03-38",
-   "say": "Same with eating: dāram mikhoram, 'I'm eating right now'.",
+   "say": "Same with eating: dāram mīkhoram, 'I'm eating right now'.",
    "en": "I'm eating (right now)",
    "fa": "دارم می‌خورم",
-   "fin": "dāram mikhoram",
+   "fin": "dāram mīkhoram",
    "words": [
     {
      "fa": "دارم",
@@ -1351,10 +1355,10 @@
     },
     {
      "fa": "می‌خورم",
-     "fin": "mikhoram",
+     "fin": "mīkhoram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -1428,14 +1432,14 @@
    "type": "teach",
    "id": "l03-40",
    "audio": "l03-40",
-   "say": "One more little word: vali means 'but'. Say it.",
+   "say": "One more little word: valī means 'but'. Say it.",
    "en": "but",
    "fa": "ولی",
-   "fin": "vali",
+   "fin": "valī",
    "words": [
     {
      "fa": "ولی",
-     "fin": "vali",
+     "fin": "valī",
      "parts": []
     }
    ]
@@ -1444,10 +1448,10 @@
    "type": "teach",
    "id": "l03-41",
    "audio": "l03-41",
-   "say": "Put it together, taking your time. After 'can't' you still use the be- form: nemitūnam biyām. Say the whole thing.",
+   "say": "Put it together, taking your time. After 'can't' you still use the be- form: nemītūnam biyām. Say the whole thing.",
    "en": "I'm going there tomorrow but I can't come today",
    "fa": "فردا اونجا می‌رم ولی امروز نمی‌تونم بیام",
-   "fin": "fardā unjā miram vali emruz nemitūnam biyām",
+   "fin": "fardā ūnjā mīram valī emrūz nemītūnam biyām",
    "words": [
     {
      "fa": "فردا",
@@ -1456,15 +1460,15 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     },
     {
      "fa": "می‌رم",
-     "fin": "miram",
+     "fin": "mīram",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -1482,17 +1486,17 @@
     },
     {
      "fa": "ولی",
-     "fin": "vali",
+     "fin": "valī",
      "parts": []
     },
     {
      "fa": "امروز",
-     "fin": "emruz",
+     "fin": "emrūz",
      "parts": []
     },
     {
      "fa": "نمی‌تونم",
-     "fin": "nemitūnam",
+     "fin": "nemītūnam",
      "parts": [
       {
        "fin": "ne",
@@ -1500,7 +1504,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "present (replaces be-)"
       },
@@ -1549,7 +1553,7 @@
      "id": "l03-42",
      "en": "Tomorrow I'm going there",
      "fa": "فردا اونجا می‌رم",
-     "fin": "fardā unjā miram",
+     "fin": "fardā ūnjā mīram",
      "words": [
       {
        "fa": "فردا",
@@ -1558,15 +1562,15 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "ūnjā",
        "parts": []
       },
       {
        "fa": "می‌رم",
-       "fin": "miram",
+       "fin": "mīram",
        "parts": [
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "present (replaces be-)"
         },
@@ -1583,14 +1587,15 @@
        ]
       }
      ],
-     "audio": "l03-42"
+     "audio": "l03-42",
+     "orders": [[0, 2, 1]]
     },
     {
      "type": "prompt",
      "id": "l03-43",
      "en": "I'm not eating now",
      "fa": "الان نمی‌خورم",
-     "fin": "alān nemikhoram",
+     "fin": "alān nemīkhoram",
      "words": [
       {
        "fa": "الان",
@@ -1599,7 +1604,7 @@
       },
       {
        "fa": "نمی‌خورم",
-       "fin": "nemikhoram",
+       "fin": "nemīkhoram",
        "parts": [
         {
          "fin": "ne",
@@ -1607,7 +1612,7 @@
          "gloss": "not"
         },
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "present (replaces be-)"
         },
@@ -1631,7 +1636,7 @@
      "id": "l03-44",
      "en": "Tonight we're coming here",
      "fa": "امشب اینجا میایم",
-     "fin": "emshab injā miyāym",
+     "fin": "emshab īnjā miyāym",
      "words": [
       {
        "fa": "امشب",
@@ -1640,7 +1645,7 @@
       },
       {
        "fa": "اینجا",
-       "fin": "injā",
+       "fin": "īnjā",
        "parts": []
       },
       {
@@ -1665,14 +1670,15 @@
        ]
       }
      ],
-     "audio": "l03-44"
+     "audio": "l03-44",
+     "orders": [[0, 2, 1]]
     },
     {
      "type": "prompt",
      "id": "l03-45",
      "en": "I'm going there tomorrow but I can't come today",
      "fa": "فردا اونجا می‌رم ولی امروز نمی‌تونم بیام",
-     "fin": "fardā unjā miram vali emruz nemitūnam biyām",
+     "fin": "fardā ūnjā mīram valī emrūz nemītūnam biyām",
      "words": [
       {
        "fa": "فردا",
@@ -1681,15 +1687,15 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "ūnjā",
        "parts": []
       },
       {
        "fa": "می‌رم",
-       "fin": "miram",
+       "fin": "mīram",
        "parts": [
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "present (replaces be-)"
         },
@@ -1707,17 +1713,17 @@
       },
       {
        "fa": "ولی",
-       "fin": "vali",
+       "fin": "valī",
        "parts": []
       },
       {
        "fa": "امروز",
-       "fin": "emruz",
+       "fin": "emrūz",
        "parts": []
       },
       {
        "fa": "نمی‌تونم",
-       "fin": "nemitūnam",
+       "fin": "nemītūnam",
        "parts": [
         {
          "fin": "ne",
@@ -1725,7 +1731,7 @@
          "gloss": "not"
         },
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "present (replaces be-)"
         },
@@ -1763,14 +1769,15 @@
        ]
       }
      ],
-     "audio": "l03-45"
+     "audio": "l03-45",
+     "orders": [[0, 2, 1, 3, 4, 5, 6]]
     },
     {
      "type": "prompt",
      "id": "l03-46",
      "en": "I'm eating right now",
      "fa": "دارم می‌خورم",
-     "fin": "dāram mikhoram",
+     "fin": "dāram mīkhoram",
      "words": [
       {
        "fa": "دارم",
@@ -1790,10 +1797,10 @@
       },
       {
        "fa": "می‌خورم",
-       "fin": "mikhoram",
+       "fin": "mīkhoram",
        "parts": [
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "present (replaces be-)"
         },
@@ -1817,16 +1824,16 @@
      "id": "l03-47",
      "en": "Today I don't want to go there",
      "fa": "امروز نمی‌خوام اونجا برم",
-     "fin": "emruz nemikhām unjā beram",
+     "fin": "emrūz nemīkhām ūnjā beram",
      "words": [
       {
        "fa": "امروز",
-       "fin": "emruz",
+       "fin": "emrūz",
        "parts": []
       },
       {
        "fa": "نمی‌خوام",
-       "fin": "nemikhām",
+       "fin": "nemīkhām",
        "parts": [
         {
          "fin": "ne",
@@ -1834,7 +1841,7 @@
          "gloss": "not"
         },
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "present (replaces be-)"
         },
@@ -1852,7 +1859,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "ūnjā",
        "parts": []
       },
       {
@@ -1877,14 +1884,15 @@
        ]
       }
      ],
-     "audio": "l03-47"
+     "audio": "l03-47",
+     "orders": [[0, 1, 3, 2]]
     },
     {
      "type": "prompt",
      "id": "l03-48",
      "en": "Tomorrow I want to come here",
      "fa": "فردا می‌خوام اینجا بیام",
-     "fin": "fardā mikhām injā biyām",
+     "fin": "fardā mīkhām īnjā biyām",
      "words": [
       {
        "fa": "فردا",
@@ -1893,10 +1901,10 @@
       },
       {
        "fa": "می‌خوام",
-       "fin": "mikhām",
+       "fin": "mīkhām",
        "parts": [
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "present (replaces be-)"
         },
@@ -1914,7 +1922,7 @@
       },
       {
        "fa": "اینجا",
-       "fin": "injā",
+       "fin": "īnjā",
        "parts": []
       },
       {
@@ -1939,7 +1947,8 @@
        ]
       }
      ],
-     "audio": "l03-48"
+     "audio": "l03-48",
+     "orders": [[0, 1, 3, 2]]
     },
     {
      "type": "prompt",
