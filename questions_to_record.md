@@ -1,41 +1,22 @@
-# Question clips to check or re-record
+# Yes/no questions to record
 
-The TTS voice reads these flat. Record each yourself (or fix however you like) and save as `audio/<id>.mp3`; `generate_audio.py` skips files that already exist, so your recordings are kept.
+The edge-tts voice reads every question with a falling voice. `scripts/raise_questions.py` has redrawn the ending of these clips so they rise, which will do until someone records them.
 
-| id | Persian | transliteration | voice |
-|---|---|---|---|
-| l05-03 | می‌خوای بیای؟ | mikhāy biyāy? | dilara |
-| l05-04 | می‌خوای بیای؟ | mikhāy biyāy? | dilara |
-| l05-07 | می‌خوای اینجا بخوری؟ | mikhāy injā bokhori? | dilara |
-| l05-08 | می‌خوای اونجا بری؟ | mikhāy unjā beri? | dilara |
-| l05-11 | کجا می‌خوای بری؟ | kojā mikhāy beri? | dilara |
-| l05-12 | کجا می‌خوای بری؟ | kojā mikhāy beri? | dilara |
-| l05-13 | کجا می‌خوای بخوری؟ | kojā mikhāy bokhori? | dilara |
-| l05-16 | چی می‌خوای؟ | chi mikhāy? | dilara |
-| l05-17 | چی می‌خوای؟ | chi mikhāy? | dilara |
-| l05-18 | چی می‌خوای بخوری؟ | chi mikhāy bokhori? | dilara |
-| l05-19 | چی می‌خوای بخوری؟ | chi mikhāy bokhori? | dilara |
-| l05-21 | چرا نمی‌خوای بیای؟ | cherā nemikhāy biyāy? | dilara |
-| l05-22 | چرا نمی‌خوای بیای؟ | cherā nemikhāy biyāy? | dilara |
-| l05-23 | چرا نمی‌خوای اونجا بری؟ | cherā nemikhāy unjā beri? | dilara |
-| l05-25 | کی میای؟ | key miyāy? | dilara |
-| l05-26 | کی میای؟ | key miyāy? | dilara |
-| l05-27 | کی می‌ری اونجا؟ | key miri unjā? | dilara |
-| l05-28 | میشه بیام؟ | mishe biyām? | dilara |
-| l05-29 | میشه بیام؟ | mishe biyām? | dilara |
-| l05-30 | میشه اینجا بخورم؟ | mishe injā bokhoram? | dilara |
-| l05-31 | میشه اینجا بخورم؟ | mishe injā bokhoram? | dilara |
-| l05-32 | لطفا میشه اینجا بخورم؟ | lotfan mishe injā bokhoram? | dilara |
-| l05-33 | میشه اونجا برم؟ | mishe unjā beram? | dilara |
-| l05-34 | کی میاد؟ | key miyād? | dilara |
-| l05-35 | کجا می‌ره؟ | kojā mire? | dilara |
-| l05-36 | می‌خواد اینجا بخوره؟ | mikhād injā bokhore? | dilara |
-| l05-37 | چرا نمی‌خواد بیاد؟ | cherā nemikhād biyād? | dilara |
-| l05-38 | کجا می‌خوایم بریم؟ | kojā mikhāym berim? | dilara |
-| l05-39 | می‌خوایم اینجا بخوریم؟ | mikhāym injā bokhorim? | dilara |
-| l05-40 | کجا می‌خوای بری؟ | kojā mikhāy beri? | dilara |
-| l05-41 | چرا نمی‌خوای بیای؟ | cherā nemikhāy biyāy? | dilara |
-| l05-42 | میشه اینجا بخورم؟ | mishe injā bokhoram? | dilara |
-| l05-43 | می‌خوای اونجا بخوری؟ | mikhāy unjā bokhori? | dilara |
-| l05-44 | کی میای؟ | key miyāy? | dilara |
-| l05-45 | چی می‌خوای؟ | chi mikhāy? | dilara |
+To replace one, save the recording as `audio/<id>.mp3` for each id listed. `generate_audio.py` skips files that already exist, and `raise_questions.py` skips clips that already rise. Running `generate_audio.py --force` brings the falling versions back, so run `raise_questions.py` after it.
+
+| Persian | transliteration | ids |
+|---|---|---|
+| می‌تونی اینجا بخوری؟ | mītūnī īnjā bokhorī? | l02-11, l02-39 |
+| می‌تونه اونجا بیاد؟ | mītūneh ūnjā biyād? | l02-25 |
+| می‌خوای بیای؟ | mīkhāy biyāy? | l05-03, l05-04 |
+| می‌خوای اینجا بخوری؟ | mīkhāy īnjā bokhorī? | l05-07 |
+| می‌خوای اونجا بری؟ | mīkhāy ūnjā berī? | l05-08 |
+| میشه بیام؟ | mīsheh biyām? | l05-28, l05-29 |
+| میشه اینجا بخورم؟ | mīsheh īnjā bokhoram? | l05-30, l05-31, l05-42 |
+| لطفا میشه اینجا بخورم؟ | lotfan mīsheh īnjā bokhoram? | l05-32 |
+| میشه اونجا برم؟ | mīsheh ūnjā beram? | l05-33 |
+| می‌خواد اینجا بخوره؟ | mīkhād īnjā bokhoreh? | l05-36 |
+| می‌خوایم اینجا بخوریم؟ | mīkhāym īnjā bokhorīm? | l05-39 |
+| می‌خوای اونجا بخوری؟ | mīkhāy ūnjā bokhorī? | l05-43 |
+
+Questions with کجا, چی, چرا or کی mostly fall in Persian, so those clips are left as they were.

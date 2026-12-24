@@ -1,23 +1,23 @@
 {
  "id": "l05",
  "title": "Questions and requests",
- "goal": "Ask yes/no questions with just your voice, use where / what / why / when, and ask 'can I...?' with mishe.",
+ "goal": "Ask yes/no questions with just your voice, use where / what / why / when, and ask 'can I...?' with mīsheh.",
  "steps": [
   {
    "type": "teach",
    "id": "l05-01",
    "audio": "l05-01",
-   "say": "Welcome back. You already know that the ending -i or -y means 'you'. So 'I want' is mikhām, and 'you want' is mikhāy. Say it out loud.",
+   "say": "Welcome back. You already know that the ending -ī or -y means 'you'. So 'I want' is mīkhām, and 'you want' is mīkhāy. Say it out loud.",
    "en": "you want",
    "fa": "می‌خوای",
-   "fin": "mikhāy",
+   "fin": "mīkhāy",
    "words": [
     {
      "fa": "می‌خوای",
-     "fin": "mikhāy",
+     "fin": "mīkhāy",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -34,21 +34,21 @@
      ]
     }
    ],
-   "note": "mi + khā + -y: 'ongoing' + 'want' + 'you'."
+   "note": "mī + khā + -y: 'ongoing' + 'want' + 'you'."
   },
   {
    "type": "prompt",
    "id": "l05-02",
    "en": "How do you say: you want?",
    "fa": "می‌خوای",
-   "fin": "mikhāy",
+   "fin": "mīkhāy",
    "words": [
     {
      "fa": "می‌خوای",
-     "fin": "mikhāy",
+     "fin": "mīkhāy",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -71,17 +71,17 @@
    "type": "teach",
    "id": "l05-03",
    "audio": "l05-03",
-   "say": "Here is the big news of this lesson: to ask a yes/no question you change nothing. No extra word, no different order. You just raise your voice at the end. Say mikhāy biyāy, with your voice going up on the last syllable.",
+   "say": "Here is the big news of this lesson: to ask a yes/no question you change nothing. No extra word, no different order. You just raise your voice at the end. Say mīkhāy biyāy, with your voice going up on the last syllable.",
    "en": "Do you want to come?",
    "fa": "می‌خوای بیای؟",
-   "fin": "mikhāy biyāy?",
+   "fin": "mīkhāy biyāy?",
    "words": [
     {
      "fa": "می‌خوای",
-     "fin": "mikhāy",
+     "fin": "mīkhāy",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -98,8 +98,8 @@
      ]
     },
     {
-     "fa": "بیای؟",
-     "fin": "biyāy?",
+     "fa": "بیای",
+     "fin": "biyāy",
      "parts": [
       {
        "fin": "bi",
@@ -119,21 +119,21 @@
      ]
     }
    ],
-   "note": "A question is the same sentence with rising intonation."
+   "note": "A yes/no question is the same sentence with rising intonation."
   },
   {
    "type": "prompt",
    "id": "l05-04",
    "en": "How do you say: Do you want to come??",
    "fa": "می‌خوای بیای؟",
-   "fin": "mikhāy biyāy?",
+   "fin": "mīkhāy biyāy?",
    "words": [
     {
      "fa": "می‌خوای",
-     "fin": "mikhāy",
+     "fin": "mīkhāy",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -150,8 +150,8 @@
      ]
     },
     {
-     "fa": "بیای؟",
-     "fin": "biyāy?",
+     "fa": "بیای",
+     "fin": "biyāy",
      "parts": [
       {
        "fin": "bi",
@@ -178,22 +178,22 @@
    "type": "teach",
    "id": "l05-05",
    "audio": "l05-05",
-   "say": "To answer yes, say āre. Then, in a calm falling voice: mikhām. Say it, and notice your voice goes down this time.",
+   "say": "To answer yes, say āreh. Then, in a calm falling voice: mīkhām. Say it, and notice your voice goes down this time.",
    "en": "Yes, I want to.",
    "fa": "آره می‌خوام",
-   "fin": "āre mikhām",
+   "fin": "āreh mīkhām",
    "words": [
     {
      "fa": "آره",
-     "fin": "āre",
+     "fin": "āreh",
      "parts": []
     },
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -210,17 +210,17 @@
      ]
     }
    ],
-   "note": "āre = yes. Statements fall, questions rise.",
+   "note": "āreh = yes. Statements fall, yes/no questions rise.",
    "voice": "farid"
   },
   {
    "type": "teach",
    "id": "l05-06",
    "audio": "l05-06",
-   "say": "And no is na. Na, nemikhām. Say it out loud.",
+   "say": "And no is na. Na, nemīkhām. Say it out loud.",
    "en": "No, I don't want to.",
    "fa": "نه نمی‌خوام",
-   "fin": "na nemikhām",
+   "fin": "na nemīkhām",
    "words": [
     {
      "fa": "نه",
@@ -229,7 +229,7 @@
     },
     {
      "fa": "نمی‌خوام",
-     "fin": "nemikhām",
+     "fin": "nemīkhām",
      "parts": [
       {
        "fin": "ne",
@@ -237,7 +237,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -262,14 +262,14 @@
    "id": "l05-07",
    "en": "How do you say: Do you want to eat here??",
    "fa": "می‌خوای اینجا بخوری؟",
-   "fin": "mikhāy injā bokhori?",
+   "fin": "mīkhāy īnjā bokhorī?",
    "words": [
     {
      "fa": "می‌خوای",
-     "fin": "mikhāy",
+     "fin": "mīkhāy",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -287,12 +287,12 @@
     },
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     },
     {
-     "fa": "بخوری؟",
-     "fin": "bokhori?",
+     "fa": "بخوری",
+     "fin": "bokhorī",
      "parts": [
       {
        "fin": "bo",
@@ -305,7 +305,7 @@
        "gloss": "eat"
       },
       {
-       "fin": "i",
+       "fin": "ī",
        "role": "ending",
        "gloss": "you"
       }
@@ -313,21 +313,21 @@
     }
    ],
    "audio": "l05-07",
-   "hint": "bokhori: bo + khor + -i (you eat). Raise your voice at the end."
+   "hint": "bokhorī: bo + khor + -ī (you eat). Raise your voice at the end."
   },
   {
    "type": "prompt",
    "id": "l05-08",
    "en": "How do you say: Do you want to go there??",
    "fa": "می‌خوای اونجا بری؟",
-   "fin": "mikhāy unjā beri?",
+   "fin": "mīkhāy ūnjā berī?",
    "words": [
     {
      "fa": "می‌خوای",
-     "fin": "mikhāy",
+     "fin": "mīkhāy",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -345,12 +345,12 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     },
     {
-     "fa": "بری؟",
-     "fin": "beri?",
+     "fa": "بری",
+     "fin": "berī",
      "parts": [
       {
        "fin": "be",
@@ -363,33 +363,34 @@
        "gloss": "go"
       },
       {
-       "fin": "i",
+       "fin": "ī",
        "role": "ending",
        "gloss": "you"
       }
      ]
     }
    ],
-   "audio": "l05-08"
+   "audio": "l05-08",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "prompt",
    "id": "l05-09",
    "en": "How do you say: Yes, I want to go there.?",
    "fa": "آره می‌خوام اونجا برم",
-   "fin": "āre mikhām unjā beram",
+   "fin": "āreh mīkhām ūnjā beram",
    "words": [
     {
      "fa": "آره",
-     "fin": "āre",
+     "fin": "āreh",
      "parts": []
     },
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -407,7 +408,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     },
     {
@@ -433,7 +434,8 @@
     }
    ],
    "audio": "l05-09",
-   "voice": "farid"
+   "voice": "farid",
+   "orders": [[0, 1, 3, 2]]
   },
   {
    "type": "teach",
@@ -455,10 +457,10 @@
    "type": "teach",
    "id": "l05-11",
    "audio": "l05-11",
-   "say": "Put kojā at the front of what you already know: kojā mikhāy beri. With a question word, the voice does not need to rise so much. Say it.",
+   "say": "Put kojā at the front of what you already know: kojā mīkhāy berī. With a question word, the voice does not need to rise so much. Say it.",
    "en": "Where do you want to go?",
    "fa": "کجا می‌خوای بری؟",
-   "fin": "kojā mikhāy beri?",
+   "fin": "kojā mīkhāy berī?",
    "words": [
     {
      "fa": "کجا",
@@ -467,10 +469,10 @@
     },
     {
      "fa": "می‌خوای",
-     "fin": "mikhāy",
+     "fin": "mīkhāy",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -487,8 +489,8 @@
      ]
     },
     {
-     "fa": "بری؟",
-     "fin": "beri?",
+     "fa": "بری",
+     "fin": "berī",
      "parts": [
       {
        "fin": "be",
@@ -501,7 +503,7 @@
        "gloss": "go"
       },
       {
-       "fin": "i",
+       "fin": "ī",
        "role": "ending",
        "gloss": "you"
       }
@@ -515,7 +517,7 @@
    "id": "l05-12",
    "en": "How do you say: Where do you want to go??",
    "fa": "کجا می‌خوای بری؟",
-   "fin": "kojā mikhāy beri?",
+   "fin": "kojā mīkhāy berī?",
    "words": [
     {
      "fa": "کجا",
@@ -524,10 +526,10 @@
     },
     {
      "fa": "می‌خوای",
-     "fin": "mikhāy",
+     "fin": "mīkhāy",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -544,8 +546,8 @@
      ]
     },
     {
-     "fa": "بری؟",
-     "fin": "beri?",
+     "fa": "بری",
+     "fin": "berī",
      "parts": [
       {
        "fin": "be",
@@ -558,7 +560,7 @@
        "gloss": "go"
       },
       {
-       "fin": "i",
+       "fin": "ī",
        "role": "ending",
        "gloss": "you"
       }
@@ -572,7 +574,7 @@
    "id": "l05-13",
    "en": "How do you say: Where do you want to eat??",
    "fa": "کجا می‌خوای بخوری؟",
-   "fin": "kojā mikhāy bokhori?",
+   "fin": "kojā mīkhāy bokhorī?",
    "words": [
     {
      "fa": "کجا",
@@ -581,10 +583,10 @@
     },
     {
      "fa": "می‌خوای",
-     "fin": "mikhāy",
+     "fin": "mīkhāy",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -601,8 +603,8 @@
      ]
     },
     {
-     "fa": "بخوری؟",
-     "fin": "bokhori?",
+     "fa": "بخوری",
+     "fin": "bokhorī",
      "parts": [
       {
        "fin": "bo",
@@ -615,7 +617,7 @@
        "gloss": "eat"
       },
       {
-       "fin": "i",
+       "fin": "ī",
        "role": "ending",
        "gloss": "you"
       }
@@ -629,14 +631,14 @@
    "id": "l05-14",
    "en": "How do you say: I want to go there.?",
    "fa": "می‌خوام اونجا برم",
-   "fin": "mikhām unjā beram",
+   "fin": "mīkhām ūnjā beram",
    "words": [
     {
      "fa": "می‌خوام",
-     "fin": "mikhām",
+     "fin": "mīkhām",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -654,7 +656,7 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     },
     {
@@ -681,20 +683,21 @@
    ],
    "audio": "l05-14",
    "hint": "This time it is the answer, spoken by the other voice.",
-   "voice": "farid"
+   "voice": "farid",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
    "id": "l05-15",
    "audio": "l05-15",
-   "say": "Next, 'what' is chi. Say it.",
+   "say": "Next, 'what' is chī. Say it.",
    "en": "what",
    "fa": "چی",
-   "fin": "chi",
+   "fin": "chī",
    "words": [
     {
      "fa": "چی",
-     "fin": "chi",
+     "fin": "chī",
      "parts": []
     }
    ]
@@ -703,22 +706,22 @@
    "type": "teach",
    "id": "l05-16",
    "audio": "l05-16",
-   "say": "Chi at the front, and the rest you know: chi mikhāy. Say it out loud.",
+   "say": "Chī at the front, and the rest you know: chī mīkhāy. Say it out loud.",
    "en": "What do you want?",
    "fa": "چی می‌خوای؟",
-   "fin": "chi mikhāy?",
+   "fin": "chī mīkhāy?",
    "words": [
     {
      "fa": "چی",
-     "fin": "chi",
+     "fin": "chī",
      "parts": []
     },
     {
-     "fa": "می‌خوای؟",
-     "fin": "mikhāy?",
+     "fa": "می‌خوای",
+     "fin": "mīkhāy",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -741,19 +744,19 @@
    "id": "l05-17",
    "en": "How do you say: What do you want??",
    "fa": "چی می‌خوای؟",
-   "fin": "chi mikhāy?",
+   "fin": "chī mīkhāy?",
    "words": [
     {
      "fa": "چی",
-     "fin": "chi",
+     "fin": "chī",
      "parts": []
     },
     {
-     "fa": "می‌خوای؟",
-     "fin": "mikhāy?",
+     "fa": "می‌خوای",
+     "fin": "mīkhāy",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -776,22 +779,22 @@
    "type": "teach",
    "id": "l05-18",
    "audio": "l05-18",
-   "say": "Now stretch it. What do you want to eat? Chi mikhāy bokhori. Say it.",
+   "say": "Now stretch it. What do you want to eat? Chī mīkhāy bokhorī. Say it.",
    "en": "What do you want to eat?",
    "fa": "چی می‌خوای بخوری؟",
-   "fin": "chi mikhāy bokhori?",
+   "fin": "chī mīkhāy bokhorī?",
    "words": [
     {
      "fa": "چی",
-     "fin": "chi",
+     "fin": "chī",
      "parts": []
     },
     {
      "fa": "می‌خوای",
-     "fin": "mikhāy",
+     "fin": "mīkhāy",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -808,8 +811,8 @@
      ]
     },
     {
-     "fa": "بخوری؟",
-     "fin": "bokhori?",
+     "fa": "بخوری",
+     "fin": "bokhorī",
      "parts": [
       {
        "fin": "bo",
@@ -822,7 +825,7 @@
        "gloss": "eat"
       },
       {
-       "fin": "i",
+       "fin": "ī",
        "role": "ending",
        "gloss": "you"
       }
@@ -835,19 +838,19 @@
    "id": "l05-19",
    "en": "How do you say: What do you want to eat??",
    "fa": "چی می‌خوای بخوری؟",
-   "fin": "chi mikhāy bokhori?",
+   "fin": "chī mīkhāy bokhorī?",
    "words": [
     {
      "fa": "چی",
-     "fin": "chi",
+     "fin": "chī",
      "parts": []
     },
     {
      "fa": "می‌خوای",
-     "fin": "mikhāy",
+     "fin": "mīkhāy",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -864,8 +867,8 @@
      ]
     },
     {
-     "fa": "بخوری؟",
-     "fin": "bokhori?",
+     "fa": "بخوری",
+     "fin": "bokhorī",
      "parts": [
       {
        "fin": "bo",
@@ -878,7 +881,7 @@
        "gloss": "eat"
       },
       {
-       "fin": "i",
+       "fin": "ī",
        "role": "ending",
        "gloss": "you"
       }
@@ -907,10 +910,10 @@
    "type": "teach",
    "id": "l05-21",
    "audio": "l05-21",
-   "say": "Cherā, then nemikhāy, 'you don't want', then biyāy. Say the whole thing.",
+   "say": "Cherā, then nemīkhāy, 'you don't want', then biyāy. Say the whole thing.",
    "en": "Why don't you want to come?",
    "fa": "چرا نمی‌خوای بیای؟",
-   "fin": "cherā nemikhāy biyāy?",
+   "fin": "cherā nemīkhāy biyāy?",
    "words": [
     {
      "fa": "چرا",
@@ -919,7 +922,7 @@
     },
     {
      "fa": "نمی‌خوای",
-     "fin": "nemikhāy",
+     "fin": "nemīkhāy",
      "parts": [
       {
        "fin": "ne",
@@ -927,7 +930,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -944,8 +947,8 @@
      ]
     },
     {
-     "fa": "بیای؟",
-     "fin": "biyāy?",
+     "fa": "بیای",
+     "fin": "biyāy",
      "parts": [
       {
        "fin": "bi",
@@ -965,14 +968,14 @@
      ]
     }
    ],
-   "note": "cherā + nemikhāy + biyāy"
+   "note": "cherā + nemīkhāy + biyāy"
   },
   {
    "type": "prompt",
    "id": "l05-22",
    "en": "How do you say: Why don't you want to come??",
    "fa": "چرا نمی‌خوای بیای؟",
-   "fin": "cherā nemikhāy biyāy?",
+   "fin": "cherā nemīkhāy biyāy?",
    "words": [
     {
      "fa": "چرا",
@@ -981,7 +984,7 @@
     },
     {
      "fa": "نمی‌خوای",
-     "fin": "nemikhāy",
+     "fin": "nemīkhāy",
      "parts": [
       {
        "fin": "ne",
@@ -989,7 +992,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1006,8 +1009,8 @@
      ]
     },
     {
-     "fa": "بیای؟",
-     "fin": "biyāy?",
+     "fa": "بیای",
+     "fin": "biyāy",
      "parts": [
       {
        "fin": "bi",
@@ -1034,7 +1037,7 @@
    "id": "l05-23",
    "en": "How do you say: Why don't you want to go there??",
    "fa": "چرا نمی‌خوای اونجا بری؟",
-   "fin": "cherā nemikhāy unjā beri?",
+   "fin": "cherā nemīkhāy ūnjā berī?",
    "words": [
     {
      "fa": "چرا",
@@ -1043,7 +1046,7 @@
     },
     {
      "fa": "نمی‌خوای",
-     "fin": "nemikhāy",
+     "fin": "nemīkhāy",
      "parts": [
       {
        "fin": "ne",
@@ -1051,7 +1054,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1069,12 +1072,12 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     },
     {
-     "fa": "بری؟",
-     "fin": "beri?",
+     "fa": "بری",
+     "fin": "berī",
      "parts": [
       {
        "fin": "be",
@@ -1087,14 +1090,15 @@
        "gloss": "go"
       },
       {
-       "fin": "i",
+       "fin": "ī",
        "role": "ending",
        "gloss": "you"
       }
      ]
     }
    ],
-   "audio": "l05-23"
+   "audio": "l05-23",
+   "orders": [[0, 1, 3, 2]]
   },
   {
    "type": "teach",
@@ -1127,8 +1131,8 @@
      "parts": []
     },
     {
-     "fa": "میای؟",
-     "fin": "miyāy?",
+     "fa": "میای",
+     "fin": "miyāy",
      "parts": [
       {
        "fin": "mi",
@@ -1163,8 +1167,8 @@
      "parts": []
     },
     {
-     "fa": "میای؟",
-     "fin": "miyāy?",
+     "fa": "میای",
+     "fin": "miyāy",
      "parts": [
       {
        "fin": "mi",
@@ -1191,7 +1195,7 @@
    "id": "l05-27",
    "en": "How do you say: When are you going there??",
    "fa": "کی می‌ری اونجا؟",
-   "fin": "key miri unjā?",
+   "fin": "key mīrī ūnjā?",
    "words": [
     {
      "fa": "کی",
@@ -1200,10 +1204,10 @@
     },
     {
      "fa": "می‌ری",
-     "fin": "miri",
+     "fin": "mīrī",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1213,35 +1217,36 @@
        "gloss": "go"
       },
       {
-       "fin": "i",
+       "fin": "ī",
        "role": "ending",
        "gloss": "you"
       }
      ]
     },
     {
-     "fa": "اونجا؟",
-     "fin": "unjā?",
+     "fa": "اونجا",
+     "fin": "ūnjā",
      "parts": []
     }
    ],
-   "audio": "l05-27"
+   "audio": "l05-27",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
    "id": "l05-28",
    "audio": "l05-28",
-   "say": "Now requests. Mishe means 'is it possible?' or 'can I?'. After it, use the I form you know: mishe biyām? Raise your voice. Say it.",
+   "say": "Now requests. Mīsheh means 'is it possible?' or 'can I?'. After it, use the I form you know: mīsheh biyām? Raise your voice. Say it.",
    "en": "Can I come?",
    "fa": "میشه بیام؟",
-   "fin": "mishe biyām?",
+   "fin": "mīsheh biyām?",
    "words": [
     {
      "fa": "میشه",
-     "fin": "mishe",
+     "fin": "mīsheh",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1251,15 +1256,15 @@
        "gloss": "become"
       },
       {
-       "fin": "e",
+       "fin": "eh",
        "role": "ending",
        "gloss": "it"
       }
      ]
     },
     {
-     "fa": "بیام؟",
-     "fin": "biyām?",
+     "fa": "بیام",
+     "fin": "biyām",
      "parts": [
       {
        "fin": "bi",
@@ -1279,21 +1284,21 @@
      ]
     }
    ],
-   "note": "mishe literally 'does it become?': mi + sh + e."
+   "note": "mīsheh literally 'does it become?': mī + sh + eh."
   },
   {
    "type": "prompt",
    "id": "l05-29",
    "en": "How do you say: Can I come??",
    "fa": "میشه بیام؟",
-   "fin": "mishe biyām?",
+   "fin": "mīsheh biyām?",
    "words": [
     {
      "fa": "میشه",
-     "fin": "mishe",
+     "fin": "mīsheh",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1303,15 +1308,15 @@
        "gloss": "become"
       },
       {
-       "fin": "e",
+       "fin": "eh",
        "role": "ending",
        "gloss": "it"
       }
      ]
     },
     {
-     "fa": "بیام؟",
-     "fin": "biyām?",
+     "fa": "بیام",
+     "fin": "biyām",
      "parts": [
       {
        "fin": "bi",
@@ -1337,17 +1342,17 @@
    "type": "teach",
    "id": "l05-30",
    "audio": "l05-30",
-   "say": "Mishe, injā, bokhoram. Say it.",
+   "say": "Mīsheh, īnjā, bokhoram. Say it.",
    "en": "Can I eat here?",
    "fa": "میشه اینجا بخورم؟",
-   "fin": "mishe injā bokhoram?",
+   "fin": "mīsheh īnjā bokhoram?",
    "words": [
     {
      "fa": "میشه",
-     "fin": "mishe",
+     "fin": "mīsheh",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1357,7 +1362,7 @@
        "gloss": "become"
       },
       {
-       "fin": "e",
+       "fin": "eh",
        "role": "ending",
        "gloss": "it"
       }
@@ -1365,12 +1370,12 @@
     },
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     },
     {
-     "fa": "بخورم؟",
-     "fin": "bokhoram?",
+     "fa": "بخورم",
+     "fin": "bokhoram",
      "parts": [
       {
        "fin": "bo",
@@ -1396,14 +1401,14 @@
    "id": "l05-31",
    "en": "How do you say: Can I eat here??",
    "fa": "میشه اینجا بخورم؟",
-   "fin": "mishe injā bokhoram?",
+   "fin": "mīsheh īnjā bokhoram?",
    "words": [
     {
      "fa": "میشه",
-     "fin": "mishe",
+     "fin": "mīsheh",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1413,7 +1418,7 @@
        "gloss": "become"
       },
       {
-       "fin": "e",
+       "fin": "eh",
        "role": "ending",
        "gloss": "it"
       }
@@ -1421,12 +1426,12 @@
     },
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     },
     {
-     "fa": "بخورم؟",
-     "fin": "bokhoram?",
+     "fa": "بخورم",
+     "fin": "bokhoram",
      "parts": [
       {
        "fin": "bo",
@@ -1455,7 +1460,7 @@
    "say": "To be polite add lotfan, 'please', in front. Say it.",
    "en": "Please, can I eat here?",
    "fa": "لطفا میشه اینجا بخورم؟",
-   "fin": "lotfan mishe injā bokhoram?",
+   "fin": "lotfan mīsheh īnjā bokhoram?",
    "words": [
     {
      "fa": "لطفا",
@@ -1464,10 +1469,10 @@
     },
     {
      "fa": "میشه",
-     "fin": "mishe",
+     "fin": "mīsheh",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1477,7 +1482,7 @@
        "gloss": "become"
       },
       {
-       "fin": "e",
+       "fin": "eh",
        "role": "ending",
        "gloss": "it"
       }
@@ -1485,12 +1490,12 @@
     },
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     },
     {
-     "fa": "بخورم؟",
-     "fin": "bokhoram?",
+     "fa": "بخورم",
+     "fin": "bokhoram",
      "parts": [
       {
        "fin": "bo",
@@ -1517,14 +1522,14 @@
    "id": "l05-33",
    "en": "How do you say: Can I go there??",
    "fa": "میشه اونجا برم؟",
-   "fin": "mishe unjā beram?",
+   "fin": "mīsheh ūnjā beram?",
    "words": [
     {
      "fa": "میشه",
-     "fin": "mishe",
+     "fin": "mīsheh",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1534,7 +1539,7 @@
        "gloss": "become"
       },
       {
-       "fin": "e",
+       "fin": "eh",
        "role": "ending",
        "gloss": "it"
       }
@@ -1542,12 +1547,12 @@
     },
     {
      "fa": "اونجا",
-     "fin": "unjā",
+     "fin": "ūnjā",
      "parts": []
     },
     {
-     "fa": "برم؟",
-     "fin": "beram?",
+     "fa": "برم",
+     "fin": "beram",
      "parts": [
       {
        "fin": "be",
@@ -1567,13 +1572,14 @@
      ]
     }
    ],
-   "audio": "l05-33"
+   "audio": "l05-33",
+   "orders": [[0, 2, 1]]
   },
   {
    "type": "teach",
    "id": "l05-34",
    "audio": "l05-34",
-   "say": "Now other people, briefly. For 'he' or 'she' the ending is -d or -e. Key miyād? When is he coming? Say it.",
+   "say": "Now other people, briefly. For 'he' or 'she' the ending is -d or -eh. Key miyād? When is he coming? Say it.",
    "en": "When is he coming?",
    "fa": "کی میاد؟",
    "fin": "key miyād?",
@@ -1584,8 +1590,8 @@
      "parts": []
     },
     {
-     "fa": "میاد؟",
-     "fin": "miyād?",
+     "fa": "میاد",
+     "fin": "miyād",
      "parts": [
       {
        "fin": "mi",
@@ -1611,7 +1617,7 @@
    "id": "l05-35",
    "en": "How do you say: Where is he going??",
    "fa": "کجا می‌ره؟",
-   "fin": "kojā mire?",
+   "fin": "kojā mīreh?",
    "words": [
     {
      "fa": "کجا",
@@ -1619,11 +1625,11 @@
      "parts": []
     },
     {
-     "fa": "می‌ره؟",
-     "fin": "mire?",
+     "fa": "می‌ره",
+     "fin": "mīreh",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1633,7 +1639,7 @@
        "gloss": "go"
       },
       {
-       "fin": "e",
+       "fin": "eh",
        "role": "ending",
        "gloss": "he / she"
       }
@@ -1646,17 +1652,17 @@
    "type": "teach",
    "id": "l05-36",
    "audio": "l05-36",
-   "say": "He or she: mikhād ... bokhore. Say it.",
+   "say": "He or she: mīkhād ... bokhoreh. Say it.",
    "en": "Does she want to eat here?",
    "fa": "می‌خواد اینجا بخوره؟",
-   "fin": "mikhād injā bokhore?",
+   "fin": "mīkhād īnjā bokhoreh?",
    "words": [
     {
      "fa": "می‌خواد",
-     "fin": "mikhād",
+     "fin": "mīkhād",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1674,12 +1680,12 @@
     },
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     },
     {
-     "fa": "بخوره؟",
-     "fin": "bokhore?",
+     "fa": "بخوره",
+     "fin": "bokhoreh",
      "parts": [
       {
        "fin": "bo",
@@ -1692,7 +1698,7 @@
        "gloss": "eat"
       },
       {
-       "fin": "e",
+       "fin": "eh",
        "role": "ending",
        "gloss": "he / she"
       }
@@ -1705,7 +1711,7 @@
    "id": "l05-37",
    "en": "How do you say: Why doesn't he want to come??",
    "fa": "چرا نمی‌خواد بیاد؟",
-   "fin": "cherā nemikhād biyād?",
+   "fin": "cherā nemīkhād biyād?",
    "words": [
     {
      "fa": "چرا",
@@ -1714,7 +1720,7 @@
     },
     {
      "fa": "نمی‌خواد",
-     "fin": "nemikhād",
+     "fin": "nemīkhād",
      "parts": [
       {
        "fin": "ne",
@@ -1722,7 +1728,7 @@
        "gloss": "not"
       },
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1739,8 +1745,8 @@
      ]
     },
     {
-     "fa": "بیاد؟",
-     "fin": "biyād?",
+     "fa": "بیاد",
+     "fin": "biyād",
      "parts": [
       {
        "fin": "bi",
@@ -1766,10 +1772,10 @@
    "type": "teach",
    "id": "l05-38",
    "audio": "l05-38",
-   "say": "And 'we' ends in -im or -ym. Kojā mikhāym berim? Say it.",
+   "say": "And 'we' ends in -īm or -ym. Kojā mīkhāym berīm? Say it.",
    "en": "Where do we want to go?",
    "fa": "کجا می‌خوایم بریم؟",
-   "fin": "kojā mikhāym berim?",
+   "fin": "kojā mīkhāym berīm?",
    "words": [
     {
      "fa": "کجا",
@@ -1778,10 +1784,10 @@
     },
     {
      "fa": "می‌خوایم",
-     "fin": "mikhāym",
+     "fin": "mīkhāym",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1798,8 +1804,8 @@
      ]
     },
     {
-     "fa": "بریم؟",
-     "fin": "berim?",
+     "fa": "بریم",
+     "fin": "berīm",
      "parts": [
       {
        "fin": "be",
@@ -1812,7 +1818,7 @@
        "gloss": "go"
       },
       {
-       "fin": "im",
+       "fin": "īm",
        "role": "ending",
        "gloss": "we"
       }
@@ -1825,14 +1831,14 @@
    "id": "l05-39",
    "en": "How do you say: Do we want to eat here??",
    "fa": "می‌خوایم اینجا بخوریم؟",
-   "fin": "mikhāym injā bokhorim?",
+   "fin": "mīkhāym īnjā bokhorīm?",
    "words": [
     {
      "fa": "می‌خوایم",
-     "fin": "mikhāym",
+     "fin": "mīkhāym",
      "parts": [
       {
-       "fin": "mi",
+       "fin": "mī",
        "role": "prefix",
        "gloss": "ongoing / present"
       },
@@ -1850,12 +1856,12 @@
     },
     {
      "fa": "اینجا",
-     "fin": "injā",
+     "fin": "īnjā",
      "parts": []
     },
     {
-     "fa": "بخوریم؟",
-     "fin": "bokhorim?",
+     "fa": "بخوریم",
+     "fin": "bokhorīm",
      "parts": [
       {
        "fin": "bo",
@@ -1868,7 +1874,7 @@
        "gloss": "eat"
       },
       {
-       "fin": "im",
+       "fin": "īm",
        "role": "ending",
        "gloss": "we"
       }
@@ -1887,7 +1893,7 @@
      "id": "l05-40",
      "en": "Where do you want to go?",
      "fa": "کجا می‌خوای بری؟",
-     "fin": "kojā mikhāy beri?",
+     "fin": "kojā mīkhāy berī?",
      "words": [
       {
        "fa": "کجا",
@@ -1896,10 +1902,10 @@
       },
       {
        "fa": "می‌خوای",
-       "fin": "mikhāy",
+       "fin": "mīkhāy",
        "parts": [
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing / present"
         },
@@ -1916,8 +1922,8 @@
        ]
       },
       {
-       "fa": "بری؟",
-       "fin": "beri?",
+       "fa": "بری",
+       "fin": "berī",
        "parts": [
         {
          "fin": "be",
@@ -1930,7 +1936,7 @@
          "gloss": "go"
         },
         {
-         "fin": "i",
+         "fin": "ī",
          "role": "ending",
          "gloss": "you"
         }
@@ -1944,7 +1950,7 @@
      "id": "l05-41",
      "en": "Why don't you want to come?",
      "fa": "چرا نمی‌خوای بیای؟",
-     "fin": "cherā nemikhāy biyāy?",
+     "fin": "cherā nemīkhāy biyāy?",
      "words": [
       {
        "fa": "چرا",
@@ -1953,7 +1959,7 @@
       },
       {
        "fa": "نمی‌خوای",
-       "fin": "nemikhāy",
+       "fin": "nemīkhāy",
        "parts": [
         {
          "fin": "ne",
@@ -1961,7 +1967,7 @@
          "gloss": "not"
         },
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing / present"
         },
@@ -1978,8 +1984,8 @@
        ]
       },
       {
-       "fa": "بیای؟",
-       "fin": "biyāy?",
+       "fa": "بیای",
+       "fin": "biyāy",
        "parts": [
         {
          "fin": "bi",
@@ -2006,14 +2012,14 @@
      "id": "l05-42",
      "en": "Can I eat here?",
      "fa": "میشه اینجا بخورم؟",
-     "fin": "mishe injā bokhoram?",
+     "fin": "mīsheh īnjā bokhoram?",
      "words": [
       {
        "fa": "میشه",
-       "fin": "mishe",
+       "fin": "mīsheh",
        "parts": [
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing / present"
         },
@@ -2023,7 +2029,7 @@
          "gloss": "become"
         },
         {
-         "fin": "e",
+         "fin": "eh",
          "role": "ending",
          "gloss": "it"
         }
@@ -2031,12 +2037,12 @@
       },
       {
        "fa": "اینجا",
-       "fin": "injā",
+       "fin": "īnjā",
        "parts": []
       },
       {
-       "fa": "بخورم؟",
-       "fin": "bokhoram?",
+       "fa": "بخورم",
+       "fin": "bokhoram",
        "parts": [
         {
          "fin": "bo",
@@ -2063,14 +2069,14 @@
      "id": "l05-43",
      "en": "Do you want to eat there?",
      "fa": "می‌خوای اونجا بخوری؟",
-     "fin": "mikhāy unjā bokhori?",
+     "fin": "mīkhāy ūnjā bokhorī?",
      "words": [
       {
        "fa": "می‌خوای",
-       "fin": "mikhāy",
+       "fin": "mīkhāy",
        "parts": [
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing / present"
         },
@@ -2088,12 +2094,12 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "ūnjā",
        "parts": []
       },
       {
-       "fa": "بخوری؟",
-       "fin": "bokhori?",
+       "fa": "بخوری",
+       "fin": "bokhorī",
        "parts": [
         {
          "fin": "bo",
@@ -2106,7 +2112,7 @@
          "gloss": "eat"
         },
         {
-         "fin": "i",
+         "fin": "ī",
          "role": "ending",
          "gloss": "you"
         }
@@ -2128,8 +2134,8 @@
        "parts": []
       },
       {
-       "fa": "میای؟",
-       "fin": "miyāy?",
+       "fa": "میای",
+       "fin": "miyāy",
        "parts": [
         {
          "fin": "mi",
@@ -2156,19 +2162,19 @@
      "id": "l05-45",
      "en": "What do you want?",
      "fa": "چی می‌خوای؟",
-     "fin": "chi mikhāy?",
+     "fin": "chī mīkhāy?",
      "words": [
       {
        "fa": "چی",
-       "fin": "chi",
+       "fin": "chī",
        "parts": []
       },
       {
-       "fa": "می‌خوای؟",
-       "fin": "mikhāy?",
+       "fa": "می‌خوای",
+       "fin": "mīkhāy",
        "parts": [
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing / present"
         },
@@ -2192,7 +2198,7 @@
      "id": "l05-46",
      "en": "No, I don't want to go there.",
      "fa": "نه نمی‌خوام اونجا برم",
-     "fin": "na nemikhām unjā beram",
+     "fin": "na nemīkhām ūnjā beram",
      "words": [
       {
        "fa": "نه",
@@ -2201,7 +2207,7 @@
       },
       {
        "fa": "نمی‌خوام",
-       "fin": "nemikhām",
+       "fin": "nemīkhām",
        "parts": [
         {
          "fin": "ne",
@@ -2209,7 +2215,7 @@
          "gloss": "not"
         },
         {
-         "fin": "mi",
+         "fin": "mī",
          "role": "prefix",
          "gloss": "ongoing / present"
         },
@@ -2227,7 +2233,7 @@
       },
       {
        "fa": "اونجا",
-       "fin": "unjā",
+       "fin": "ūnjā",
        "parts": []
       },
       {
@@ -2253,7 +2259,8 @@
       }
      ],
      "audio": "l05-46",
-     "voice": "farid"
+     "voice": "farid",
+     "orders": [[0, 1, 3, 2]]
     }
    ]
   }
