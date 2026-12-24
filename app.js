@@ -292,6 +292,7 @@ function settingsBar() {
 
 function top(name, right) {
   return h('div', { class: 'top' },
+    h('h1', { class: 'sr' }, `Harf Bezan, ${name}`),
     h('p', {}, h('button', { class: 'text', onclick: go('home') }, 'harf bezan'), ` / ${name}`),
     right ?? null);
 }
@@ -486,7 +487,7 @@ function promptView(step) {
   const b = settings.assemble ? blocks(step) : null;
   return h('div', { class: 'step' },
     h('p', { class: 'prompt' }, step.retry ? 'Once more, in Persian' : 'Say it in Persian'),
-    h('h2', { class: 'shout', 'data-focus': true, tabindex: '-1' }, ask(step)),
+    h('h1', { class: 'shout', 'data-focus': true, tabindex: '-1' }, ask(step)),
     b ? b.view : h('p', {}, 'Say it out loud, then check.'),
     recordButton(),
     step.hint ? (S.hint ? h('p', { class: 'note' }, step.hint) : h('button', { class: 'text', onclick: () => { S.hint = true; render(); } }, 'Give me a hint')) : null,
@@ -498,7 +499,7 @@ function promptView(step) {
 function warmDone() {
   const left = dueNow().length;
   return h('div', { class: 'step' },
-    h('h2', { class: 'shout', 'data-focus': true, tabindex: '-1' }, 'You’re warmed up'),
+    h('h1', { class: 'shout', 'data-focus': true, tabindex: '-1' }, 'You’re warmed up'),
     h('p', { class: 'say' }, `${S.total - S.missed.size} of ${S.total} right first time.${S.missed.size ? ' The ones you missed will come back sooner.' : ''}`),
     h('div', { class: 'actions' },
       h('button', { class: left ? 'plain' : 'primary', onclick: go('home') }, 'Home'),
@@ -513,7 +514,7 @@ function doneView() {
   const finished = S.lessons.filter(l => store.get('hb_done', {})[l.id]).length;
   return h('div', { class: 'step' },
     diamonds(finished, S.lessons.length, `${finished} of ${S.lessons.length} lessons finished`),
-    h('h2', { class: 'shout', 'data-focus': true, tabindex: '-1' }, `You finished “${S.lesson.title}”`),
+    h('h1', { class: 'shout', 'data-focus': true, tabindex: '-1' }, `You finished “${S.lesson.title}”`),
     h('p', { class: 'say' }, `${first} of ${S.total} right first time.`),
     h('div', { class: 'more' },
       h('button', { onclick: go('builder') }, h('strong', {}, 'Build your own sentence'), h('span', {}, 'Change one piece at a time, using what you just learned.')),
@@ -597,7 +598,7 @@ function listenView() {
         : heard ? [persian(step.words, { question: isQuestion(step), cls: 'big' }), latin(step.words, { question: isQuestion(step) }), h('p', { class: 'say' }, ask(step))]
           : step && part === 'ask' ? [h('p', { class: 'prompt' }, 'Say it in Persian'), h('h2', { class: 'shout' }, ask(step))]
             : step ? h('h2', { class: 'shout' }, step.en)
-              : [h('h2', { class: 'shout', 'data-focus': true, tabindex: '-1' }, S.track.title),
+              : [h('h1', { class: 'shout', 'data-focus': true, tabindex: '-1' }, S.track.title),
                 h('p', { class: 'say' }, 'Answer out loud in every gap. If nothing comes, wait and you’ll hear it.')]),
     h('div', { class: 'actions deck' },
       h('button', { class: 'plain', 'data-key': 'back', onclick: () => hop(-1) }, 'Back one'),

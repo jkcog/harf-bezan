@@ -50,7 +50,7 @@ small { font-size: 1rem; color: var(--quiet); }
 .giant .fa { font-size: calc(var(--room) / var(--fit)); line-height: 1; white-space: nowrap; }
 .fa.big { font-size: clamp(50px, 15vw, 84px); line-height: 1.45; }
 h2 { font-size: 27px; line-height: 1.2; font-weight: 600; text-wrap: balance; }
-h2.shout { font-size: clamp(36px, 10vw, 52px); line-height: 1.1; }
+h1.shout, h2.shout { font-size: clamp(36px, 10vw, 52px); line-height: 1.1; }
 .fin { font-size: 23px; line-height: 1.35; }
 .note, .later, .prompt { color: var(--quiet); }
 .say { font-size: 21px; max-width: 60ch; }
