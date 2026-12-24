@@ -251,11 +251,12 @@ function closePiece() {
 // screen readers, which would read the letters one group at a time.
 function persian(words, { question = false, tag = 'p', cls = '' } = {}) {
   return h(tag, { class: `fa ${cls}`, lang: 'fa', dir: 'rtl' },
-    h('span', { class: 'sr' }, words.map(w => w.fa).join(' ') + (question ? '؟' : '')),
+    h('span', { class: 'sr' }, words.map(w => w.fa + (w.pause ? '،' : '')).join(' ') + (question ? '؟' : '')),
     h('span', { 'aria-hidden': 'true' }, words.map((w, n) => [
       n ? ' ' : null,
       h('span', { class: 'w' },
         (w.parts?.[0]?.fa ? w.parts : pieces(w)).map(p => h('span', { class: `is-${p.role}` }, p.fa)),
+        w.pause ? '،' : null,
         question && n === words.length - 1 ? '؟' : null),
     ])));
 }
@@ -267,6 +268,7 @@ function latin(words, { question = false, cls = '' } = {}) {
   return h('p', { class: `fin ${cls}${blurred()}`, onclick: show }, words.map((w, n) => [
     n ? ' ' : null,
     h('span', { class: 'w' }, w.parts?.length ? w.parts.map(p => h('span', { class: `is-${p.role}` }, p.fin)) : w.fin),
+    w.pause ? ',' : null,
     question && n === words.length - 1 ? '?' : null,
   ]));
 }

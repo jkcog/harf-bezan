@@ -186,6 +186,7 @@
     {
      "fa": "آره",
      "fin": "āreh",
+     "pause": true,
      "parts": []
     },
     {
@@ -225,6 +226,7 @@
     {
      "fa": "نه",
      "fin": "na",
+     "pause": true,
      "parts": []
     },
     {
@@ -383,6 +385,7 @@
     {
      "fa": "آره",
      "fin": "āreh",
+     "pause": true,
      "parts": []
     },
     {
@@ -1465,6 +1468,7 @@
     {
      "fa": "لطفا",
      "fin": "lotfan",
+     "pause": true,
      "parts": []
     },
     {
@@ -2203,6 +2207,7 @@
       {
        "fa": "نه",
        "fin": "na",
+       "pause": true,
        "parts": []
       },
       {

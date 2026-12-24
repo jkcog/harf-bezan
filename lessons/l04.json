@@ -473,6 +473,7 @@
     {
      "fa": "رفتم",
      "fin": "raftam",
+     "pause": true,
      "parts": [
       {
        "fin": "raft",
@@ -529,6 +530,7 @@
     {
      "fa": "رفتم",
      "fin": "raftam",
+     "pause": true,
      "parts": [
       {
        "fin": "raft",
@@ -1684,6 +1686,7 @@
       {
        "fa": "رفتم",
        "fin": "raftam",
+       "pause": true,
        "parts": [
         {
          "fin": "raft",

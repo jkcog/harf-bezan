@@ -177,6 +177,7 @@
         {
           "fa": "می‌خوام",
           "fin": "mīkhām",
+          "pause": true,
           "parts": [
             {
               "fin": "mī",
@@ -1557,6 +1558,7 @@
             {
               "fa": "خوبه",
               "fin": "khūbeh",
+              "pause": true,
               "parts": [
                 {
                   "fin": "khūb",
@@ -2057,6 +2059,7 @@
             {
               "fa": "خوردمش",
               "fin": "khordamesh",
+              "pause": true,
               "parts": [
                 {
                   "fin": "khord",

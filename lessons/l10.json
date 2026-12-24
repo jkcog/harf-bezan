@@ -1912,6 +1912,7 @@
             {
               "fa": "کن",
               "fin": "kon",
+              "pause": true,
               "parts": [
                 {
                   "fin": "kon",

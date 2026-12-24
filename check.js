@@ -23,6 +23,7 @@ const linesOf = lesson => {
   const seen = new Set();
   return lesson.steps.flatMap(s => s.items ?? [s]).filter(s => !seen.has(s.fa) && seen.add(s.fa));
 };
+const written = s => s.words.map(w => w.fa + (w.pause ? '،' : '')).join(' ') + (/\?$/.test(s.fin) ? '؟' : '');
 const english = s => s.en.replace(/^(How do you say|Say):\s*/, '').replace('??', '?');
 
 let current = lessons.find(l => l.id === new URLSearchParams(location.search).get('lesson')) ?? lessons.find(l => l.id === 'l07') ?? lessons[0];
@@ -35,7 +36,7 @@ function line(s) {
       ? el('input', { value: answer.note ?? '', placeholder: 'What would you say instead?', ariaLabel: 'What would you say instead?', oninput: e => { answer.note = e.target.value; save(); } })
       : null;
     row.replaceChildren(
-      el('p', { className: 'fa', lang: 'fa', dir: 'rtl' }, s.fa),
+      el('p', { className: 'fa', lang: 'fa', dir: 'rtl' }, written(s)),
       el('p', {}, `${english(s)} (${s.fin})`),
       el('div', { className: 'options' },
         el('button', { className: 'option', onclick: () => { playing?.pause(); playing = new Audio(`audio/${s.audio}.mp3`); playing.play().catch(() => {}); } }, 'Listen'),

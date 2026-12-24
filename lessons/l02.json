@@ -1225,6 +1225,7 @@
         {
           "fa": "می‌خوای",
           "fin": "mīkhāy",
+          "pause": true,
           "parts": [
             {
               "fin": "mī",
@@ -2249,6 +2250,7 @@
             {
               "fa": "بخورم",
               "fin": "bokhoram",
+              "pause": true,
               "parts": [
                 {
                   "fin": "bo",
